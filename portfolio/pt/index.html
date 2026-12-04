@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Vieira — Segurança e AI Engineering</title>
+<meta name="description" content="Gabriel Vieira de Sousa: QA migrando para desenvolvimento, com foco em segurança ofensiva e AI engineering.">
+<link rel="alternate" hreflang="en" href="../">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a href="./" style="text-decoration:none">Gabriel Vieira</a>
+    <div class="right">
+      <nav aria-label="Seções">
+        <a href="#projetos">Projetos</a>
+        <a href="#certificacoes">Certificações</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="lang" href="../" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h1>
+      <span class="line">Eu testo sistemas</span>
+      <span class="line">até eles <span class="strike">quebrarem.</span></span>
+    </h1>
+    <p class="lede">Sou <strong>Gabriel Vieira de Sousa</strong>, QA em São Paulo migrando para desenvolvimento. Estou construindo minha carreira em <strong>segurança ofensiva</strong> e <strong>AI engineering</strong>: encontrar onde os sistemas falham e medir se sistemas de IA realmente funcionam.</p>
+    <ul class="path" aria-label="Caminho de carreira">
+      <li>Automação de testes</li>
+      <li>Desenvolvimento</li>
+      <li class="now">Segurança + AI engineering</li>
+    </ul>
+  </div>
+
+  <section id="sobre" aria-labelledby="about-h">
+    <div class="about">
+      <div>
+        <h2 id="about-h">Sobre mim</h2>
+        <p>Comecei a carreira em qualidade de software, escrevendo automação end-to-end com Playwright e TypeScript e testando APIs com Java. Isso me ensinou a pensar como um atacante do meu próprio código: que entrada quebra isso, o que ninguém verificou?</p>
+        <p>Agora estou indo para desenvolvimento, com foco em banco de dados e queries, enquanto trabalho nas duas áreas em que essa mentalidade mais importa. Em segurança, construo minhas próprias ferramentas de reconhecimento e detecção e pratico em CTFs. Em AI engineering, construo modelos e ferramentas com LLMs, e as avaliações que provam que eles são confiáveis.</p>
+      </div>
+      <ul class="facts">
+        <li><span>Cargo</span><span>QA → Desenvolvedor</span></li>
+        <li><span>Formação</span><span>Ciência da Computação, Mackenzie</span></li>
+        <li><span>Conclusão</span><span>Julho de 2027 (prevista)</span></li>
+        <li><span>Local</span><span>São Paulo, Brasil</span></li>
+        <li><span>Idiomas</span><span>Português, inglês</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projetos" aria-labelledby="proj-h">
+    <h2 id="proj-h">Projetos</h2>
+    <p class="intro">Duas trilhas, um hábito: construir algo e depois tentar quebrar.</p>
+    <div class="legend" aria-label="Legenda de status">
+      <span class="status live">No ar</span>
+      <span class="status wip">Em andamento</span>
+      <span class="status plan">Planejado</span>
+    </div>
+
+    <div class="tracks">
+      <div class="track">
+        <h3>Segurança</h3>
+
+        <article class="proj">
+          <div class="head"><h4>Scanner de portas de rede</h4><span class="status live">No ar</span></div>
+          <p>Scanner de portas inspirado no Nmap, com SYN scan, fallback para TCP connect, banner grabbing para identificar serviços, varredura paralela e relatório exportável.</p>
+          <ul class="stack"><li>Python</li><li>Scapy</li><li>Redes</li><li>Segurança ofensiva</li></ul>
+          <div class="links"><a href="https://github.com/vieira-security/Network-Port-Scanner">Ver código</a></div>
+        </article>
+
+        <article class="proj">
+          <div class="head"><h4>Analisador de logs</h4><span class="status live">No ar</span></div>
+          <p>Ferramenta de blue team que lê logs de acesso do Apache e do Nginx e aponta força bruta, scanners de vulnerabilidade e padrões de DoS, com limites configuráveis.</p>
+          <ul class="stack"><li>Python</li><li>Análise de logs</li><li>Blue team / SOC</li></ul>
+          <div class="links"><a href="https://github.com/vieira-security/-Log-Analyzer">Ver código</a></div>
+        </article>
+
+        <article class="proj">
+          <div class="head"><h4>Security analytics: score de risco por IP</h4><span class="status live">No ar</span></div>
+          <p>Pipeline de dados que transforma logs web brutos numa fila priorizada de IPs suspeitos, com score de risco explicável de 0 a 100 (z-score robusto e Isolation Forest) e um dashboard de triagem.</p>
+          <ul class="stack"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>SQL</li><li>Streamlit</li></ul>
+          <div class="links"><a href="https://github.com/vieira-security/security-analytics">Ver código</a></div>
+        </article>
+
+        <article class="proj">
+          <div class="head"><h4>Prática em CTF e TryHackMe</h4><span class="status wip">Contínuo</span></div>
+          <p>Desafios capture-the-flag e salas práticas de reconhecimento e ataques a aplicações web.</p>
+          <ul class="stack"><li>Nmap</li><li>Burp Suite</li><li>Linux</li></ul>
+        </article>
+      </div>
+
+      <div class="track">
+        <h3>AI engineering</h3>
+
+        <article class="proj">
+          <div class="head"><h4>Edge AI para monitoramento de lavouras</h4><span class="status live">Apresentado</span></div>
+          <p>TCC feito em dupla. Um modelo MobileNetV2 quantizado em INT8 roda num Raspberry Pi 4 para detectar doenças foliares, pragas e estresse hídrico. Treinado no PlantVillage (54.306 imagens, 38 classes). Enviar alertas via LoRaWAN/MQTT em vez de imagens reduziu o tráfego de rede em 99,5%.</p>
+          <ul class="stack"><li>TensorFlow Lite</li><li>Visão computacional</li><li>Raspberry Pi</li><li>MQTT</li></ul>
+          <div class="links"><a href="https://github.com/vieira-security/Edge-AI-Plant-Disease">Ver código</a></div>
+        </article>
+
+        <article class="proj">
+          <div class="head"><h4>Gerador de casos de teste com IA</h4><span class="status wip">Em andamento</span></div>
+          <p>Transforma uma user story em casos de teste estruturados e num esqueleto de teste Playwright, com um conjunto de avaliação que mede quantos critérios de aceite o modelo realmente cobre.</p>
+          <ul class="stack"><li>Python</li><li>FastAPI</li><li>Pydantic</li><li>APIs de LLM</li><li>pytest</li></ul>
+        </article>
+
+        <article class="proj">
+          <div class="head"><h4>Suíte de testes de prompt injection</h4><span class="status plan">Planejado</span></div>
+          <p>Onde as duas trilhas se encontram: uma suíte automatizada que ataca uma aplicação com LLM usando payloads de prompt injection e vazamento de dados, e mostra quais defesas resistem.</p>
+          <ul class="stack"><li>Python</li><li>pytest</li><li>Segurança de LLM</li></ul>
+        </article>
+
+        <article class="proj">
+          <div class="head"><h4>Blog de visão computacional</h4><span class="status live">No ar</span></div>
+          <p>Um semestre de textos sobre fundamentos da imagem, CNNs, detecção de bordas, equalização de histograma e visão em carros autônomos.</p>
+          <ul class="stack"><li>Visão computacional</li><li>CNNs</li><li>Escrita técnica</li></ul>
+          <div class="links"><a href="/">Ler o blog</a></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="foundation">
+      <h3>Base: automação de testes</h3>
+      <div class="row">
+        <article class="proj">
+          <div class="head"><h4>Testes de API da ServeRest</h4><span class="status live">No ar</span></div>
+          <p>Suíte automatizada de testes de API com verificações funcionais e de contrato.</p>
+          <ul class="stack"><li>Java</li><li>RestAssured</li><li>JUnit 5</li><li>Postman</li></ul>
+          <div class="links"><a href="https://github.com/vieira-security/serverest-api-tests">Ver código</a></div>
+        </article>
+        <article class="proj">
+          <div class="head"><h4>Automação E2E com Page Objects</h4><span class="status live">No ar</span></div>
+          <p>Testes end-to-end de interface para um e-commerce de prática, usando o padrão Page Object Model.</p>
+          <ul class="stack"><li>Playwright</li><li>TypeScript</li><li>POM</li></ul>
+          <div class="links"><a href="https://github.com/vieira-security/automation-exercise-pom">Ver código</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificacoes" aria-labelledby="cert-h">
+    <h2 id="cert-h">Certificações</h2>
+    <p class="intro">Meu roadmap de certificações. Atualizo cada status quando passo na prova.</p>
+    <table class="certs">
+      <thead><tr><th>Certificação</th><th>Área</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Microsoft Azure AI Fundamentals<small>Prova AI-901</small></td><td>AI engineering</td><td><span class="status plan">Planejada</span></td></tr>
+        <tr><td>Microsoft Azure AI Apps and Agents Developer Associate<small>Prova AI-103</small></td><td>AI engineering</td><td><span class="status plan">Planejada</span></td></tr>
+        <tr><td>ISTQB Certified Tester Foundation Level<small>CTFL</small></td><td>Qualidade de software</td><td><span class="status plan">Planejada</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="trajetoria" aria-labelledby="jour-h">
+    <h2 id="jour-h">Trajetória</h2>
+    <p class="intro">Como cheguei até aqui e para onde estou indo.</p>
+    <ol class="journey">
+      <li><time datetime="2026-04">Abr–Jul 2026</time><div><h3>Construí minhas próprias ferramentas de segurança</h3><p>Scanner de portas e analisador de logs em Python, depois um pipeline de security analytics com machine learning.</p></div></li>
+      <li><time datetime="2026-09">Set 2026</time><div><h3>Entrei na Double Well como QA</h3><p>Automação de testes com Playwright e TypeScript e UAT em um projeto de fintech.</p></div></li>
+      <li><time datetime="2026-11">Nov 2026</time><div><h3>Migrei para desenvolvimento</h3><p>Mudança para o time de dev, com foco em banco de dados e queries.</p></div></li>
+      <li><time datetime="2026-12">Dez 2026</time><div><h3>Apresentei o TCC e comecei em AI engineering</h3><p>Apresentei o TCC de Edge AI e comecei um plano estruturado: APIs de LLM, RAG, agentes e avaliações.</p></div></li>
+      <li class="next"><time datetime="2027-07">Jul 2027</time><div><h3>Bacharel em Ciência da Computação</h3><p>Conclusão prevista no Mackenzie.</p></div></li>
+      <li class="next"><time>Próximo</time><div><h3>Vaga em segurança e AI engineering</h3><p>Trabalhando em times internacionais e remotos.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="habilidades" aria-labelledby="skills-h">
+    <h2 id="skills-h">Habilidades</h2>
+    <p class="intro">O que eu uso hoje.</p>
+    <div class="skills">
+      <div><h3>Linguagens e dados</h3><ul><li>Python</li><li>TypeScript</li><li>Java</li><li>SQL</li><li>pandas, scikit-learn</li></ul></div>
+      <div><h3>Testes</h3><ul><li>Playwright</li><li>RestAssured, JUnit 5</li><li>Postman</li><li>pytest</li></ul></div>
+      <div><h3>Segurança e IA</h3><ul><li>Nmap, Burp Suite, Scapy</li><li>Análise de logs, detecção de anomalias</li><li>TensorFlow Lite</li><li>APIs de LLM (estudando)</li></ul></div>
+    </div>
+    <div class="beyond">
+      <h3>Além do código</h3>
+      <p>Estou melhorando meu inglês toda semana, com foco em conversação. Nado cinco dias por semana: é o que mantém minha cabeça leve para todo o resto.</p>
+    </div>
+  </section>
+
+  <footer id="contato">
+    <h2>Vamos conversar.</h2>
+    <p class="intro" style="margin:0">Aberto a conversas sobre segurança, AI engineering e vagas remotas.</p>
+    <div class="contact">
+      <a href="https://github.com/vieira-security">GitHub</a>
+    </div>
+    <p class="fine">© 2026 Gabriel Vieira de Sousa</p>
+  </footer>
+</div>
+</body>
+</html>
