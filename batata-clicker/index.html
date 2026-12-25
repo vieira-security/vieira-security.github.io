@@ -208,7 +208,7 @@ const ERAS=[
 {n:'Batatocracia',at:2.5e8,s:'As batatas elegeram um presidente. Você agora é conselheiro. Sem voto.'},
 {n:'Espaço',at:6e9,s:'Marte tem solo ruim. As batatas disseram: "a gente dá um jeito".'},
 {n:'Batata cósmica',at:3e11,s:'Você olha para as estrelas. As estrelas têm casca.'}];
-const FIM=5e13;
+const FIM=2.5e15;
 const GEN=[
 ['Enxada enferrujada','Era do seu avô. Ainda tem o sangue dele.',15,.4,0],
 ['Vizinho aposentado','Planta batata em troca de conversa.',110,3,0],
@@ -274,7 +274,7 @@ const UG=[[['Cabo novo','O velho tinha história. E farpas.'],['Enxada dupla','D
 [['Lua de alho','Combina. Astronomicamente.'],['Anel de cebola','Tecnicamente um anel.'],['Sistema solar completo','O sol está dourando por igual.']],
 [['Horizonte crocante','Quem passa dele não volta. Mas estala.'],['Tempo de forno','Uma hora lá dentro são sete anos aqui.'],['Singularidade temperada','Densidade infinita, sal a gosto.']]];
 /* RITMO: quanto cada era encarece. Aumente para o jogo durar mais */
-const RIT=[1,1.2,1.5,2.4,4,7.5,13,24],META=[1,1,1.2,1.8,3.2,6.5,11,16];
+const RIT=[1,2,5,14,40,110,300,800],META=[1,2,5,14,40,110,300,700];
 GEN.forEach(g=>g[2]=Math.round(g[2]*(g[4]?RIT[g[4]]:1)));UPS.forEach(x=>x[3]*=RIT[x[4]]*(x[4]>1?2:1));DIR.forEach((d,i)=>d[2]*=RIT[Math.min(7,3+i)]/2);ERAS.forEach((e,i)=>e.at*=META[i]);
 const NU=[5,15,40],CU=[12,120,4000];
 GEN.forEach((g,i)=>UG[i].forEach((x,t)=>UPS.push(['g'+i+'abc'[t],x[0],g[0]+' rende o dobro.',+(g[2]*CU[t]).toPrecision(2),g[4],i,NU[t],x[1]])));
@@ -336,7 +336,7 @@ const nA=()=>Object.keys(S.a).length,tq=n=>[()=>S.clk>=n,`Dê ${n.toLocaleString
 ['n2','Segunda safra','Produção +25%.',5e7,4,'A primeira ficou com ciúme.',sempre,['muda','dois'],{pr:1.25}],
 ['n3','Clima controlado','Produção +30%.',1.5e10,6,'Chove só quando elas pedem.',sempre,['muda','raio'],{pr:1.3}],
 ['n4','Gravidade ajustável','Produção +40%.',9e11,7,'Colhe para cima. Economiza coluna.',sempre,['muda','estr'],{pr:1.4}],
-['o0','Galo noturno','Fora do jogo rende por até 4 horas.',2e6,3,'Canta às três. Todos trabalham de raiva.',sempre,['muda','relog'],{of:7200}]
+['o0','Galo noturno','Fora do jogo rende por até 12 horas.',2e6,3,'Canta às três. Todos trabalham de raiva.',sempre,['muda','relog'],{of:14400}]
 ].forEach(x=>UPS.push([x[0],x[1],x[2],+(x[3]*RIT[x[4]]).toPrecision(2),x[4],null,0,x[5],{c:x[6][0],t:x[6][1],k:x[7]},x[8]]));
 /* soma os efeitos das melhorias compradas; só recalcula quando a lista muda */
 let EFu=null,EFn=-1,EF={};const MULT=['cl','pr','rx','pg','hn'];
@@ -348,7 +348,7 @@ const vis=x=>x[4]<=S.era&&(x[5]==null||S.g[x[5]]>=x[6])&&(!x[8]||x[8].c());
 const ARV=[['Raízes',[['r1','Vizinhança amiga','Toda vida começa com 10 enxadas e 10 vizinhos.',2],['r2','Herança','Toda vida começa com 5 mil batatas.',6],['r3','Memória do dedo','Começa com Luva, Dedo treinado e Barraquinha.',12],['r4','Terra fértil','Geradores custam 10% menos.',24]]],
 ['Feira',[['c1','Dedo fantasma','A batata recebe 2 toques por segundo sozinha.',3],['c2','Boa lábia','Direitos e acordos custam metade.',8],['c3','Fila na porta','Cada toque rende o dobro.',16],['c4','Franquia','Produção +25%.',34]]],
 ['Sorte',[['s1','Olho de batata','Batatas raras vêm duas vezes mais.',3],['s2','Febre longa','A batata dourada dura 60 s.',8],['s3','Praga educada','Metade das pragas, triplo do prêmio.',14],['s4','Dourada teimosa','30% de chance de vir outra rara em seguida.',28]]],
-['Casca',[['p1','Casca dura','Produção +25%.',4],['p2','Sono produtivo','Fora do jogo rende 100%, por até 8 horas.',9],['p3','União','A felicidade fica 15 pontos mais alta.',18],['p4','Batata ancestral','Produção +50%.',42]]]];
+['Casca',[['p1','Casca dura','Produção +25%.',4],['p2','Sono produtivo','Fora do jogo rende 100%, por até 24 horas.',9],['p3','União','A felicidade fica 15 pontos mais alta.',18],['p4','Batata ancestral','Produção +50%.',42]]]];
 /* ---------- TIPOS DE BATATA E DESAFIOS ---------- */
 const TIPOS=[{n:'Inglesa',b:'Cada toque rende 25% a mais.',c:['#ffe3a1','#f3bd68','#d49447','#a9682e'],h:'#fff4cf'},
 {n:'Doce',b:'Felicidade 10 pontos mais alta.',c:['#e3b3ab','#c07f82','#965767','#6a394b'],h:'#ffffff'},
@@ -356,7 +356,7 @@ const TIPOS=[{n:'Inglesa',b:'Cada toque rende 25% a mais.',c:['#ffe3a1','#f3bd68
 {n:'Bolinha',b:'Geradores custam 10% menos.',c:['#fff1cd','#efd6a0','#cfae78','#977349'],h:'#ffffff'},
 {n:'Rústica',b:'Espantar pragas paga o triplo.',c:['#cfa97b','#a67d53','#7e5a3a','#573b26'],h:'#e8cda6'},
 {n:'Dourada',b:'Batatas raras vêm 50% mais rápido.',c:['#fff3a6','#ffd84a','#eda828','#b5720f'],h:'#ffffff'}];
-const DES=[['dedo','Sem dedo','Depois do primeiro gerador, tocar não rende nada.',2],['mini','Minimalista','No máximo 15 de cada gerador.',3],['praga','Terra amaldiçoada','As pragas não param de chegar.',4],['greve','Greve permanente','A produção fica pela metade a vida toda.',5]];
+const DES=[['dedo','Sem dedo','Depois do primeiro gerador, tocar não rende nada.',2],['mini','Minimalista','No máximo 25 de cada gerador.',3],['praga','Terra amaldiçoada','As pragas não param de chegar.',4],['greve','Greve permanente','A produção fica pela metade a vida toda.',5]];
 const temTipo=(i,o=S)=>i===0||i===1||DES.some(d=>d[3]===i&&o.dv[d[0]]);
 /* ---------- MISSÕES DO DIA ---------- */
 const MIS=[['clk','Dê 300 toques na batata',300,0],['raras','Pegue 4 batatas raras',4,0],['prg','Espante 3 pragas',3,1],['cp','Compre 40 geradores',40,0],['up','Compre 5 melhorias',5,1],['dc','Responda 2 decisões',2,3],['mr','Colha 1.000 batatas no toque',1000,0]];
@@ -380,8 +380,8 @@ const nU=()=>Object.keys(S.u).length,min5=q=>()=>S.g.filter(x=>x>=q).length;
 ACH.forEach(a=>{a[4]=T[a[0]]||0;if(V[a[0]]){const[v,m]=V[a[0]];a[5]=()=>[v(),m]}})}
 cond('e2','Saiu do quintal','Chegue à Era 2',0,()=>S.era>=1);C2('mi1','Primeiro milhão','Colha 1 milhão de batatas no total',0,()=>S.all,1e6);C2('cr1','Na mosca','Acerte 10 toques críticos',0,()=>S.crt,10);C2('u10','Freguês','Tenha 10 melhorias na mesma vida',0,nU,10);C2('dia3','De volta','Jogue em 3 dias diferentes, sem precisar ser seguidos',0,()=>S.nd,3);
 cond('e6','Posse presidencial','Chegue à Era 6',1,()=>S.era>=5);C2('clk25','Tendinite honorária','Dê 25.000 toques no total',1,()=>S.clk,25e3);C2('cr2','Pontaria','Acerte 250 toques críticos',1,()=>S.crt,250);C2('fer2','Chapa quente','Ferva a batata 50 vezes',1,()=>S.qt,50);C2('u60','Carrinho cheio','Tenha 60 melhorias na mesma vida',1,nU,60);C2('g50','Meia centena','Tenha 50 unidades de 5 geradores',1,min5(50),5);C2('tri','Trilionário de casca','Colha 1 trilhão de batatas no total',1,()=>S.all,1e12);C2('dia7','Da casa','Jogue em 7 dias diferentes',1,()=>S.nd,7);cond('paz2','Paz social','Chegue à Era 6 sem nenhuma greve na vida',1,()=>S.era>=5&&S.gv===0);C2('exo2','Terror dos besouros','Espante 100 pragas',1,()=>S.prg,100);C2('con2','Eminência parda','Responda 60 decisões',1,()=>S.dc,60);
-C2('clk100','Dedo de titânio','Dê 100.000 toques no total',2,()=>S.clk,1e5);C2('cr3','Cirurgião de batata','Acerte 2.000 toques críticos',2,()=>S.crt,2e3);C2('cac2','Colecionador','Pegue 300 batatas raras',2,()=>S.raras,300);C2('u100','Quase a loja toda','Tenha 100 melhorias na mesma vida',2,nU,100);C2('g100','Cem de cinco','Tenha 100 unidades de 5 geradores',2,min5(100),5);C2('mis20','Funcionário exemplar','Complete as 3 missões em 20 dias',2,()=>S.md,20);cond('vel','Apressado come cru','Zere uma vida em menos de 40 minutos',2,()=>S.zt>0&&S.zt<2400);C2('vid20','Vigésima geração','Replante 20 vezes',2,()=>S.res,20);cond('ava','Mão de vaca','Chegue à Era 5 sem comprar nenhuma melhoria na vida',2,()=>S.era>=4&&S.uv===0);C2('dia30','Raiz profunda','Jogue em 30 dias diferentes',2,()=>S.nd,30);C2('qua','Celeiro do mundo','Colha 1 quatrilhão de batatas no total',2,()=>S.all,1e15);
-C2('u121','Fechou a loja',`Tenha as ${UPS.length} melhorias na mesma vida`,3,nU,UPS.length);C2('clk250','O Dedo Eterno','Dê 250.000 toques no total',3,()=>S.clk,25e4);cond('vel2','Batata a jato','Zere uma vida em menos de 15 minutos',3,()=>S.zt>0&&S.zt<900);cond('des2','Desafio? Que desafio?','Vença um desafio em menos de 10 minutos',3,()=>S.dt>0&&S.dt<600);cond('zen','Mestre zen','Chegue à Era 8 com no máximo 50 toques na vida',3,()=>S.era>=7&&S.cv<=50);C2('cac3','Lenda da colheita','Pegue 1.500 batatas raras',3,()=>S.raras,1500);C2('g200','Império','Tenha 200 unidades de 3 geradores',3,min5(200),3);C2('qui','Além da conta','Colha 1 quintilhão de batatas no total',3,()=>S.all,1e18);C2('dia100','Patrimônio histórico','Jogue em 100 dias diferentes',3,()=>S.nd,100);C2('vid50','Árvore genealógica','Replante 50 vezes',3,()=>S.res,50);
+C2('clk100','Dedo de titânio','Dê 100.000 toques no total',2,()=>S.clk,1e5);C2('cr3','Cirurgião de batata','Acerte 2.000 toques críticos',2,()=>S.crt,2e3);C2('cac2','Colecionador','Pegue 300 batatas raras',2,()=>S.raras,300);C2('u100','Quase a loja toda','Tenha 100 melhorias na mesma vida',2,nU,100);C2('g100','Cem de cinco','Tenha 100 unidades de 5 geradores',2,min5(100),5);C2('mis20','Funcionário exemplar','Complete as 3 missões em 20 dias',2,()=>S.md,20);cond('vel','Apressado come cru','Zere uma vida em menos de 3 horas',2,()=>S.zt>0&&S.zt<10800);C2('vid20','Vigésima geração','Replante 20 vezes',2,()=>S.res,20);cond('ava','Mão de vaca','Chegue à Era 5 sem comprar nenhuma melhoria na vida',2,()=>S.era>=4&&S.uv===0);C2('dia30','Raiz profunda','Jogue em 30 dias diferentes',2,()=>S.nd,30);C2('qua','Celeiro do mundo','Colha 1 quatrilhão de batatas no total',2,()=>S.all,1e15);
+C2('u121','Fechou a loja',`Tenha as ${UPS.length} melhorias na mesma vida`,3,nU,UPS.length);C2('clk250','O Dedo Eterno','Dê 250.000 toques no total',3,()=>S.clk,25e4);cond('vel2','Batata a jato','Zere uma vida em menos de 1 hora',3,()=>S.zt>0&&S.zt<3600);cond('des2','Desafio? Que desafio?','Vença um desafio em menos de 30 minutos',3,()=>S.dt>0&&S.dt<1800);cond('zen','Mestre zen','Chegue à Era 8 com no máximo 50 toques na vida',3,()=>S.era>=7&&S.cv<=50);C2('cac3','Lenda da colheita','Pegue 1.500 batatas raras',3,()=>S.raras,1500);C2('g200','Império','Tenha 200 unidades de 3 geradores',3,min5(200),3);C2('qui','Além da conta','Colha 1 quintilhão de batatas no total',3,()=>S.all,1e18);C2('dia100','Patrimônio histórico','Jogue em 100 dias diferentes',3,()=>S.nd,100);C2('vid50','Árvore genealógica','Replante 50 vezes',3,()=>S.res,50);
 cond('s1','Pare de me cutucar','Cutucou o narrador 20 vezes',1,()=>S.nt>=20,1);cond('s2','Sem criatividade','Batizou a fazenda de Batata',1,()=>S.nome.trim().toLowerCase()==='batata',1);cond('s3','Olhar sem tocar','Ficou 5 minutos só olhando, com o jogo aberto',1,()=>started&&ocioso>300,1);cond('s4','Raio no mesmo lugar','Acertou 3 críticos seguidos',2,()=>S.c3>0,1);cond('s5','Greve da greve','Teve uma batata dourada durante uma greve',1,()=>S.gre&&ouro>0,1);
 C2('plat','Batata Suprema','Consiga todas as outras conquistas',3,()=>Object.keys(S.a).filter(k=>k!=='plat').length,ACH.length);
 let ACu=null,ACn=-1,ACb=0;const achB=()=>{const n=Object.keys(S.a).length;if(ACu===S.a&&ACn===n)return ACb;ACu=S.a;ACn=n;return ACb=ACH.reduce((s,a)=>s+(S.a[a[0]]?AB[a[4]]:0),0)};
@@ -389,19 +389,19 @@ function listaConquistas(){const nn=Object.keys(S.a).length;return `<h2>Conquist
 
 const NOMES=['Batatal do Vizinho','Sítio Casca Grossa','Fazenda Purê da Alegria','Roça do Tubérculo','Chácara Boa Fritura','Rancho Sem Glúten','Horta Duvidosa','Granja sem Galinha'];
 /* ---------- ESTADO ---------- */
-const novo=()=>({v:1,mg:2,b:0,run:0,all:0,era:0,g:GEN.map(()=>0),u:{},d:0,hap:70,gre:0,greves:0,ig:0,clk:0,raras:0,chefs:0,prg:0,cp:0,up:0,dc:0,mr:0,md:0,res:0,sem:0,gas:0,tree:{},bf:[],mi:null,rv:{},tut:0,a:{},fim:0,qt:0,crt:0,c3:0,nt:0,sus:0,nd:0,ud:'',zt:0,zv:0,dt:0,cv:0,gv:0,uv:0,des:'',dv:{},tb:0,nome:pick(NOMES),tp:0,snd:1,mus:1,t:0,last:Date.now()});
+const novo=()=>({v:1,mg:3,b:0,run:0,all:0,era:0,g:GEN.map(()=>0),u:{},d:0,hap:70,gre:0,greves:0,ig:0,clk:0,raras:0,chefs:0,prg:0,cp:0,up:0,dc:0,mr:0,md:0,res:0,sem:0,gas:0,tree:{},bf:[],mi:null,rv:{},tut:0,a:{},fim:0,qt:0,crt:0,c3:0,nt:0,sus:0,nd:0,ud:'',zt:0,zv:0,dt:0,cv:0,gv:0,uv:0,des:'',dv:{},tb:0,nome:pick(NOMES),tp:0,snd:1,mus:1,t:0,last:Date.now()});
 const FICA=['res','sem','gas','tree','all','ig','clk','raras','chefs','prg','cp','up','dc','mr','md','mi','rv','greves','a','fim','nome','snd','mus','tut','tp','tb','qt','dv','crt','c3','nt','sus','nd','ud','zt','dt'];
 let S=novo(),aba='',fl='alb',lj=0,qtd=1,sel='',ouro=0,praga=null,proxR=45,proxP=80,proxD=70,combo=0,quente=0,ultT=0,frio=0,ocioso=0,c3s=0,eraV=0;
 const tem=k=>S.tree[k]?1:0,bon=i=>S.tp===i&&S.tb<=0?1:0,desc=()=>(tem('r4')?.9:1)*(bon(3)?.9:1);
 const cost=(i,n=1)=>GEN[i][2]*desc()*1.15**S.g[i]*(1.15**n-1)/.15;
 const maxN=i=>Math.max(0,Math.floor(Math.log(S.b*.15/(GEN[i][2]*desc()*1.15**S.g[i])+1)/Math.log(1.15)));
-const teto=i=>S.des==='mini'?Math.max(0,15-S.g[i]):1/0;
+const teto=i=>S.des==='mini'?Math.max(0,25-S.g[i]):1/0;
 const qn=i=>Math.max(1,Math.min(teto(i),qtd||maxN(i)));
 const mil=n=>2**Math.floor(n/25);
 const u=k=>S.u[k]?1:0,gu=i=>2**(u('g'+i+'a')+u('g'+i+'b')+u('g'+i+'c')+u('g'+i+'e')+u('g'+i+'f'))*(u('g'+i+'d')?1.5:1);
 /* saves antigos: a semente passou a valer mais cara. Quem já tem poder na árvore não perde nenhum */
-let pesou=0;const migra=s=>{if(!s.mg){s.sem=Math.round(s.sem*3.5);s.mg=1}if(s.mg<2){if(s.sem)pesou=1;s.gas=ARV.reduce((t,[,l])=>t+l.reduce((q,x)=>q+(s.tree[x[0]]?x[3]:0),0),0);if(s.sem)s.sem=Math.max(1,Math.round(s.sem/12));s.gas=Math.min(s.gas,s.sem);s.mg=2}};
-const recado=()=>{if(pesou)diz('Balança nova','As sementes foram pesadas de novo: agora são menos, e o fim ficou mais difícil. Seus poderes continuam.');pesou=0};
+let pesou=0;const migra=s=>{if(!s.mg){s.sem=Math.round(s.sem*3.5);s.mg=1}if(s.mg<2){if(s.sem)pesou=1;s.gas=ARV.reduce((t,[,l])=>t+l.reduce((q,x)=>q+(s.tree[x[0]]?x[3]:0),0),0);if(s.sem)s.sem=Math.max(1,Math.round(s.sem/12));s.gas=Math.min(s.gas,s.sem);s.mg=2}if(s.mg<3){if(s.run>600||s.res)pesou=1;s.zt=s.dt=0;s.mg=3}};
+const recado=()=>{if(pesou)diz('Universo maior','O jogo ficou bem mais longo: tudo custa mais e o fim está mais distante. Seus poderes e conquistas continuam.');pesou=0};
 const semp=()=>(1+S.sem*.01)*(1+achB()+efs().fa*Object.keys(S.a).length);
 const acordo=()=>tem('c2')?.5:1;
 const base=()=>efs().pr*(bon(2)?1.2:1)*(u('frit')?1.25:1)*(tem('c4')?1.25:1)*(u('primo')?1.1:1)*(u('adubo')?1.5:1)*(u('mist')?2:1)*(u('pure')?2:1)*(u('amido')?3:1)*(tem('p1')?1.25:1)*(tem('p4')?1.5:1)*semp();
@@ -412,7 +412,7 @@ const pps=()=>ren()*humor()*(S.gre||S.des==='greve'?.5:1)*(quente>0?1.5+efs().qp
 const clique=()=>S.des==='dedo'&&S.g.some(x=>x)?0:(bon(0)?1.25:1)*(quente>0?3:1)*(efs().cl*(tem('c3')?2:1)*(u('luva')?2:1)*(u('dedo')?3:1)*semp()*(ouro>0?7:1)+pps()*(.03*u('bio')+.05*u('dcos')+efs().cp));
 const dirC=()=>DIR[S.d][2]*acordo();
 const alvo=()=>Math.max(0,Math.min(100,64-(S.era-2)*20+S.d*15+tem('p3')*15+bon(1)*10+efs().ha));
-const sementes=()=>S.run<1e6?0:Math.max(1,Math.floor(.6*(S.run/1e6)**.22));
+const sementes=()=>S.run<1e10?0:Math.max(1,Math.floor(.35*(S.run/1e6)**.22));
 const meta=i=>i>7?FIM:ERAS[i].at;
 const segs=(s,min=2e3)=>Math.max(min,ren()*s);
 const negCusto=()=>segs(45,5e3)*acordo();
@@ -683,7 +683,7 @@ const dica=()=>PASSOS[S.tut]?.[1]||'';
 function tutor(){while(PASSOS[S.tut]?.[0]()){S.tut++;toca('ok')}const q=PASSOS[S.tut]?.[2]();document.querySelectorAll('.aqui').forEach(e=>q&&e.matches(q)||e.classList.remove('aqui'));if(q)document.querySelector(q)?.classList.add('aqui')}
 
 /* ---------- A TELA APARECE AOS POUCOS ---------- */
-const APARECE=[['loja',()=>S.b>=15||S.g[0]>0,'#loja,#nav'],['lav',()=>S.g.some(x=>x),'#vit'],['mid',()=>S.era>2,'#mid,#nav [data-t=mid]','Humor das batatas','Feliz produz mais. Brava faz greve.'],['mel',()=>S.run>=40&&S.g[0]>0,'#lt'],['era',()=>S.era>0,'#news,#bar,#nav [data-t=alb]','Plantão','Agora você é notícia. As missões do dia ficam no troféu.'],['sem',()=>S.run>=1e6||S.res>0,'[data-t=sem]','Sementes Ancestrais','Já dá para replantar. Veja no broto. Sem pressa, elas esperam.']];
+const APARECE=[['loja',()=>S.b>=15||S.g[0]>0,'#loja,#nav'],['lav',()=>S.g.some(x=>x),'#vit'],['mid',()=>S.era>2,'#mid,#nav [data-t=mid]','Humor das batatas','Feliz produz mais. Brava faz greve.'],['mel',()=>S.run>=40&&S.g[0]>0,'#lt'],['era',()=>S.era>0,'#news,#bar,#nav [data-t=alb]','Plantão','Agora você é notícia. As missões do dia ficam no troféu.'],['sem',()=>S.run>=1e10||S.res>0,'[data-t=sem]','Sementes Ancestrais','Já dá para replantar. Veja no broto. Sem pressa, elas esperam.']];
 function revela(){let n=0;for(const[k,c,q,a,b]of APARECE){if(!S.rv[k]&&c()){S.rv[k]=1;n=1;if(started){if(a)diz(a,b);const y=q;setTimeout(()=>document.querySelectorAll(y).forEach(e=>{e.classList.add('surge');setTimeout(()=>e.classList.remove('surge'),500)}))}}cls($('app'),'v-'+k,S.rv[k]&&(k!=='mid'||S.era>2))}return n}
 /* ---------- TELAS ---------- */
 const F=n=>n<1e9?Math.floor(n).toLocaleString('pt-BR'):f(n);
@@ -716,7 +716,7 @@ function folha(){const e=$('fol'),t=e.scrollTop;let h=FX;
   if(fl==='alb'){missoes();h+=`<button class="b y" id="bct" data-k="ocar">Criar cartão para postar</button><h2>Missões de hoje</h2><p>Cada uma paga 3 minutos de produção. As três juntas dão 3 Sementes Ancestrais. Mudam à meia-noite.</p>`+S.mi.k.map(k=>{const m=MIS.find(x=>x[0]===k),v=Math.min(m[2],S[k]-S.mi.b[k]),d=S.mi.f[k];return `<div class="c ${d?'done':''}"><h3>${m[1]}</h3><span class="p">${d?'Feita':f(v)+' de '+f(m[2])}</span><span class="g"><i style="width:${d?100:v/m[2]*100}%"></i></span></div>`}).join('');
     h+=`<h2>Estatísticas</h2><dl><dt>Total colhido</dt><dd id="e0"></dd><dt>Toques</dt><dd id="e1"></dd><dt>Batatas raras</dt><dd>${S.raras}</dd><dt>Replantios</dt><dd>${S.res}</dd><dt>Conquistas</dt><dd>${Object.keys(S.a).length} de ${ACH.length}</dd></dl>`;
     h+=listaConquistas()}
-  if(fl==='sem'){const n=sementes();h+=`<h2>Sementes Ancestrais: ${livre()}</h2><p>Você já ganhou ${S.sem} e cada uma dá +1% de produção para sempre, mesmo depois de gasta. Quanto mais longe a vida for, mais sementes ela dá.</p><button class="b y" data-k="rep" ${n?'':'disabled'}>${n?`Replantar e ganhar ${n} semente${n>1?'s':''}`:'Colha 1 milhão nesta vida para replantar'}</button><p>${S.des?'Desafio em andamento: '+DES.find(d=>d[0]===S.des)[1]+'.':'Ao replantar, você pode escolher um desafio e ganhar um tipo novo de batata.'} Vencidos: ${Object.keys(S.dv).length} de ${DES.length}.</p>${S.des?'<button class="b" data-k="odes">Desistir do desafio</button>':''}`;
+  if(fl==='sem'){const n=sementes();h+=`<h2>Sementes Ancestrais: ${livre()}</h2><p>Você já ganhou ${S.sem} e cada uma dá +1% de produção para sempre, mesmo depois de gasta. Quanto mais longe a vida for, mais sementes ela dá.</p><button class="b y" data-k="rep" ${n?'':'disabled'}>${n?`Replantar e ganhar ${n} semente${n>1?'s':''}`:'Colha 10 bilhões nesta vida para replantar'}</button><p>${S.des?'Desafio em andamento: '+DES.find(d=>d[0]===S.des)[1]+'.':'Ao replantar, você pode escolher um desafio e ganhar um tipo novo de batata.'} Vencidos: ${Object.keys(S.dv).length} de ${DES.length}.</p>${S.des?'<button class="b" data-k="odes">Desistir do desafio</button>':''}`;
     for(const[t,l]of ARV)h+=`<div class="arv"><h3>${t}</h3>${l.map((x,i)=>{const f1=S.tree[x[0]],ab=!i||S.tree[l[i-1][0]];return `<button class="no ${f1?'fe':ab&&livre()>=x[3]?'ok':ab?'':'tr0'}" data-k="t${x[0]}"><b>${x[1]}</b><p>${x[2]}</p><b>${f1?'Seu para sempre':ab?x[3]+' sementes':'Compre o anterior'}</b></button>`}).join('')}</div>`}
   if(fl==='opc')h+=`<h2>Tipo de batata</h2><p>${S.tb>0?`O bônus da batata ${TIPOS[S.tp].n.toLowerCase()} começa em ${Math.ceil(S.tb/60)} min.`:'O bônus vale só para a batata em uso e começa 3 minutos depois da troca.'}</p><div class="tps">${TIPOS.map((z,i)=>{const o=temTipo(i),d=DES.find(d=>d[3]===i);return `<button class="op ${S.tp===i?'on':''}" data-k="p${i}" ${o?'':'disabled'} aria-pressed="${S.tp===i}">${tipoImg(i,!o)}<span>${o?z.n:'???'}<small>${o?z.b:'Vença o desafio '+d[1]+'.'}</small></span></button>`}).join('')}</div><h2>Opções</h2><div class="row"><button class="b ${S.snd?'y':''}" data-k="osnd">Som: ${S.snd?'ligado':'desligado'}</button><button class="b ${S.mus?'y':''}" data-k="omus">Música: ${S.mus?'ligada':'desligada'}</button></div><button class="b" data-k="onom">Trocar o nome da fazenda</button><button class="b" data-k="osav">Salvar agora</button><div class="row"><button class="b" data-k="ocop">Copiar código de backup</button><button class="b" data-k="ores">Restaurar de um código</button></div><button class="b k" data-k="ozer">Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p>`;
   e.innerHTML=h;e.scrollTop=t}
@@ -818,7 +818,7 @@ function vence(){S.dt=S.dt?Math.min(S.dt,S.t):S.t;const d=DES.find(d=>d[0]===S.d
 const tipoImg=(i,som)=>img(grande(0,2,0,i)).replace('class="px"',`class="px ${som?'sb':''}"`);
 /* ---------- VOLTA AO JOGO ---------- */
 const ABS=[['A batata rolou meio metro. Ninguém viu. Todos comentam.','Uma minhoca pediu informação e foi embora.'],['O trator tentou fugir. Faltou diesel e coragem.','Os vizinhos fizeram uma reunião sobre você. Teve bolo.'],['A fábrica trabalhou sozinha e pediu para não contar.','Alguém deixou a chaminé ligada. Era a chaminé.'],['As batatas trocaram de lugar. Você não vai descobrir quais.','Ouviram risadas na terra. Eram abafadas.'],['Fundaram outro sindicato, para fiscalizar o primeiro.','Teve casamento na Igreja da Santa Batata. A noiva era você, em foto.'],['O presidente discursou por nove horas. A plateia brotou.','Seu cargo de conselheiro foi extinto e recriado três vezes.'],['Marte ligou a cobrar.','Um foguete-batata voltou com um a mais dentro.'],['O universo assou um pouco do lado esquerdo.','Você ficou fora alguns minutos. Para elas, foram eras.']];
-function ausente(s){if(s<30)return;const n=ren()*humor()*Math.min(s,tem('p2')?28800:7200+efs().of)*(tem('p2')?1:.5);if(n<1)return;add(n);
+function ausente(s){if(s<30)return;const n=ren()*humor()*Math.min(s,tem('p2')?86400:28800+efs().of)*(tem('p2')?1:.5);if(n<1)return;add(n);S.t+=s;
   if(s<300||$('dlg').open||$('fim').className){diz('Enquanto você não olhava','As batatas renderam '+f(n)+' sozinhas.');return}
   const m=Math.floor(s/60),h=Math.floor(m/60);janela(`${batata(S.era)}<h2>Enquanto você estava fora</h2><p class="ce">${h>47?Math.floor(h/24)+' dias':h?h+' h '+m%60+' min':m+' min'} se passaram e as batatas renderam</p><p class="gr">+${F(n)}</p><p class="ce">Plantão: ${pick(ABS[S.era])}</p>`,[['Colher','','y']])}
 /* ---------- BACKUP ---------- */
