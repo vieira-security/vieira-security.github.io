@@ -1,0 +1,18 @@
+{
+  "id": "/batata-clicker/",
+  "name": "Batata Clicker",
+  "short_name": "Batata",
+  "description": "Clique até ela pedir direitos trabalhistas.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#24130c",
+  "theme_color": "#24130c",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone-mascara.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

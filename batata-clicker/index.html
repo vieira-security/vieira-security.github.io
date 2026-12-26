@@ -5,7 +5,7 @@
 <meta name="description" content="Clique até ela pedir direitos trabalhistas. Um clicker de batata em pixel art, de graça no navegador.">
 <link rel="canonical" href="https://vieira-security.github.io/batata-clicker/">
 <link rel="icon" type="image/png" href="icone.png">
-<link rel="apple-touch-icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone-192.png">
 <meta name="theme-color" content="#24130c">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -20,7 +20,14 @@
 <meta name="twitter:title" content="Batata Clicker">
 <meta name="twitter:description" content="Clique até ela pedir direitos trabalhistas. Um clicker de batata em pixel art, de graça no navegador.">
 <meta name="twitter:image" content="https://vieira-security.github.io/batata-clicker/previa.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+20&display=swap">
+<link rel="alternate" hreflang="pt-BR" href="https://vieira-security.github.io/batata-clicker/">
+<link rel="alternate" hreflang="en" href="https://vieira-security.github.io/batata-clicker/en/">
+<link rel="alternate" hreflang="x-default" href="https://vieira-security.github.io/batata-clicker/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonte.woff2" as="font" type="font/woff2" crossorigin>
+<script>/* quem chega sem português no aparelho vai para a versão em inglês; a escolha feita nas opções vale mais */
+try{const i=localStorage.getItem('batata-idioma');if(i==='en'||!i&&!localStorage.getItem('batata-clicker')&&!/^pt/i.test(navigator.language)){localStorage.setItem('batata-idioma','en');location.replace('en/')}}catch{}</script>
+<style>@font-face{font-family:"Jersey 20";src:url(fonte.woff2) format("woff2");font-display:swap}</style>
 <style>
 :root{color-scheme:dark;--soil:#24130c;--ink:#fff3dc;--dk:#2f190e;--dim:#e3c8a6;--must:#f0b93f;--ket:#b8402e;--ok:#f0b93f;--nv:0px}
 *{box-sizing:border-box;min-width:0}
@@ -88,7 +95,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2
 .vz{padding:18px;text-align:center;color:var(--dim)}
 </style>
 <main id="stage"><canvas id="cv" aria-hidden="true"></canvas>
-<div id="hud"><button id="nome" title="Trocar o nome"></button><div id="nb">0</div><p>+ <span id="pps">0</span> por segundo</p><div id="buf"></div></div>
+<div id="hud"><button id="nome" title="Trocar o nome"></button><div id="nb">0</div><p>+ <span id="pps">0</span> por segundo</p><button id="alv"></button><div id="buf"></div></div>
 <button id="pot" aria-label="Colher batata"></button><div id="evs"></div><div id="cen" aria-hidden="true"></div></main>
 <section id="vit" aria-label="Lavoura"></section>
 
@@ -187,6 +194,9 @@ dialog textarea{width:100%;height:110px;margin:10px 0 4px;padding:8px;font:16px/
 @media(min-width:760px){.lt p{padding:0 14px}}
 @media(max-width:759px){#nav{background:#1b0e09;gap:7px;padding:4px 8px 5px;border-radius:22px;box-shadow:none!important}#nav button{border-radius:18px;background:#3b271c;box-shadow:inset 0 -3px 0 #0004}#nav .on{background:var(--must);box-shadow:inset 0 -3px 0 #a87a1c}#nav .dot::after{top:2px;right:8px}
 #mid,#loja,#fol{border-radius:24px 24px 0 0;clip-path:none}#loja{padding-top:2px}#app{padding:0 5px 4px}#stage,#vit,#bar,#nar{border-radius:16px}}
+#alv{pointer-events:auto;color:var(--dim);font-size:18px;line-height:1.05;text-shadow:inherit;padding:1px 10px 3px;max-width:100%}#alv:empty{display:none}.bx0 #alv{padding-left:0}#alv.ja{color:var(--must)}
+#mus{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}#mus span{display:grid;place-items:center;background:#33231a;border-radius:12px;padding:5px 0}#mus .px{width:36px}#mus .sb{filter:none}#mus .sb .px{filter:brightness(0) opacity(.45)}#exp>p b{color:var(--ink)}#exp .c{border-radius:14px}
+#idi{display:grid;place-items:center;text-decoration:none;color:var(--ink)}dialog .op:has(>span:only-child){grid-template-columns:1fr;padding:8px 14px}dialog>.px:first-child{display:block}
 </style>
 <section id="dec" role="alertdialog" aria-live="assertive"></section>
 <div id="fim"></div>
@@ -382,15 +392,15 @@ cond('e2','Saiu do quintal','Chegue à Era 2',0,()=>S.era>=1);C2('mi1','Primeiro
 cond('e6','Posse presidencial','Chegue à Era 6',1,()=>S.era>=5);C2('clk25','Tendinite honorária','Dê 25.000 toques no total',1,()=>S.clk,25e3);C2('cr2','Pontaria','Acerte 250 toques críticos',1,()=>S.crt,250);C2('fer2','Chapa quente','Ferva a batata 50 vezes',1,()=>S.qt,50);C2('u60','Carrinho cheio','Tenha 60 melhorias na mesma vida',1,nU,60);C2('g50','Meia centena','Tenha 50 unidades de 5 geradores',1,min5(50),5);C2('tri','Trilionário de casca','Colha 1 trilhão de batatas no total',1,()=>S.all,1e12);C2('dia7','Da casa','Jogue em 7 dias diferentes',1,()=>S.nd,7);cond('paz2','Paz social','Chegue à Era 6 sem nenhuma greve na vida',1,()=>S.era>=5&&S.gv===0);C2('exo2','Terror dos besouros','Espante 100 pragas',1,()=>S.prg,100);C2('con2','Eminência parda','Responda 60 decisões',1,()=>S.dc,60);
 C2('clk100','Dedo de titânio','Dê 100.000 toques no total',2,()=>S.clk,1e5);C2('cr3','Cirurgião de batata','Acerte 2.000 toques críticos',2,()=>S.crt,2e3);C2('cac2','Colecionador','Pegue 300 batatas raras',2,()=>S.raras,300);C2('u100','Quase a loja toda','Tenha 100 melhorias na mesma vida',2,nU,100);C2('g100','Cem de cinco','Tenha 100 unidades de 5 geradores',2,min5(100),5);C2('mis20','Funcionário exemplar','Complete as 3 missões em 20 dias',2,()=>S.md,20);cond('vel','Apressado come cru','Zere uma vida em menos de 3 horas',2,()=>S.zt>0&&S.zt<10800);C2('vid20','Vigésima geração','Replante 20 vezes',2,()=>S.res,20);cond('ava','Mão de vaca','Chegue à Era 5 sem comprar nenhuma melhoria na vida',2,()=>S.era>=4&&S.uv===0);C2('dia30','Raiz profunda','Jogue em 30 dias diferentes',2,()=>S.nd,30);C2('qua','Celeiro do mundo','Colha 1 quatrilhão de batatas no total',2,()=>S.all,1e15);
 C2('u121','Fechou a loja',`Tenha as ${UPS.length} melhorias na mesma vida`,3,nU,UPS.length);C2('clk250','O Dedo Eterno','Dê 250.000 toques no total',3,()=>S.clk,25e4);cond('vel2','Batata a jato','Zere uma vida em menos de 1 hora',3,()=>S.zt>0&&S.zt<3600);cond('des2','Desafio? Que desafio?','Vença um desafio em menos de 30 minutos',3,()=>S.dt>0&&S.dt<1800);cond('zen','Mestre zen','Chegue à Era 8 com no máximo 50 toques na vida',3,()=>S.era>=7&&S.cv<=50);C2('cac3','Lenda da colheita','Pegue 1.500 batatas raras',3,()=>S.raras,1500);C2('g200','Império','Tenha 200 unidades de 3 geradores',3,min5(200),3);C2('qui','Além da conta','Colha 1 quintilhão de batatas no total',3,()=>S.all,1e18);C2('dia100','Patrimônio histórico','Jogue em 100 dias diferentes',3,()=>S.nd,100);C2('vid50','Árvore genealógica','Replante 50 vezes',3,()=>S.res,50);
-cond('s1','Pare de me cutucar','Cutucou o narrador 20 vezes',1,()=>S.nt>=20,1);cond('s2','Sem criatividade','Batizou a fazenda de Batata',1,()=>S.nome.trim().toLowerCase()==='batata',1);cond('s3','Olhar sem tocar','Ficou 5 minutos só olhando, com o jogo aberto',1,()=>started&&ocioso>300,1);cond('s4','Raio no mesmo lugar','Acertou 3 críticos seguidos',2,()=>S.c3>0,1);cond('s5','Greve da greve','Teve uma batata dourada durante uma greve',1,()=>S.gre&&ouro>0,1);
+cond('s1','Pare de me cutucar','Cutucou o narrador 20 vezes',1,()=>S.nt>=20,1);cond('s2','Sem criatividade','Batizou a fazenda de Batata',1,()=>['batata','potato'].includes(S.nome.trim().toLowerCase()),1);cond('s3','Olhar sem tocar','Ficou 5 minutos só olhando, com o jogo aberto',1,()=>started&&ocioso>300,1);cond('s4','Raio no mesmo lugar','Acertou 3 críticos seguidos',2,()=>S.c3>0,1);cond('s5','Greve da greve','Teve uma batata dourada durante uma greve',1,()=>S.gre&&ouro>0,1);
 C2('plat','Batata Suprema','Consiga todas as outras conquistas',3,()=>Object.keys(S.a).filter(k=>k!=='plat').length,ACH.length);
 let ACu=null,ACn=-1,ACb=0;const achB=()=>{const n=Object.keys(S.a).length;if(ACu===S.a&&ACn===n)return ACb;ACu=S.a;ACn=n;return ACb=ACH.reduce((s,a)=>s+(S.a[a[0]]?AB[a[4]]:0),0)};
 function listaConquistas(){const nn=Object.keys(S.a).length;return `<h2>Conquistas: ${nn} de ${ACH.length}</h2><p>Elas aumentam sua produção para sempre. Hoje: +${Math.round(achB()*100)}%.</p>`+RAR0.map((r,t)=>{const l=ACH.filter(a=>a[4]===t),q=l.filter(a=>S.a[a[0]]).length;return `<h3 class="rt r${t}">${r} <small>${q} de ${l.length}, +${AB[t]*100}% cada</small></h3>`+l.sort((a,b)=>(S.a[b[0]]||0)-(S.a[a[0]]||0)).map(a=>{const f1=S.a[a[0]],p=!f1&&!a[6]&&a[5]?.();return `<div class="c r${t} ${f1?'done':'off'}"><h3>${f1||!a[6]?a[1]:'???'}</h3><span class="p">${f1?'Feita':p?f(Math.min(p[0],p[1]))+' de '+f(p[1]):''}</span><p>${f1||!a[6]?a[2]:'Secreta. Só descobre quem faz.'}</p>${p?`<span class="g"><i style="width:${Math.min(100,p[0]/p[1]*100)}%"></i></span>`:''}</div>`}).join('')}).join('')}
 
 const NOMES=['Batatal do Vizinho','Sítio Casca Grossa','Fazenda Purê da Alegria','Roça do Tubérculo','Chácara Boa Fritura','Rancho Sem Glúten','Horta Duvidosa','Granja sem Galinha'];
 /* ---------- ESTADO ---------- */
-const novo=()=>({v:1,mg:3,b:0,run:0,all:0,era:0,g:GEN.map(()=>0),u:{},d:0,hap:70,gre:0,greves:0,ig:0,clk:0,raras:0,chefs:0,prg:0,cp:0,up:0,dc:0,mr:0,md:0,res:0,sem:0,gas:0,tree:{},bf:[],mi:null,rv:{},tut:0,a:{},fim:0,qt:0,crt:0,c3:0,nt:0,sus:0,nd:0,ud:'',zt:0,zv:0,dt:0,cv:0,gv:0,uv:0,des:'',dv:{},tb:0,nome:pick(NOMES),tp:0,snd:1,mus:1,t:0,last:Date.now()});
-const FICA=['res','sem','gas','tree','all','ig','clk','raras','chefs','prg','cp','up','dc','mr','md','mi','rv','greves','a','fim','nome','snd','mus','tut','tp','tb','qt','dv','crt','c3','nt','sus','nd','ud','zt','dt'];
+const novo=()=>({v:1,mg:3,b:0,run:0,all:0,era:0,g:GEN.map(()=>0),u:{},d:0,hap:70,gre:0,greves:0,ig:0,clk:0,raras:0,chefs:0,prg:0,cp:0,up:0,dc:0,mr:0,md:0,res:0,sem:0,gas:0,tree:{},bf:[],mi:null,rv:{},tut:0,a:{},fim:0,qt:0,crt:0,c3:0,nt:0,sus:0,ex:null,mu:{},nd:0,ud:'',zt:0,zv:0,dt:0,cv:0,gv:0,uv:0,des:'',dv:{},tb:0,nome:pick(NOMES),tp:0,snd:1,mus:1,t:0,last:Date.now()});
+const FICA=['res','sem','gas','tree','all','ig','clk','raras','chefs','prg','cp','up','dc','mr','md','mi','rv','greves','a','fim','nome','snd','mus','tut','tp','tb','qt','dv','crt','c3','nt','sus','ex','mu','nd','ud','zt','dt'];
 let S=novo(),aba='',fl='alb',lj=0,qtd=1,sel='',ouro=0,praga=null,proxR=45,proxP=80,proxD=70,combo=0,quente=0,ultT=0,frio=0,ocioso=0,c3s=0,eraV=0;
 const tem=k=>S.tree[k]?1:0,bon=i=>S.tp===i&&S.tb<=0?1:0,desc=()=>(tem('r4')?.9:1)*(bon(3)?.9:1);
 const cost=(i,n=1)=>GEN[i][2]*desc()*1.15**S.g[i]*(1.15**n-1)/.15;
@@ -402,7 +412,7 @@ const u=k=>S.u[k]?1:0,gu=i=>2**(u('g'+i+'a')+u('g'+i+'b')+u('g'+i+'c')+u('g'+i+'
 /* saves antigos: a semente passou a valer mais cara. Quem já tem poder na árvore não perde nenhum */
 let pesou=0;const migra=s=>{if(!s.mg){s.sem=Math.round(s.sem*3.5);s.mg=1}if(s.mg<2){if(s.sem)pesou=1;s.gas=ARV.reduce((t,[,l])=>t+l.reduce((q,x)=>q+(s.tree[x[0]]?x[3]:0),0),0);if(s.sem)s.sem=Math.max(1,Math.round(s.sem/12));s.gas=Math.min(s.gas,s.sem);s.mg=2}if(s.mg<3){if(s.run>600||s.res)pesou=1;s.zt=s.dt=0;s.mg=3}};
 const recado=()=>{if(pesou)diz('Universo maior','O jogo ficou bem mais longo: tudo custa mais e o fim está mais distante. Seus poderes e conquistas continuam.');pesou=0};
-const semp=()=>(1+S.sem*.01)*(1+achB()+efs().fa*Object.keys(S.a).length);
+const semp=()=>(1+S.sem*.01)*(1+achB()+efs().fa*Object.keys(S.a).length)*(1+Object.keys(S.mu).length*.02);
 const acordo=()=>tem('c2')?.5:1;
 const base=()=>efs().pr*(bon(2)?1.2:1)*(u('frit')?1.25:1)*(tem('c4')?1.25:1)*(u('primo')?1.1:1)*(u('adubo')?1.5:1)*(u('mist')?2:1)*(u('pure')?2:1)*(u('amido')?3:1)*(tem('p1')?1.25:1)*(tem('p4')?1.5:1)*semp();
 const humor=()=>S.era<3?1:.7+S.hap/100*(.6+efs().hb);
@@ -683,7 +693,7 @@ const dica=()=>PASSOS[S.tut]?.[1]||'';
 function tutor(){while(PASSOS[S.tut]?.[0]()){S.tut++;toca('ok')}const q=PASSOS[S.tut]?.[2]();document.querySelectorAll('.aqui').forEach(e=>q&&e.matches(q)||e.classList.remove('aqui'));if(q)document.querySelector(q)?.classList.add('aqui')}
 
 /* ---------- A TELA APARECE AOS POUCOS ---------- */
-const APARECE=[['loja',()=>S.b>=15||S.g[0]>0,'#loja,#nav'],['lav',()=>S.g.some(x=>x),'#vit'],['mid',()=>S.era>2,'#mid,#nav [data-t=mid]','Humor das batatas','Feliz produz mais. Brava faz greve.'],['mel',()=>S.run>=40&&S.g[0]>0,'#lt'],['era',()=>S.era>0,'#news,#bar,#nav [data-t=alb]','Plantão','Agora você é notícia. As missões do dia ficam no troféu.'],['sem',()=>S.run>=1e10||S.res>0,'[data-t=sem]','Sementes Ancestrais','Já dá para replantar. Veja no broto. Sem pressa, elas esperam.']];
+const APARECE=[['loja',()=>S.b>=15||S.g[0]>0,'#loja,#nav'],['lav',()=>S.g.some(x=>x),'#vit'],['mid',()=>S.era>2,'#mid,#nav [data-t=mid]','Humor das batatas','Feliz produz mais. Brava faz greve.'],['mel',()=>S.run>=40&&S.g[0]>0,'#lt'],['era',()=>S.era>0,'#news,#bar,#nav [data-t=alb]','Plantão','Agora você é notícia. As missões do dia ficam no troféu.'],['app',()=>S.era>1&&!naTela&&naWeb,'#mn [data-t=opc]','Dica','Dá para instalar o jogo e jogar sem internet. Está na engrenagem.'],['exp',()=>S.era>4,'#exp','Expedições','Elas querem viajar. Escolha o destino em Equipe.'],['sem',()=>S.run>=1e10||S.res>0,'[data-t=sem]','Sementes Ancestrais','Já dá para replantar. Veja no broto. Sem pressa, elas esperam.']];
 function revela(){let n=0;for(const[k,c,q,a,b]of APARECE){if(!S.rv[k]&&c()){S.rv[k]=1;n=1;if(started){if(a)diz(a,b);const y=q;setTimeout(()=>document.querySelectorAll(y).forEach(e=>{e.classList.add('surge');setTimeout(()=>e.classList.remove('surge'),500)}))}}cls($('app'),'v-'+k,S.rv[k]&&(k!=='mid'||S.era>2))}return n}
 /* ---------- TELAS ---------- */
 const F=n=>n<1e9?Math.floor(n).toLocaleString('pt-BR'):f(n);
@@ -691,7 +701,7 @@ const set=(i,t)=>{const e=$(i);if(e&&e.textContent!==t)e.textContent=t},cls=(e,c
 const card=(k,h,p,v,c='')=>`<button class="c ${c}" data-k="${k}"><h3>${h}</h3><span class="p">${v}</span><p>${p}</p></button>`;
 const FX='<button class="x" data-k="x" aria-label="Fechar">×</button>';
 function menu(){$('mn').innerHTML=[['snd','','Som'],['opc',MI24.gear,'Opções e tipo de batata'],['sav',MI24.disk,'Salvar','pc'],['alb',MI24.trof,'Missões e conquistas','pc'],['sem',MI24.muda,'Sementes e replantio','pc']].map(x=>`<button data-t="${x[0]}" class="${x[3]||''}" aria-label="${x[2]}" title="${x[2]}">${x[1]}</button>`).join('');
-  $('nav').innerHTML=[['loja',MI24.loja,'Loja'],['mid',MI24.plac,'Humor'],['alb',MI24.trof,'Missões'],['sem',MI24.muda,'Sementes']].map(x=>`<button data-t="${x[0]}">${x[1]}${x[2]}</button>`).join('');icoSom()}
+  $('nav').innerHTML=[['loja',MI24.loja,'Loja'],['mid',MI24.plac,'<span id="nmi">Humor</span>'],['alb',MI24.trof,'Missões'],['sem',MI24.muda,'Sementes']].map(x=>`<button data-t="${x[0]}">${x[1]}${x[2]}</button>`).join('');icoSom()}
 function icoSom(){document.querySelector('[data-t=snd]').innerHTML=`<svg viewBox="0 0 12 12" width="30" shape-rendering="crispEdges" fill="#fff"><path d="M1 4h2v4H1zM3 3h1v6H3zM4 2h1v8H4zM5 1h1v10H5z"/>${S.snd?'<path d="M7 4h1v4H7zM9 2h1v8H9z"/>':'<path fill="#ff8a66" d="M7 4h1v1H7zM8 5h1v1H8zM9 6h1v1H9zM10 7h1v1h-1zM10 4h1v1h-1zM9 5h1v1H9zM8 6h1v1H8zM7 7h1v1H7z"/>'}</svg>`}
 function abre(a){aba=a;for(const x of['loja','mid','fol'])cls($(x),'on',aba===x);document.querySelectorAll('#nav button').forEach(b=>cls(b,'on',b.dataset.t===aba||aba==='fol'&&b.dataset.t===fl))}
 function vai(t){if(t==='snd'){S.snd=S.snd?0:1;icoSom();save();return}if(t==='sav'){save();diz('Jogo salvo','Neste navegador. As batatas guardaram uma cópia.');falou=0;toca('ok');return}
@@ -708,7 +718,7 @@ function loja(){
   e.innerHTML=h;e.scrollTop=t}
 function meio(){const e=$('mid'),t=e.scrollTop;cls(e,'h4',S.era>=3);let h=FX;
   if(S.era>=3)h+=`<div class="bx hu"><h2>Humor das batatas</h2><span class="g"><i id="hb"></i></span><p id="ht"></p>${S.gre?'<button class="b k" id="neg" data-k="neg"></button>':''}${S.d<6?card('d',DIR[S.d][0],DIR[S.d][1],f(dirC())+' batatas'):'<p>Todos os 6 direitos garantidos.</p>'}<p>Direitos conquistados: ${S.d} de 6</p></div>`;
-  e.innerHTML=h;e.scrollTop=t}
+  h+=boxExp();e.innerHTML=h;e.scrollTop=t}
 function vitrine(){const k='L'+S.res+S.g.map(x=>x?1:0).join(''),v=$('vit');if(v.dataset.k===k)return;v.dataset.k=k;
   v.innerHTML=GEN.map((g,i)=>S.g[i]?`<div class="lt" data-l="${i}"><canvas></canvas><p><i>${g[0]}</i><b id="gi${i}"></b></p></div>`:'').join('')||'<p class="vz">Sua lavoura está vazia. O que você comprar na Loja aparece aqui, trabalhando.</p>'}
 const livre=()=>S.sem-S.gas;
@@ -718,7 +728,7 @@ function folha(){const e=$('fol'),t=e.scrollTop;let h=FX;
     h+=listaConquistas()}
   if(fl==='sem'){const n=sementes();h+=`<h2>Sementes Ancestrais: ${livre()}</h2><p>Você já ganhou ${S.sem} e cada uma dá +1% de produção para sempre, mesmo depois de gasta. Quanto mais longe a vida for, mais sementes ela dá.</p><button class="b y" data-k="rep" ${n?'':'disabled'}>${n?`Replantar e ganhar ${n} semente${n>1?'s':''}`:'Colha 10 bilhões nesta vida para replantar'}</button><p>${S.des?'Desafio em andamento: '+DES.find(d=>d[0]===S.des)[1]+'.':'Ao replantar, você pode escolher um desafio e ganhar um tipo novo de batata.'} Vencidos: ${Object.keys(S.dv).length} de ${DES.length}.</p>${S.des?'<button class="b" data-k="odes">Desistir do desafio</button>':''}`;
     for(const[t,l]of ARV)h+=`<div class="arv"><h3>${t}</h3>${l.map((x,i)=>{const f1=S.tree[x[0]],ab=!i||S.tree[l[i-1][0]];return `<button class="no ${f1?'fe':ab&&livre()>=x[3]?'ok':ab?'':'tr0'}" data-k="t${x[0]}"><b>${x[1]}</b><p>${x[2]}</p><b>${f1?'Seu para sempre':ab?x[3]+' sementes':'Compre o anterior'}</b></button>`}).join('')}</div>`}
-  if(fl==='opc')h+=`<h2>Tipo de batata</h2><p>${S.tb>0?`O bônus da batata ${TIPOS[S.tp].n.toLowerCase()} começa em ${Math.ceil(S.tb/60)} min.`:'O bônus vale só para a batata em uso e começa 3 minutos depois da troca.'}</p><div class="tps">${TIPOS.map((z,i)=>{const o=temTipo(i),d=DES.find(d=>d[3]===i);return `<button class="op ${S.tp===i?'on':''}" data-k="p${i}" ${o?'':'disabled'} aria-pressed="${S.tp===i}">${tipoImg(i,!o)}<span>${o?z.n:'???'}<small>${o?z.b:'Vença o desafio '+d[1]+'.'}</small></span></button>`}).join('')}</div><h2>Opções</h2><div class="row"><button class="b ${S.snd?'y':''}" data-k="osnd">Som: ${S.snd?'ligado':'desligado'}</button><button class="b ${S.mus?'y':''}" data-k="omus">Música: ${S.mus?'ligada':'desligada'}</button></div><button class="b" data-k="onom">Trocar o nome da fazenda</button><button class="b" data-k="osav">Salvar agora</button><div class="row"><button class="b" data-k="ocop">Copiar código de backup</button><button class="b" data-k="ores">Restaurar de um código</button></div><button class="b k" data-k="ozer">Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p>`;
+  if(fl==='opc')h+=`<h2>Tipo de batata</h2><p>${S.tb>0?`O bônus da batata ${TIPOS[S.tp].n.toLowerCase()} começa em ${Math.ceil(S.tb/60)} min.`:'O bônus vale só para a batata em uso e começa 3 minutos depois da troca.'}</p><div class="tps">${TIPOS.map((z,i)=>{const o=temTipo(i),d=DES.find(d=>d[3]===i);return `<button class="op ${S.tp===i?'on':''}" data-k="p${i}" ${o?'':'disabled'} aria-pressed="${S.tp===i}">${tipoImg(i,!o)}<span>${o?z.n:'???'}<small>${o?z.b:'Vença o desafio '+d[1]+'.'}</small></span></button>`}).join('')}</div><h2>Opções</h2><div class="row"><button class="b ${S.snd?'y':''}" data-k="osnd">Som: ${S.snd?'ligado':'desligado'}</button><button class="b ${S.mus?'y':''}" data-k="omus">Música: ${S.mus?'ligada':'desligada'}</button></div>${naTela||!naWeb?'':'<button class="b y" data-k="oins">Instalar no aparelho</button>'}<a class="b" id="idi" data-i="en" href="en/" lang="en">Play in English</a><button class="b" data-k="onom">Trocar o nome da fazenda</button><button class="b" data-k="osav">Salvar agora</button><div class="row"><button class="b" data-k="ocop">Copiar código de backup</button><button class="b" data-k="ores">Restaurar de um código</button></div><button class="b k" data-k="ozer">Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p>`;
   e.innerHTML=h;e.scrollTop=t}
 function build(){revela();loja();meio();vitrine();if(aba==='fol')folha();draw()}
 function draw(){
@@ -726,15 +736,17 @@ function draw(){
   const p=pps(),e=S.era;set('nome',S.nome);set('pps',f(p));
   const a=meta(e),z=meta(e+1),q=Math.max(0,Math.min(100,(S.run-a)/(z-a)*100));
   const en=`Era ${e+1}<i>: ${ERAS[e].n}</i>`;if($('en').innerHTML!==en)$('en').innerHTML=en;set('et',cel()?Math.floor(q)+'%':S.fim&&e===7?'Você é a batata':`${Math.floor(q)}% até ${e<7?'a Era '+(e+2):'o fim'}`);$('eb').style.width=q+'%';
-  const bh=(S.des?`<span>${DES.find(d=>d[0]===S.des)[1]}: chegue à Era 6</span>`:'')+(quente>0?`<span class="good">Fervendo: ${Math.ceil(quente)}s</span>`:'')+(ouro>0?`<span class="good">Produção x7: ${Math.ceil(ouro)}s</span>`:'')+(S.gre?'<span class="bad">Greve: -50%</span>':'')+(praga?`<span class="bad">${praga.t}${praga.n>1?' Restam '+praga.n+'.':''} 0:${String(Math.ceil(praga.s)).padStart(2,'0')}</span>`:'')+S.bf.map(b=>`<span class="${b.x>1?'good':'bad'}">${b.n} ${b.x>1?'+':''}${Math.round((b.x-1)*100)}%: ${Math.ceil(b.t)}s</span>`).join('');if($('buf').innerHTML!==bh)$('buf').innerHTML=bh;
+  const bh=(S.des?`<span>${DES.find(d=>d[0]===S.des)[1]}: chegue à Era 6</span>`:'')+(quente>0?`<span class="good">Fervendo: ${Math.ceil(quente)}s</span>`:'')+(ouro>0?`<span class="good">Produção x7: ${Math.ceil(ouro)}s</span>`:'')+(S.gre?'<span class="bad">Greve: -50%</span>':'')+(praga?`<span class="bad">${praga.t}${praga.n>1?' Restam '+praga.n+'.':''} 0:${String(Math.ceil(praga.s)).padStart(2,'0')}</span>`:'')+S.bf.map(b=>`<span class="${b.x>1?'good':'bad'}">${b.n} ${b.x>1?'+':''}${Math.round((b.x-1)*100)}%: ${b.t>99?tempo(b.t):Math.ceil(b.t)+'s'}</span>`).join('');if($('buf').innerHTML!==bh)$('buf').innerHTML=bh;
   const pode=UPS.some(x=>!S.u[x[0]]&&vis(x)&&S.b>=x[3]);cls($('l1'),'dot',pode&&!lj);cls($('tudo'),'off',!pode);cls(document.querySelector('#nav [data-t=loja]'),'dot',aba!=='loja'&&(pode||GEN.some((g,i)=>g[4]<=e&&!S.g[i]&&S.b>=cost(i))));
-  cls(document.querySelector('#nav [data-t=mid]'),'dot',aba!=='mid'&&e>=3&&(S.gre||S.d<6&&S.b>=dirC()));
+  cls(document.querySelector('#nav [data-t=mid]'),'dot',aba!=='mid'&&e>=3&&(S.gre||S.ex?.v||S.d<6&&S.b>=dirC()));
   const sd=ARV.some(([,l])=>l.some((x,i)=>!S.tree[x[0]]&&(!i||S.tree[l[i-1][0]])&&livre()>=x[3]));document.querySelectorAll('[data-t=sem]').forEach(b=>cls(b,'dot',sd));
   if(!lj)GEN.forEach((g,i)=>{const b=document.querySelector(`#loja [data-k="g${i}"]`);if(!b)return;const n=qn(i),c=cost(i,n);cls(b,'off',S.b<c||teto(i)<1);const o=b.querySelector('.p'),t=teto(i)<1?'Limite do desafio':'Custo: '+f(c)+(n>1?` (x${n})`:'');if(o.textContent!==t)o.textContent=t});
-  else{document.querySelectorAll('#ups [data-u]').forEach(b=>cls(b,'off',S.b<UPS.find(x=>x[0]===b.dataset.u)[3]));const y=UPS.find(x=>x[0]===sel);if(y)cls(document.querySelector('#inf .b'),'off',S.b<y[3])}
+  else{document.querySelectorAll('#ups [data-u]').forEach(b=>cls(b,'off',S.b<UPS.find(x=>x[0]===b.dataset.u)[3]));const y=UPS.find(x=>x[0]===sel);const bt=document.querySelector('#inf .b');if(y&&bt){const q=S.b<y[3],r=ritmo(),t=q&&r>0?f(y[3])+' batatas, em '+tempo((y[3]-S.b)/r):'Comprar por '+f(y[3])+' batatas';cls(bt,'off',q);if(bt.textContent!==t)bt.textContent=t}}
   GEN.forEach((g,i)=>set('gi'+i,f(cada(i))+'/s, dobra com '+(Math.floor(S.g[i]/25)+1)*25));
   set('e0',F(S.all));set('e1',F(S.clk));
   if(e>=3&&$('hb')){$('hb').style.width=S.hap+'%';$('hb').style.background=S.hap<35?'var(--ket)':'var(--must)';const t=alvo();set('ht',`${Math.round(S.hap)}%, indo para ${Math.round(t)}%. `+(t<25?'Abaixo de 25% elas entram em greve.':'Batata feliz produz mais.'));if($('neg')){set('neg','Ceder por '+f(negCusto())+' batatas');$('neg').disabled=S.b<negCusto()}if(S.d<6)cls(document.querySelector('#mid [data-k=d]'),'off',S.b<dirC())}
+  mostraMeta();set('nmi',e>4||S.ex?'Equipe':'Humor');
+  if(S.ex&&$('exb')){const x=EXP[S.ex.d],k=1-falta()/x[3];$('exb').style.width=k*100+'%';set('ext','Voltam em '+tempo(falta())+'.');set('exd',DIARIO[Math.max(0,Math.min(5,Math.floor(k*6)))])}
   tutor()}
 
 /* ---------- AÇÕES ---------- */
@@ -742,9 +754,11 @@ function act(k){
   const o=k[0],r=k.slice(1),i=+k[1];let ok=1,sm='ok';
   if(k==='x'){abre('');return}
   if(k==='rep'){telaReplantar();return}if(k==='onom'){telaNome();return}if(k==='ocar'){telaCartao();return}if(k==='ocop'){telaCopiar();return}if(k==='ores'){telaRestaurar();return}if(k==='odes'){S.des='';diz('Desafio cancelado','A regra acabou. As batatas fingiram que não viram.');build();save();return}if(k==='ozer'){telaApagar();return}
+  if(k==='erec'){abreMala();return}if(k==='oins'){instala();return}
   if(k==='osav'){vai('sav');return}if(k==='osnd'){S.snd=S.snd?0:1;icoSom();folha();save();return}if(k==='omus'){S.mus=S.mus?0:1;folha();save();return}
   if(k==='neg'){const c=negCusto();if(S.b<c)ok=0;else{S.b-=c;feliz(45);if(S.gre&&S.hap>=40)fimGreve()}}
   else if(k==='d'){const d=DIR[S.d],c=dirC();if(S.b<c)ok=0;else{S.b-=c;S.d++;feliz(15);manchete('Batatas conquistam: '+d[0].toLowerCase()+'. Festa vai até o amanhecer.')}}
+  else if(o==='e'){if(!parte(i))ok=0;else sm='melhora'}
   else if(o==='q')qtd=+r;else if(o==='L')lj=+r;else if(o==='s')sel=r;else if(o==='p'){if(!temTipo(i))ok=0;else if(S.tp!==i){S.tp=i;S.tb=started?180:0}}
   else if(o==='g'){const n=qn(i),c=cost(i,n);if(S.b<c||teto(i)<1)ok=0;else{const m=mil(S.g[i]);if(cont[i]<0)cont[i]=Math.min(20,S.g[i]);S.b-=c;S.g[i]+=n;S.cp+=n;sm='compra';if(mil(S.g[i])>m){diz(GEN[i][0]+' em dobro',`Você tem ${S.g[i]}. Cada unidade rende o dobro.`);sm='ach'}}}
   else if(o==='B'){let c=0;for(const x of UPS.filter(x=>!S.u[x[0]]&&vis(x)).sort((a,b)=>a[3]-b[3])){if(S.b<x[3])break;S.b-=x[3];S.u[x[0]]=1;S.up++;S.uv++;c++}if(c){sm='melhora';diz('Compras feitas',c>1?c+' melhorias de uma vez.':'Uma melhoria nova.')}else ok=0}
@@ -763,6 +777,57 @@ $('dlg').onclick=e=>{const b=e.target.closest('[data-e]');if(b){const a=acoes[+b
 function telaNome(){janela('<h2>Nome da fazenda</h2><input id="nm1" maxlength="24" aria-label="Nome da fazenda" autocomplete="off">',[['Sortear',()=>{$('nm1').value=pick(NOMES);return false}],['Salvar',()=>{S.nome=$('nm1').value.trim()||S.nome;save();draw()},'y']]);$('nm1').value=S.nome}
 function telaApagar(){janela('<h2>Apagar tudo?</h2><p>Some com batatas, sementes, árvore e conquistas. Não dá para desfazer.</p>',[['Apagar',()=>{const a=S.snd,b=S.mus;S=novo();S.snd=a;S.mus=b;limpa();cena();abre('');build();save();diz('Terra nova','Nenhuma batata lembra de você.')}],['Voltar',null,'y']])}
 
+/* ---------- EXPEDIÇÕES: tempo de relógio, contam com o jogo fechado ---------- */
+/* [id, destino, frase, segundos, era, quanto rende vender (fração do tempo de viagem), segundos de produção em dobro, achados] */
+const EXP=[['man','Reino da Mandioca','Missão de paz. Levem bolo.',1800,5,.3,900,[['m0','Farofa diplomática','Um saco lacrado. Dentro, farofa e um pedido de desculpas.'],['m1','Coroa de tapioca','Era do rei. Ele ainda não sabe.'],['m2','Tratado de paz frito','Assinado dos dois lados. Com gordura.']]],
+['fun','Centro da Terra','É só seguir reto. Para baixo.',14400,5,.2,3600,[['f0','Pedra que ronca','Ronca de noite. De dia, finge que é pedra.'],['f1','A raiz mais velha','Ela perguntou em que ano estamos e suspirou.'],['f2','Carta de um tatu','"Parem de cavar. Atenciosamente."']]],
+['mar','Marte','O solo é ruim. Elas já têm um plano.',28800,6,.15,5400,[['a0','Poeira vermelha','O laboratório confirmou: é colorau.'],['a1','Bandeira de outra batata','Alguém chegou antes. A letra é igual à sua.'],['a2','Ovo morno','Na volta, ninguém quis sentar perto.']]],
+['fim','Beira do universo','Tem um parapeito. Não encostem.',72000,7,.12,10800,[['u0','Casca do céu','Soltou sozinha. Dá para ver luz do outro lado.'],['u1','Garfo gigante','Estava encostado no universo. Esperando.'],['u2','Recado do cozinheiro','"Volto em quinze bilhões de anos. Não mexer."']]]];
+const DIARIO=['Todas a bordo. Uma esqueceu o casaco.','"Já chegamos?", perguntou a do fundo. É a quarta vez.','Acharam um atalho. Não era um atalho.','Estão cantando. Só sabem três músicas.','Avistaram alguma coisa. Ela avistou de volta.','Estão voltando. A contagem deu uma a mais.'];
+const RELIQ=EXP.flatMap(e=>e[7]),nMu=()=>Object.keys(S.mu).length;
+const tempo=s=>{const m=Math.ceil(s/60);return m<2?'1 min':m<60?m+' min':m<2880?Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':''):Math.floor(m/1440)+' dias'};
+const falta=()=>Math.max(0,(S.ex.f-Date.now())/1000);
+function parte(i){const e=EXP[i];if(S.ex||!e||e[4]>S.era)return 0;const novas=[0,1,2].filter(j=>!S.mu[e[7][j][0]]);S.ex={d:i,i:novas.length&&R()<.8?pick(novas):R()*3|0,f:Date.now()+e[3]*1000,v:0};diz('Boa viagem',DIARIO[0]);return 1}
+function volta(){if(S.ex&&!S.ex.v&&!falta()){S.ex.v=1;diz('Elas voltaram','A expedição chegou e trouxe alguma coisa. Veja em Equipe.');toca('era');build();save()}}
+function boxExp(){if(S.era<5&&!S.ex)return'';let h='<div class="bx" id="exp"><h2>Expedições</h2>';
+  if(S.ex){const e=EXP[S.ex.d];h+=S.ex.v||!falta()?`<p>A turma voltou: ${e[1]}. Tem alguma coisa se mexendo na mala.</p><button class="b y" data-k="erec">Abrir a mala</button>`:`<p><b>${e[1]}</b></p><span class="g"><i id="exb"></i></span><p id="ext"></p><p id="exd"></p>`}
+  else h+=`<p>Mande uma turma e volte depois. O tempo passa mesmo com o jogo fechado.</p>`+EXP.map((e,i)=>e[4]<=S.era?card('e'+i,e[1],e[2],tempo(e[3])):e[4]===S.era+1?`<div class="c off"><h3>???</h3><span class="p">Era ${e[4]+1}</span></div>`:'').join('');
+  return h+`<h2>Museu: ${nMu()} de ${RELIQ.length}</h2><p>Cada peça rende +2% de produção para sempre.</p><div id="mus">${RELIQ.map(r=>`<span class="${S.mu[r[0]]?'':'sb'}" ${S.mu[r[0]]?`title="${r[1]}"`:''}>${RI[r[0]]}</span>`).join('')}</div></div>`}
+function abreMala(){if(!S.ex||falta())return;const x=S.ex,e=EXP[x.d],r=e[7][x.i],g=segs(e[3]*e[5]),tem1=S.mu[r[0]];
+  janela(`${RI[r[0]]}<h2>${r[1]}</h2><p class="ce">${r[2]}</p><div id="dsl">${[['v','Vender','Rende '+f(g)+' batatas agora.'],['d','Usar na lavoura',`Produção em dobro por ${tempo(e[6])}, com o jogo aberto.`],tem1?null:['g','Guardar no museu','+2% de produção para sempre.']].filter(Boolean).map(o=>`<button class="op" data-m="${o[0]}"><span>${o[1]}<small>${o[2]}</small></span></button>`).join('')}</div>${tem1?'<p class="ce">O museu já tem uma igual. As duas se odeiam.</p>':''}`,[['Decidir depois',null]]);
+  acoes.mala=o=>{if(S.ex!==x)return;S.ex=null;if(o==='v'){add(g);diz('Vendido','Rendeu '+f(g)+' batatas. O comprador não fez perguntas.')}else if(o==='d'){efeito('Achado',2,e[6]);diz('Na lavoura',r[1]+' agora trabalha para você.')}else{S.mu[r[0]]=1;diz('Peça nova no museu',r[1]+'. Favor não tocar. Ela também não gosta.')}toca('ach');build();save()}}
+$('dlg').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b&&acoes.mala){const a=acoes.mala;$('dlg').close();a(b.dataset.m)}});
+/* peças do museu, em 24 por 24 */
+const R24={m0:A=>{A.p([[6,7],[18,7],[22,20],[19,23],[5,23],[2,20]],CR[1]);A.p([[6,7],[10,7],[7,23],[5,23],[2,20]],CR[0]);A.r(6,5,12,3,VM[1]);A.e(12,16,4,4,AM[1])},
+m1:A=>{A.p([[2,6],[7,12],[12,3],[17,12],[22,6],[20,20],[4,20]],CR[0]);A.r(4,17,16,4,CR[2]);A.r(7,18,2,2,VM[1]);A.r(11,18,2,2,AM[1]);A.r(15,18,2,2,VM[1])},
+m2:A=>{A.r(4,3,16,18,CR[0]);A.r(2,2,20,3,CR[2]);A.r(2,19,20,3,CR[2]);A.r(7,8,10,1,MA[2]);A.r(7,11,8,1,MA[2]);A.e(16,16,3,3,AM[1])},
+f0:A=>{A.s(12,14,10,8,FE,.06);A.r(6,13,4,1,K);A.r(14,13,4,1,K);A.r(10,17,4,2,K)},
+f1:A=>{A.p([[8,2],[16,2],[17,10],[13,23],[11,16],[6,22],[8,11]],MA[1]);A.p([[8,2],[11,2],[10,12],[8,18],[8,11]],MA[0]);A.l(16,8,21,13,MA[1],2);A.l(8,8,3,12,MA[1],2)},
+f2:A=>{A.r(2,5,20,14,CR[0]);A.l(2,5,12,13,MA[2],1);A.l(21,5,12,13,MA[2],1);A.e(12,14,3,3,VM[1])},
+a0:A=>{A.r(7,2,10,4,MA[2]);A.p([[7,6],[17,6],[20,11],[20,22],[4,22],[4,11]],FE[0]);A.r(5,13,14,8,VM[1]);A.r(5,13,14,2,VM[0])},
+a1:A=>{A.r(5,2,2,21,FE[2]);A.p([[7,3],[22,5],[18,9],[22,14],[7,13]],VM[1]);A.s(13,8.5,3.4,2.8,PO,0)},
+a2:A=>{A.e(12,13,8,10,CR[0]);A.e(10,11,4,6,'#fff');A.e(16,9,2,2,VM[1]);A.e(9,18,2,2,VM[1]);A.e(15,17,1.5,1.5,VM[1])},
+u0:A=>{A.p([[3,8],[9,2],[20,4],[22,14],[14,22],[5,18]],PO[2]);A.p([[6,9],[10,5],[18,6],[19,13],[13,18],[7,15]],'#2d2740');A.d(10,9,'#fff');A.d(15,8,'#fff');A.d(13,13,'#fff');A.d(9,13,AM[1])},
+u1:A=>{for(const x of[6,11,16])A.r(x,1,2,9,FE[1]);A.r(6,9,12,4,FE[1]);A.r(10,12,4,11,FE[1]);A.r(10,12,1,11,FE[0])},
+u2:A=>{A.r(4,3,16,18,AM[0]);A.r(4,3,16,4,AM[1]);A.r(7,10,10,1,K);A.r(7,13,8,1,K);A.r(7,16,9,1,K)}};
+const RI={};for(const k in R24)RI[k]=img(px(24,24,R24[k]));
+/* ---------- PRÓXIMA META: o que comprar e em quanto tempo ---------- */
+const ritmo=()=>ren()*humor()*(S.gre||S.des==='greve'?.5:1);
+function proxima(){const l=UPS.filter(x=>!S.u[x[0]]&&vis(x)).map(x=>[x[3],x[1],'u',x[0]]);GEN.forEach((g,i)=>{if(g[4]<=S.era&&!S.g[i])l.push([cost(i),g[0],'g',i])});if(S.era>=3&&S.d<6)l.push([dirC(),DIR[S.d][0],'d']);
+  const ja=l.filter(x=>x[0]<=S.b).sort((a,b)=>b[0]-a[0])[0];return ja||l.sort((a,b)=>a[0]-b[0])[0]||null}
+let metaT=-1e9,metaX=null;
+function mostraMeta(){const n=performance.now();if(n-metaT<900)return;metaT=n;const e=$('alv'),r=ritmo(),x=metaX=S.tut>=PASSOS.length&&S.rv.era?proxima():null;let t='';
+  if(x)t=x[0]<=S.b?'Já dá: '+x[1]:r>0?x[1]+' em '+tempo((x[0]-S.b)/r):'';else if(S.rv.era&&r>0&&!(S.fim&&S.era===7))t=(S.era<7?'Era '+(S.era+2):'O fim')+' em '+tempo((meta(S.era+1)-S.run)/r);
+  set('alv',t);cls(e,'ja',x&&x[0]<=S.b)}
+function vaiMeta(){const x=metaX;if(!x)return;if(x[2]==='d'){if(aba!=='mid')abre('mid');return}lj=x[2]==='u'?1:0;if(lj)sel=x[3];abre('loja');build();toca('ok')}
+/* ---------- INSTALAR COMO APLICATIVO ---------- */
+const RAIZ='./',naTela=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true,naWeb=/^http/.test(location.protocol);let convite=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();convite=e});
+addEventListener('appinstalled',()=>{convite=null;diz('Instalado','A batata agora mora no seu aparelho.')});
+if(naWeb&&'serviceWorker'in navigator)navigator.serviceWorker.register(RAIZ+'sw.js',{scope:RAIZ}).catch(()=>{});
+if(naTela)navigator.storage?.persist?.().catch(()=>{});
+function instala(){if(convite){convite.prompt();convite=null;return}const ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
+  janela(`<h2>Instalar o jogo</h2>${ios?'<p>No Safari, toque em Compartilhar e depois em Adicionar à Tela de Início.</p><p class="ga">No iPhone, o aplicativo começa do zero. Copie seu código de backup antes e restaure lá dentro.</p>':'<p>Abra o menu do navegador e escolha Instalar aplicativo ou Adicionar à tela inicial.</p><p class="ga">Seu progresso continua o mesmo, e dá para jogar sem internet.</p>'}`,[...(ios?[['Copiar backup',()=>{setTimeout(telaCopiar);}]]:[]),['Entendi',null,'y']])}
 /* ---------- CARTÃO PARA POSTAR ---------- */
 const LINK='https://vieira-security.github.io/batata-clicker/';
 const FRASE=['Tenho uma batata. Por enquanto, uma.','Os vizinhos estão preocupados com as minhas batatas.','Abri uma fábrica de batata e ouvi risadas lá dentro.','A batata se mexeu sozinha. Eu vi.','Minhas batatas fundaram um sindicato.','Sou conselheiro de um presidente que é uma batata.','Plantei batata em Marte. Deu certo demais.','O universo é uma batata. Eu conferi.'];
@@ -826,8 +891,8 @@ const codigo=()=>{save();return 'BATATA1.'+btoa(String.fromCharCode(...new TextE
 function telaCopiar(){const c=codigo();janela('<h2>Código de backup</h2><p>Guarde este código em um lugar seguro, como uma mensagem para você mesmo. Ele leva seu jogo para qualquer aparelho.</p><textarea id="cb1" readonly aria-label="Código de backup"></textarea><p id="cb2"></p>',[['Fechar',null],['Copiar',()=>{const t=$('cb1');t.select();const ok=()=>set('cb2','Copiado.'),no=()=>set('cb2','Não deu para copiar sozinho. O texto está selecionado, copie na mão.');try{navigator.clipboard.writeText(c).then(ok,no)}catch{no()}return false},'y']]);$('cb1').value=c}
 /* confere campo por campo: código torto não entra no jogo */
 function limpo(o){if(!o||typeof o!=='object'||o.v!==1||!Array.isArray(o.g)||o.g.length!==GEN.length)return null;const n=novo(),N=v=>typeof v==='number'&&isFinite(v)&&v>=0;if(!o.g.every(N))return null;
-  for(const k in n){if(!(k in o))continue;const a=n[k],b=o[k];if(typeof a==='number'){if(!N(b))return null;n[k]=b}else if(k==='g')n.g=b.map(Math.floor);else if(k==='ud')n.ud=String(b).slice(0,10);else if(k==='nome')n.nome=String(b).slice(0,24)||n.nome;else if(k==='des')n.des=DES.some(d=>d[0]===b)?b:'';
-    else if(['u','tree','a','rv','dv'].includes(k)&&b&&typeof b==='object'){const V=k==='u'?UPS.map(x=>x[0]):k==='tree'?ARV.flatMap(x=>x[1].map(y=>y[0])):k==='a'?ACH.map(x=>x[0]):k==='dv'?DES.map(x=>x[0]):APARECE.map(x=>x[0]);n[k]={};for(const q of V)if(b[q])n[k][q]=1}}
+  for(const k in n){if(!(k in o))continue;const a=n[k],b=o[k];if(typeof a==='number'){if(!N(b))return null;n[k]=b}else if(k==='g')n.g=b.map(Math.floor);else if(k==='ex'){if(b&&N(b.f)&&EXP[b.d]&&[0,1,2].includes(b.i))n.ex={d:b.d,i:b.i,f:Math.min(b.f,Date.now()+EXP[b.d][3]*1000),v:0}}else if(k==='ud')n.ud=String(b).slice(0,10);else if(k==='nome')n.nome=String(b).slice(0,24)||n.nome;else if(k==='des')n.des=DES.some(d=>d[0]===b)?b:'';
+    else if(['u','tree','a','rv','dv','mu'].includes(k)&&b&&typeof b==='object'){const V=k==='u'?UPS.map(x=>x[0]):k==='tree'?ARV.flatMap(x=>x[1].map(y=>y[0])):k==='a'?ACH.map(x=>x[0]):k==='dv'?DES.map(x=>x[0]):k==='mu'?RELIQ.map(x=>x[0]):APARECE.map(x=>x[0]);n[k]={};for(const q of V)if(b[q])n[k][q]=1}}
   n.era=Math.min(7,Math.floor(n.era));n.d=Math.min(6,Math.floor(n.d));n.hap=Math.min(100,n.hap);if(!temTipo(n.tp,n))n.tp=0;n.last=Date.now();n.mg=N(o.mg)?o.mg:0;migra(n);return n}
 function telaRestaurar(){janela('<h2>Restaurar jogo</h2><p>Cole o código de backup. O jogo atual deste aparelho será substituído.</p><textarea id="cb1" aria-label="Código de backup" placeholder="BATATA1..."></textarea><p id="cb2"></p>',[['Cancelar',null],['Restaurar',()=>{let n=null;try{const t=$('cb1').value.replace(/\s/g,'');if(t.startsWith('BATATA1.'))n=limpo(JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.slice(8)),c=>c.charCodeAt(0)))))}catch{}if(!n){set('cb2','Esse código não funciona. Veja se copiou inteiro, desde BATATA1.');toca('nao');return false}S=n;limpa();cena();abre('');build();icoSom();save();diz('Jogo restaurado','As batatas chegaram bem da viagem.');recado();toca('era')},'y']])}
 
@@ -909,7 +974,7 @@ $('pot').onkeydown=e=>{if(e.repeat)e.preventDefault()};
 for(const i of['loja','mid','fol'])$(i).onclick=e=>{const b=e.target.closest('[data-k]');if(b)act(b.dataset.k)};
 $('loja').onmouseover=e=>{const b=e.target.closest('#ups [data-k]');if(b&&matchMedia('(hover:hover)').matches&&b.dataset.k.slice(1)!==sel){sel=b.dataset.k.slice(1);loja();draw()}};
 for(const i of['mn','nav'])$(i).onclick=e=>{const b=e.target.closest('[data-t]');if(b)vai(b.dataset.t)};
-$('nome').onclick=telaNome;$('nar').onclick=()=>{S.nt++;const m={3:'Oi?',7:'Eu estou trabalhando.',12:'Você tem uma batata inteira para tocar.',16:'Vou chamar o sindicato.'}[S.nt];if(m){fila.length=0;diz('Narrador',m);falou=0}};$('stage').addEventListener('pointerdown',()=>{if(aba&&cel())abre('')});
+$('nome').onclick=telaNome;$('alv').onclick=vaiMeta;$('alv').onpointerdown=e=>e.stopPropagation();$('fol').addEventListener('click',e=>{const a=e.target.closest('#idi');if(a){save();try{localStorage.setItem('batata-idioma',a.dataset.i)}catch{}}});$('nar').onclick=()=>{S.nt++;const m={3:'Oi?',7:'Eu estou trabalhando.',12:'Você tem uma batata inteira para tocar.',16:'Vou chamar o sindicato.'}[S.nt];if(m){fila.length=0;diz('Narrador',m);falou=0}};$('stage').addEventListener('pointerdown',()=>{if(aba&&cel())abre('')});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&aba)abre('')});
 
 /* ---------- LAÇO E SAVE ---------- */
@@ -924,16 +989,15 @@ function loop(){const n=Date.now(),d=(n-lt)/1000;lt=n;if(d>30){ausente(d);step(.
     else if(proxP<0){proxP=S.des==='praga'?14+R()*12:(90+R()*70)*(tem('s3')?2:1);if(S.era>=1&&!S.gre)novaPraga()}
     else if(proxD<0){proxD=110+R()*70;novaDecisao()}}
     pragaRelogio(d);decRelogio(d);narra(d)}
-  if((ls+=d)>5){ls=0;vemissoes();save()}draw()}
-function start(d){
-  let o=d?.v?d:null;try{o??=JSON.parse(localStorage.getItem('batata-clicker'))}catch{}
+  volta();if((ls+=d)>5){ls=0;vemissoes();save()}draw()}
+function start(){
+  let o=null;try{o=JSON.parse(localStorage.getItem('batata-clicker'))}catch{}
   if(o?.v===1){S=Object.assign(novo(),{mg:0},o);if(S.m)S.b+=S.m;delete S.m;delete S.rs;for(const k of['dem','fm','pure','vd','auto'])delete S[k];if(S.era<3)delete S.rv.mid;if(S.mi?.k.includes('vd'))S.mi=null;migra(S);if(!temTipo(S.tp))S.tp=0;if(o.uv==null){S.uv=S.gv=1;S.cv=1e6}/* vida começada antes destas conquistas não conta para as de vida limpa */if(S.all>2000){S.tut=9;S.rv={loja:1,lav:1,mel:1,...S.rv}}}
   menu();cena();build();started=1;recado();missoes();if(o?.v)ausente((Date.now()-S.last)/1000);
   lt=Date.now();roda();setInterval(loop,100);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)save()})}
 /* para testar no console: batata.S.b=1e9, batata.passa(60), batata.rara(), batata.novaPraga(), batata.novaDecisao(), batata.greve() */
-window.batata={cartao,quadroCena,escreve,final,cenaEra,ausente,codigo,limpo,TIPOS,DES,quente:()=>quente,efs,UI,ACH,get frio(){return frio},set frio(v){frio=v},get S(){return S},passa:s=>{for(let i=0;i<s;i++)step(1);draw()},act,vai,cost,pps,clique,alvo,sementes,vis,gu,ERAS,GEN,UPS,DIR,ARV,rara,novaPraga,novaDecisao,greve,responde,cena,build,palco,lavoura,get D(){return D}};
-const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
-hot?.ready?hot.ready(start):start(hot?.data);
+window.batata={parte,abreMala,volta,EXP,proxima,tempo,cartao,quadroCena,escreve,final,cenaEra,ausente,codigo,limpo,TIPOS,DES,quente:()=>quente,efs,UI,ACH,get frio(){return frio},set frio(v){frio=v},get S(){return S},passa:s=>{for(let i=0;i<s;i++)step(1);draw()},act,vai,cost,pps,clique,alvo,sementes,vis,gu,ERAS,GEN,UPS,DIR,ARV,rara,novaPraga,novaDecisao,greve,responde,cena,build,palco,lavoura,get D(){return D}};
+start();
 }</script>
 </body></html>
