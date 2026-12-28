@@ -19,3 +19,7 @@ O jogo não tem efeitos sonoros, só a música. A função toca(), vazia, marca 
 ## Conquistas
 
 `conquistas-1.png` tem os 68 ícones, 10 por linha, 48x48 cada, na mesma ordem da lista `ACH`. Trocou o arquivo? Mude o número no nome.
+
+## Árvore das Sementes
+
+`arvore-1.png` tem os 60 ícones, 10 por linha, 144x144 cada. A posição de cada um está em `NOS`, no `index.html`. Trocou o arquivo? Mude o número no nome.
