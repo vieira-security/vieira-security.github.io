@@ -1,5 +1,5 @@
 /* Batata Clicker sem internet: a página vem da rede quando dá, e do cache quando não dá */
-const CACHE = 'batata-v1';
+const CACHE = 'batata-v2';
 const ARQ = ['./', 'en/', 'fonte.woff2', 'icone.png', 'icone-192.png', 'icone-512.png', 'manifest.webmanifest', 'en/manifest.webmanifest'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQ)).then(() => self.skipWaiting()));

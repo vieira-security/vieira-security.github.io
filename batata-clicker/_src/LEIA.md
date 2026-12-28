@@ -5,3 +5,9 @@
 - As traduções ficam em `textos_en.json`. Depois de mudar qualquer texto, rode `python3 _src/build_en.py` dentro de `batata-clicker`. Se faltar tradução, o script para e mostra o que falta.
 - Mudou a fonte ou um ícone? Aumente o número em `CACHE`, no `sw.js`.
 - Esta pasta começa com `_`, então o site não a publica.
+
+## Música
+
+`musica.mp3` é "Apple Cider", de Zane Little Music (CC0), suavizada para tocar ao fundo.
+Página: https://opengameart.org/content/apple-cider
+O volume é a constante `VOL`, no `index.html`.

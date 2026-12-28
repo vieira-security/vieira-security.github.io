@@ -85,7 +85,6 @@
   "Salvar agora</button>": "Save now</button>",
   "Copiar código de backup</button>": "Copy backup code</button>",
   "Restaurar de um código</button>": "Restore from a code</button>",
-  "Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p>": "Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p>",
   "'Você é a batata':`${Math.floor(q)}% até ${e<7?'a Era '+(e+2):'o fim'}`": "'You are the potato':`${Math.floor(q)}% to ${e<7?'Era '+(e+2):'the end'}`",
   ": chegue à Era 6</span>": ": reach Era 6</span>",
   ">Fervendo: ${": ">Boiling: ${",
@@ -223,7 +222,8 @@
   "diz('Narrador',m)": "diz('Narrator',m)",
   "'Esfriou','Dá para ferver a batata de novo.'": "'Cooled down','You can boil the potato again.'",
   "aria-label=\"Colher batata\"": "aria-label=\"Harvest potato\"",
-  ">Plantão</b>": ">News</b>"
+  ">Plantão</b>": ">News</b>",
+  "Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p><p>Música: Apple Cider, de Zane Little Music.</p>": "Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p><p>Music: Apple Cider by Zane Little Music.</p>"
  },
  "falas": {
   "Quintal": "Backyard",
