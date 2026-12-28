@@ -700,7 +700,7 @@ const card=(k,h,p,v,c='')=>`<button class="c ${c}" data-k="${k}"><h3>${h}</h3><s
 const FX='<button class="x" data-k="x" aria-label="Close">×</button>';
 function menu(){$('mn').innerHTML=[['snd','','Sound'],['opc',MI24.gear,'Options and potato type'],['sav',MI24.disk,'Save','pc'],['alb',MI24.trof,'Missions and achievements','pc'],['sem',MI24.muda,'Seeds and replanting','pc']].map(x=>`<button data-t="${x[0]}" class="${x[3]||''}" aria-label="${x[2]}" title="${x[2]}">${x[1]}</button>`).join('');
   $('nav').innerHTML=[['loja',MI24.loja,'Shop'],['mid',MI24.plac,'<span id="nmi">Mood</span>'],['alb',MI24.trof,'Missions'],['sem',MI24.muda,'Seeds']].map(x=>`<button data-t="${x[0]}">${x[1]}${x[2]}</button>`).join('');icoSom()}
-function icoSom(){musica();document.querySelector('[data-t=snd]').innerHTML=`<svg viewBox="0 0 12 12" width="30" shape-rendering="crispEdges" fill="#fff"><path d="M1 4h2v4H1zM3 3h1v6H3zM4 2h1v8H4zM5 1h1v10H5z"/>${S.snd?'<path d="M7 4h1v4H7zM9 2h1v8H9z"/>':'<path fill="#ff8a66" d="M7 4h1v1H7zM8 5h1v1H8zM9 6h1v1H9zM10 7h1v1h-1zM10 4h1v1h-1zM9 5h1v1H9zM8 6h1v1H8zM7 7h1v1H7z"/>'}</svg>`}
+function icoSom(){S.mus=S.snd;musica();document.querySelector('[data-t=snd]').innerHTML=`<svg viewBox="0 0 12 12" width="30" shape-rendering="crispEdges" fill="#fff"><path d="M1 4h2v4H1zM3 3h1v6H3zM4 2h1v8H4zM5 1h1v10H5z"/>${S.snd?'<path d="M7 4h1v4H7zM9 2h1v8H9z"/>':'<path fill="#ff8a66" d="M7 4h1v1H7zM8 5h1v1H8zM9 6h1v1H9zM10 7h1v1h-1zM10 4h1v1h-1zM9 5h1v1H9zM8 6h1v1H8zM7 7h1v1H7z"/>'}</svg>`}
 function abre(a){aba=a;for(const x of['loja','mid','fol'])cls($(x),'on',aba===x);document.querySelectorAll('#nav button').forEach(b=>cls(b,'on',b.dataset.t===aba||aba==='fol'&&b.dataset.t===fl))}
 function vai(t){if(t==='snd'){S.snd=S.snd?0:1;icoSom();save();return}if(t==='sav'){save();diz('Game saved','In this browser. The potatoes kept a copy.');falou=0;toca('ok');return}
   if(t==='loja'||t==='mid'){abre(aba===t?'':t);return}if(aba==='fol'&&fl===t){abre('');return}fl=t;folha();abre('fol');$('fol').scrollTop=0}
@@ -726,7 +726,7 @@ function folha(){const e=$('fol'),t=e.scrollTop;let h=FX;
     h+=listaConquistas()}
   if(fl==='sem'){const n=sementes();h+=`<h2>Ancestral Seeds: ${livre()}</h2><p>You've earned ${S.sem} so far, and each one gives +1% production forever, even after you spend it. The further a life goes, the more seeds it gives.</p><button class="b y" data-k="rep" ${n?'':'disabled'}>${n?`Replant and earn ${n} seed${n>1?'s':''}`:'Harvest 10 billion in this life to replant'}</button><p>${S.des?'Challenge in progress: '+DES.find(d=>d[0]===S.des)[1]+'.':'When you replant, you can pick a challenge and earn a new potato type.'} Won: ${Object.keys(S.dv).length} of ${DES.length}.</p>${S.des?'<button class="b" data-k="odes">Give up the challenge</button>':''}`;
     for(const[t,l]of ARV)h+=`<div class="arv"><h3>${t}</h3>${l.map((x,i)=>{const f1=S.tree[x[0]],ab=!i||S.tree[l[i-1][0]];return `<button class="no ${f1?'fe':ab&&livre()>=x[3]?'ok':ab?'':'tr0'}" data-k="t${x[0]}"><b>${x[1]}</b><p>${x[2]}</p><b>${f1?'Yours forever':ab?x[3]+' seeds':'Buy the previous one'}</b></button>`}).join('')}</div>`}
-  if(fl==='opc')h+=`<h2>Potato type</h2><p>${S.tb>0?`The ${TIPOS[S.tp].n.toLowerCase()} potato bonus starts in ${Math.ceil(S.tb/60)} min.`:'Only the potato in use gives its bonus, starting 3 minutes after you switch.'}</p><div class="tps">${TIPOS.map((z,i)=>{const o=temTipo(i),d=DES.find(d=>d[3]===i);return `<button class="op ${S.tp===i?'on':''}" data-k="p${i}" ${o?'':'disabled'} aria-pressed="${S.tp===i}">${tipoImg(i,!o)}<span>${o?z.n:'???'}<small>${o?z.b:'Win the '+d[1]+' challenge.'}</small></span></button>`}).join('')}</div><h2>Options</h2><div class="row"><button class="b ${S.snd?'y':''}" data-k="osnd">Sound: ${S.snd?'on':'off'}</button><button class="b ${S.mus?'y':''}" data-k="omus">Music: ${S.mus?'on':'off'}</button></div><button class="b ${S.tq?'y':''}" data-k="otoq">Tap sound: ${NTQ[S.tq]||NTQ[1]}</button>${naTela||!naWeb?'':'<button class="b y" data-k="oins">Install on this device</button>'}<a class="b" id="idi" data-i="pt" href="../" lang="pt-BR">Jogar em português</a><button class="b" data-k="onom">Rename the farm</button><button class="b" data-k="osav">Save now</button><div class="row"><button class="b" data-k="ocop">Copy backup code</button><button class="b" data-k="ores">Restore from a code</button></div><button class="b k" data-k="ozer">Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p><p>Music: Apple Cider by Zane Little Music. Sound effects: Kenney and Versilian Studios.</p>`;
+  if(fl==='opc')h+=`<h2>Potato type</h2><p>${S.tb>0?`The ${TIPOS[S.tp].n.toLowerCase()} potato bonus starts in ${Math.ceil(S.tb/60)} min.`:'Only the potato in use gives its bonus, starting 3 minutes after you switch.'}</p><div class="tps">${TIPOS.map((z,i)=>{const o=temTipo(i),d=DES.find(d=>d[3]===i);return `<button class="op ${S.tp===i?'on':''}" data-k="p${i}" ${o?'':'disabled'} aria-pressed="${S.tp===i}">${tipoImg(i,!o)}<span>${o?z.n:'???'}<small>${o?z.b:'Win the '+d[1]+' challenge.'}</small></span></button>`}).join('')}</div><h2>Options</h2><button class="b ${S.snd?'y':''}" data-k="osnd">Music: ${S.snd?'on':'off'}</button>${naTela||!naWeb?'':'<button class="b y" data-k="oins">Install on this device</button>'}<a class="b" id="idi" data-i="pt" href="../" lang="pt-BR">Jogar em português</a><button class="b" data-k="onom">Rename the farm</button><button class="b" data-k="osav">Save now</button><div class="row"><button class="b" data-k="ocop">Copy backup code</button><button class="b" data-k="ores">Restore from a code</button></div><button class="b k" data-k="ozer">Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p><p>Music: Apple Cider by Zane Little Music.</p>`;
   e.innerHTML=h;e.scrollTop=t}
 function build(){revela();loja();meio();vitrine();if(aba==='fol')folha();draw()}
 function draw(){
@@ -753,7 +753,7 @@ function act(k){
   if(k==='x'){abre('');return}
   if(k==='rep'){telaReplantar();return}if(k==='onom'){telaNome();return}if(k==='ocar'){telaCartao();return}if(k==='ocop'){telaCopiar();return}if(k==='ores'){telaRestaurar();return}if(k==='odes'){S.des='';diz('Challenge canceled','The rule is gone. The potatoes pretended not to notice.');build();save();return}if(k==='ozer'){telaApagar();return}
   if(k==='erec'){abreMala();return}if(k==='oins'){instala();return}
-  if(k==='osav'){vai('sav');return}if(k==='osnd'){S.snd=S.snd?0:1;icoSom();folha();save();return}if(k==='otoq'){S.tq=(S.tq+1)%5;folha();save();toca('clique');return}if(k==='omus'){S.mus=S.mus?0:1;musica();folha();save();return}
+  if(k==='osav'){vai('sav');return}if(k==='osnd'){S.snd=S.snd?0:1;icoSom();folha();save();return}
   if(k==='neg'){const c=negCusto();if(S.b<c)ok=0;else{S.b-=c;feliz(45);if(S.gre&&S.hap>=40)fimGreve()}}
   else if(k==='d'){const d=DIR[S.d],c=dirC();if(S.b<c)ok=0;else{S.b-=c;S.d++;feliz(15);manchete('Potatoes win: '+d[0].toLowerCase()+'. Party goes on until dawn.')}}
   else if(o==='e'){if(!parte(i))ok=0;else sm='melhora'}
@@ -944,24 +944,13 @@ function novaPraga(){const k=pick(S.era>=2?['bes','bes','fun','chef']:['bes','fu
 function pragaRelogio(d){if(!praga)return;praga.s-=d;if(praga.s<=0){const n=S.b*.05;S.b-=n;diz(praga.k==='chef'?'The chef got away':'The pests ate well','You lost '+f(n)+' potatoes.');praga=null;$('evs').innerHTML='';toca('nao')}}
 
 /* ---------- SOM E MÚSICA ---------- */
-let AC,GM,GS;
-function liga(){if(!started)return;try{AC??=new AudioContext;if(!GM){GM=AC.createGain();GS=AC.createGain();GM.gain.value=0;GS.gain.value=VEF;GM.connect(AC.destination);GS.connect(AC.destination)}if(AC.state==='suspended')AC.resume();buscaEfeitos();musica()}catch{}}
+let AC,GM;
+function liga(){if(!started)return;try{AC??=new AudioContext;if(!GM){GM=AC.createGain();GM.gain.value=0;GM.connect(AC.destination)}if(AC.state==='suspended')AC.resume();musica()}catch{}}
 addEventListener('pointerup',liga);addEventListener('keydown',liga);
-/* efeitos gravados, em um arquivo só: [início, duração, nota]. Marimba e kalimba: VCSL (CC0). Terra e madeira: Kenney (CC0) */
-const GRAV={"marimba":[[0.0,0.7,65],[0.73,0.6,72.05],[1.36,0.5,78.98]],"kalimba":[[1.89,0.45,73.52],[2.37,0.4,77.51]],"terra":[[2.8,0.16],[2.99,0.16],[3.18,0.16],[3.37,0.16],[3.56,0.16]],"madeira":[[3.75,0.16],[3.94,0.16],[4.13,0.16],[4.32,0.16],[4.51,0.16]]};
-const TQ=['',...Object.keys(GRAV)],NTQ=['off','marimba','kalimba','soil','wood'];
-let pecas=null,pedindo=0;async function buscaEfeitos(){if(pecas||pedindo)return;pedindo=1;try{const q=await fetch(RAIZ+'efeitos-1.wav');if(!q.ok)throw 0;pecas=await AC.decodeAudioData(await q.arrayBuffer())}catch{setTimeout(()=>pedindo=0,20000)}}
-/* k: grupo; m: nota MIDI, ou nada para os sons sem nota; a: atraso; v: volume */
-let ultP=null;function soa(k,m,a,v){if(!pecas)return;const l=GRAV[k];let p,q;if(l[0][2]){p=l.reduce((x,y)=>Math.abs(y[2]-m)<Math.abs(x[2]-m)?y:x);q=2**((m-p[2])/12)}else{do p=pick(l);while(p===ultP);ultP=p;q=.94+R()*.12}
-  const s=AC.createBufferSource(),g=AC.createGain();s.buffer=pecas;s.playbackRate.value=q;g.gain.value=v;s.connect(g).connect(GS);s.start(AC.currentTime+a,p[0],p[1])}
-/* tudo em Si bemol maior, o tom da música: os toques passeiam por estas cinco notas */
-const ESC=[65,67,70,72,74,77];let ondeN=2,ultToc=0;
-function toc(cr){const k=TQ[S.tq];if(!k)return;const t=AC.currentTime,p=t-ultToc;ultToc=t;ondeN+=R()<.5?-1:1;if(ondeN<0)ondeN=1;if(ondeN>5)ondeN=4;const v=p<.2?.5:p<.5?.7:.9;soa(k,ESC[ondeN],0,v);if(cr)soa(k,ESC[Math.min(5,ondeN+2)],.09,v)}
-/* os outros efeitos: [nota, atraso] na marimba */
-const SONS={compra:[[65,0],[70,.08]],moeda:[[74,0],[77,.07]],melhora:[[65,0],[70,.08],[74,.16]],ok:[[70,0]],nao:[[62,0],[58,.1]],rara:[[70,0],[74,.09],[77,.18],[82,.27]],ach:[[65,0],[70,.1],[74,.2],[77,.3]],era:[[58,0],[65,.15],[70,.3],[74,.45],[77,.6],[82,.8]],greve:[[67,0],[65,.22],[63,.44],[58,.7]],aviso:[[74,0],[74,.14]]};
-function toca(k){if(!S.snd||!AC||AC.state!=='running')return;if(k==='clique'||k==='critico')toc(k==='critico');else if(k==='bate')soa('terra',0,0,1.2);else for(const[m,a]of SONS[k])soa('marimba',m,a,1)}
+/* o jogo não tem efeitos, só a música. As chamadas a toca() ficaram nos lugares certos, caso um dia voltem */
+function toca(){}
 /* uma faixa só, bem baixa, em loop: Apple Cider, de Zane Little Music (CC0). Só baixa depois do primeiro toque e com a música ligada */
-const VOL=.4,VEF=.2;let faixa=null,baixando=0,tocando=0;
+const VOL=.25;let faixa=null,baixando=0,tocando=0;
 async function buscaMusica(){if(faixa||baixando)return;baixando=1;try{const q=await fetch(RAIZ+'musica.mp3');if(!q.ok)throw 0;const b=await q.arrayBuffer();
   /* decodificar a 24 kHz gasta metade da memória, e a faixa já vem sem agudos */
   let a;try{a=await new OfflineAudioContext(2,1,24000).decodeAudioData(b.slice(0))}catch{a=await AC.decodeAudioData(b)}
@@ -997,7 +986,7 @@ function loop(){const n=Date.now(),d=(n-lt)/1000;lt=n;if(d>30){ausente(d);step(.
 function start(){
   let o=null;try{o=JSON.parse(localStorage.getItem('batata-clicker'))}catch{}
   if(o?.v===1){S=Object.assign(novo(),{mg:0},o);if(S.m)S.b+=S.m;delete S.m;delete S.rs;for(const k of['dem','fm','pure','vd','auto'])delete S[k];if(S.era<3)delete S.rv.mid;if(S.mi?.k.includes('vd'))S.mi=null;migra(S);if(!temTipo(S.tp))S.tp=0;if(o.uv==null){S.uv=S.gv=1;S.cv=1e6}/* vida começada antes destas conquistas não conta para as de vida limpa */if(S.all>2000){S.tut=9;S.rv={loja:1,lav:1,mel:1,...S.rv}}}
-  menu();cena();build();started=1;recado();missoes();if(o?.v)ausente((Date.now()-S.last)/1000);
+  if(!S.mus)S.snd=0;menu();cena();build();started=1;recado();missoes();if(o?.v)ausente((Date.now()-S.last)/1000);
   lt=Date.now();roda();setInterval(loop,100);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)save()})}
 /* para testar no console: batata.S.b=1e9, batata.passa(60), batata.rara(), batata.novaPraga(), batata.novaDecisao(), batata.greve() */

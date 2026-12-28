@@ -77,8 +77,6 @@
   "`O bônus da batata ${TIPOS[S.tp].n.toLowerCase()} começa em ${Math.ceil(S.tb/60)} min.`:'O bônus vale só para a batata em uso e começa 3 minutos depois da troca.'": "`The ${TIPOS[S.tp].n.toLowerCase()} potato bonus starts in ${Math.ceil(S.tb/60)} min.`:'Only the potato in use gives its bonus, starting 3 minutes after you switch.'",
   "'Vença o desafio '+d[1]+'.'": "'Win the '+d[1]+' challenge.'",
   "<h2>Opções</h2>": "<h2>Options</h2>",
-  "Som: ${S.snd?'ligado':'desligado'}": "Sound: ${S.snd?'on':'off'}",
-  "Música: ${S.mus?'ligada':'desligada'}": "Music: ${S.mus?'on':'off'}",
   "Instalar no aparelho</button>": "Install on this device</button>",
   "data-i=\"en\" href=\"en/\" lang=\"en\">Play in English</a>": "data-i=\"pt\" href=\"../\" lang=\"pt-BR\">Jogar em português</a>",
   "Trocar o nome da fazenda</button>": "Rename the farm</button>",
@@ -223,9 +221,8 @@
   "'Esfriou','Dá para ferver a batata de novo.'": "'Cooled down','You can boil the potato again.'",
   "aria-label=\"Colher batata\"": "aria-label=\"Harvest potato\"",
   ">Plantão</b>": ">News</b>",
-  "Som do toque: ${": "Tap sound: ${",
-  "['desligado','marimba','kalimba','terra','madeira']": "['off','marimba','kalimba','soil','wood']",
-  "Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p><p>Música: Apple Cider, de Zane Little Music. Efeitos: Kenney e Versilian Studios.</p>": "Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p><p>Music: Apple Cider by Zane Little Music. Sound effects: Kenney and Versilian Studios.</p>"
+  "Música: ${S.snd?'ligada':'desligada'}": "Music: ${S.snd?'on':'off'}",
+  "Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p><p>Música: Apple Cider, de Zane Little Music.</p>": "Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p><p>Music: Apple Cider by Zane Little Music.</p>"
  },
  "falas": {
   "Quintal": "Backyard",

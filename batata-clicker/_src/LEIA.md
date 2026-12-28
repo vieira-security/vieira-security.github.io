@@ -14,8 +14,4 @@ O volume é a constante `VOL`, no `index.html`.
 
 ## Efeitos
 
-`efeitos-1.wav` junta todos os efeitos; a tabela `GRAV`, no `index.html`, diz onde cada um começa. Tudo CC0.
-Marimba e kalimba: https://github.com/sgossner/VCSL (Versilian Studios)
-Terra e madeira: https://kenney.nl/assets/impact-sounds
-As notas ficam em Si bemol maior, o tom da música. O volume é a constante `VEF`.
-Trocou o arquivo? Mude o número no nome, senão quem já jogou continua com o antigo.
+O jogo não tem efeitos sonoros, só a música. A função toca(), vazia, marca onde eles entrariam.
