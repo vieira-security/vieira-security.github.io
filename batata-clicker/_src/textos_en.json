@@ -223,7 +223,8 @@
   "'Esfriou','Dá para ferver a batata de novo.'": "'Cooled down','You can boil the potato again.'",
   "aria-label=\"Colher batata\"": "aria-label=\"Harvest potato\"",
   ">Plantão</b>": ">News</b>",
-  "Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p><p>Música: Apple Cider, de Zane Little Music.</p>": "Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p><p>Music: Apple Cider by Zane Little Music.</p>"
+  "Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p><p>Música: Apple Cider, de Zane Little Music.</p>": "Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p><p>Music: Apple Cider by Zane Little Music.</p>",
+  "Som dos toques: ${S.tq?'ligado':'desligado'}": "Tap sound: ${S.tq?'on':'off'}"
  },
  "falas": {
   "Quintal": "Backyard",
