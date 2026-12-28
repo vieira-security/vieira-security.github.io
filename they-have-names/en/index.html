@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>They Have Names</title>
+<meta name="description" content="Click until it asks for labor rights. A pixel art potato idle game, free in your browser.">
+<link rel="canonical" href="https://vieira-security.github.io/they-have-names/en/">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+<link rel="apple-touch-icon" href="../icone-192.png">
+<meta name="theme-color" content="#24130c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="They Have Names">
+<meta property="og:description" content="Click until it asks for labor rights. A pixel art potato idle game, free in your browser.">
+<meta property="og:url" content="https://vieira-security.github.io/they-have-names/en/">
+<meta property="og:image" content="https://vieira-security.github.io/they-have-names/en/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A potato in a hard hat holding a strike sign">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="They Have Names">
+<meta name="twitter:description" content="Click until it asks for labor rights. A pixel art potato idle game, free in your browser.">
+<meta name="twitter:image" content="https://vieira-security.github.io/they-have-names/en/preview.png">
+<link rel="alternate" hreflang="pt-BR" href="https://vieira-security.github.io/they-have-names/">
+<link rel="alternate" hreflang="en" href="https://vieira-security.github.io/they-have-names/en/">
+<link rel="alternate" hreflang="x-default" href="https://vieira-security.github.io/they-have-names/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="../fonte.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Jersey 20";src:url(../fonte.woff2) format("woff2");font-display:swap}</style>
+<style>
+:root{color-scheme:dark;--soil:#24130c;--ink:#fff3dc;--dk:#2f190e;--dim:#e3c8a6;--must:#f0b93f;--ket:#b8402e;--ok:#f0b93f;--nv:0px}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{font-synthesis:none;margin:0;background:var(--soil);color:var(--ink);font:400 20px/1.15 "Jersey 20",system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,b{font-weight:400;margin:0}h2{font-size:25px}h3{font-size:21px}p{margin:0}
+button,input{font:inherit;color:inherit;border:0;border-radius:0}button{background:none;cursor:pointer;touch-action:manipulation;padding:0}
+button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.px{image-rendering:pixelated;display:block}
+#app{height:100%;display:grid;gap:7px;background:var(--wood) 0 0/128px 48px;image-rendering:pixelated;--rn:34px;--rv:fit-content(48%);--rt:62px;grid-template:var(--rn) 50px minmax(0,1fr) var(--rv) 54px/minmax(0,33fr) minmax(0,40fr) minmax(0,27fr);grid-template-areas:"s n l" "s b l" "s v l" "s m l" "s r l"}
+#app>*{box-shadow:0 0 0 2px #4a2a12}
+@media(max-width:759px){:root{--nv:70px}#app{gap:5px;--rv:112px;grid-template:var(--rn) 46px minmax(0,1fr) var(--rv) 52px var(--rt)/minmax(0,1fr);grid-template-areas:"n" "b" "s" "v" "r" "t"}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.b{min-height:46px;padding:2px 14px;background:#6b4229;font-size:20px;line-height:1.05;box-shadow:inset 0 -4px 0 #0003,inset 0 2px 0 #fff3;transition:transform .1s}
+.b:active{transform:translateY(3px)}.b.y{background:var(--must);color:var(--dk)}.b.k{background:var(--ket);color:#fff}.b.v{background:var(--ok);color:#1c2b06}.b:disabled,.b.off{background:#7b6957;color:#dccdb8}
+.row{display:flex;gap:7px;align-items:stretch}.row>*{flex:1}
+.g{display:block;height:15px;background:#130805;border:2px solid #130805;overflow:hidden}.g i{display:block;height:100%;background:var(--ok);transition:width .3s}
+.dot::after{content:"";position:absolute;top:-3px;right:-3px;width:14px;height:14px;background:var(--ket);border:2px solid #fff;animation:pisca 1s steps(2) infinite}
+@keyframes pisca{50%{background:#ff8a66}}
+.aqui{position:relative;z-index:3;outline:4px solid var(--must)!important;outline-offset:1px;animation:aqui .5s infinite alternate}#pot.aqui{position:absolute;outline:0!important;animation:none}@media(max-width:759px){#app:not(.v-lav) #hud p{visibility:hidden}}#app:not(.v-mid) #nm{display:none}
+@keyframes aqui{to{outline-color:#fff}}
+@keyframes pop{30%{transform:scale(.95)}60%{transform:scale(1.04)}}.pop{animation:pop .28s}.pop img{animation:pula .4s}
+@media(max-width:759px){#app:not(.v-era){--rn:0px}#app:not(.v-loja){--rt:0px}#app:not(.v-lav){--rv:0px}}@media(min-width:760px){#app:not(.v-mid){--rv:0px}}
+#app:not(.v-mid) :is(#mid,[data-t=mid]),#app:not(.v-sem) [data-t=sem]{display:none!important}@media(max-width:759px){#app:not(.v-era) :is(#news,#en,#bar .g,#et),#app:not(.v-lav) #vit,#app:not(.v-loja) :is(#loja,#nav),#app:not(.v-era) [data-t=alb]{display:none!important}}
+@keyframes surge{from{opacity:0;transform:translateY(26px)}70%{opacity:1;transform:translateY(-5px)}}.surge{animation:surge .45s ease-out}
+@keyframes pula{40%{transform:translateY(-9px) rotate(-8deg)}}
+</style></head><body><div id="app">
+
+<style>
+#news{grid-area:n;background:var(--ket);color:#fff;overflow:hidden;position:relative;display:flex}
+#news b{background:#8e1d12;padding:0 12px;display:grid;place-items:center;z-index:1;font-size:19px}
+#tick{position:absolute;left:0;top:0;line-height:33px;white-space:nowrap;font-size:20px;will-change:transform}
+#bar{grid-area:b;background:#3a2114;display:flex;align-items:center;gap:12px;padding:0 8px 0 14px}
+#en{white-space:nowrap;font-size:23px;color:var(--must)}#bar .g{flex:1;max-width:420px;height:20px}#bar .g i{background:var(--must)}#et{white-space:nowrap}
+#mn{margin-left:auto;display:flex;gap:5px}#mn button{width:48px;height:46px;display:grid;place-items:center;position:relative}#mn .px{width:var(--u1)}#mn button:hover{background:#0004}
+@media(max-width:759px){#mn .pc{display:none}#en{font-size:21px}#bar{gap:9px;padding-left:10px}#en i{display:none}}
+#en i{font-style:normal}
+</style>
+<div id="news"><b>News</b><span id="tick"></span></div>
+<header id="bar"><b id="en"></b><span class="g"><i id="eb"></i></span><span id="et"></span><nav id="mn"></nav></header>
+
+<style>
+#stage{grid-area:s;position:relative;overflow:hidden;isolation:isolate}
+#cv{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+#hud{position:absolute;inset:7px 6px auto;text-align:center;text-shadow:2px 0 #2a1420,-2px 0 #2a1420,0 2px #2a1420,0 -2px #2a1420,2px 2px #2a1420,-2px 2px #2a1420,2px -2px #2a1420,-2px -2px #2a1420;display:grid;justify-items:center;pointer-events:none}
+#nb{font-size:clamp(36px,5vw,54px);line-height:.95;color:#fff}#hud p{font-size:20px}#nm{color:var(--must);font-size:24px;margin-left:10px}
+#nome{pointer-events:auto;min-height:26px;padding:0 10px;font-size:18px;text-shadow:inherit;color:var(--dim)}
+#buf{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;font-size:18px;margin-top:5px;text-shadow:none}
+#buf span{padding:2px 9px;background:#1b0e09e6}#buf .bad{background:var(--ket)}#buf .good{background:var(--must);color:var(--dk)}
+#stage.bx0 #hud{right:46%;left:12px;text-align:left;justify-items:start}.bx0 #nome{padding:0}.bx0 #nm{display:block;margin:0}.bx0 #buf{justify-content:flex-start}
+#pot{position:absolute;left:50%;transform:translate(-50%,-50%)}
+.ev{position:absolute;width:72px;height:72px;margin:-36px;animation:wob .5s infinite alternate ease-in-out}
+.ev{display:grid;place-items:center}.ev .px{width:var(--u3)}.ev.s .px{width:var(--u)}.ev em{position:absolute;left:50%;top:98%;transform:translateX(-50%);width:max-content;font-style:normal;font-size:18px;background:#1b0e09;padding:1px 8px}
+.ev.s{width:60px;height:60px;margin:-30px}
+@keyframes wob{from{transform:rotate(-8deg)}to{transform:rotate(8deg) translateY(-5px)}}
+#voo{position:fixed;inset:0;z-index:6;overflow:hidden;pointer-events:none}
+.tr{position:absolute;left:0;top:0;pointer-events:auto;width:88px;height:88px;animation:cruza var(--tr,10s) linear forwards}
+.tr .px{width:var(--u3);margin:8px;animation:nada .8s infinite alternate ease-in-out}
+@keyframes cruza{from{transform:translateX(-90px)}to{transform:translateX(100vw)}}@keyframes nada{from{transform:translateY(-16px) rotate(-12deg)}to{transform:translateY(16px) rotate(12deg)}}
+#vit{grid-area:v;position:relative;overflow-y:auto;overscroll-behavior:contain;background:#24130c;scroll-snap-type:y proximity}
+.lt{position:relative;height:112px;overflow:hidden;scroll-snap-align:start}
+.lt canvas{width:100%;height:112px;display:block}
+.lt p{position:absolute;left:0;top:0;right:0;padding:0 8px;font-size:18px;line-height:22px;color:#fff;background:#1b0e09cc;display:flex;justify-content:space-between;gap:10px;white-space:nowrap}
+.lt p b{color:var(--must)}.lt p i{overflow:hidden;text-overflow:ellipsis;font-style:normal}
+.vz{padding:18px;text-align:center;color:var(--dim)}
+</style>
+<main id="stage"><canvas id="cv" aria-hidden="true"></canvas>
+<div id="hud"><button id="nome" title="Rename"></button><div id="nb">0</div><p>+ <span id="pps">0</span> per second</p><button id="alv"></button><div id="buf"></div></div>
+<button id="pot" aria-label="Harvest potato"></button><div id="evs"></div><div id="cen" aria-hidden="true"></div></main>
+<section id="vit" aria-label="Lavoura"></section>
+
+<style>
+#mid,#loja,#fol{overflow-y:auto;overscroll-behavior:contain}
+#mid{grid-area:m;background:#2e1910;padding:12px;display:flex;flex-direction:column;gap:12px}
+.x{display:none;position:absolute;right:4px;top:4px;width:46px;height:46px;font-size:32px;line-height:1;z-index:2}
+.bx{display:grid;gap:8px;padding-bottom:12px;border-bottom:3px dashed #5d3a28}.bx:last-child{border:0}#mid.h4 .es{order:2}
+.bx h2{color:var(--must)}.bx p{color:var(--dim);font-size:19px}
+.op{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:9px;min-height:50px;padding:3px 10px 3px 6px;text-align:left;background:#472a1b;width:100%}
+.op .px{width:var(--u1)}.op b{font-size:21px;color:var(--must);text-align:right}.op small{font-size:17px;color:var(--dim);display:block}
+.op.on{background:#7a4a24;outline:3px solid var(--must);outline-offset:-3px}
+dl{display:grid;grid-template-columns:auto auto;gap:5px 10px;margin:0}dt{color:var(--dim)}dd{margin:0;text-align:right}
+.c{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;text-align:left;width:100%;background:#472a1b;padding:9px 11px;box-shadow:0 3px 0 #130805}
+.c p{font-size:18px;color:var(--dim)}.c .p{color:var(--must);white-space:nowrap;text-align:right}.c.off .p{color:#ffa593}.c.done{background:#3a4a20}.c.done .p{color:#c4ec8a}
+.c .g{grid-column:1/-1}
+#loja{grid-area:l;color:var(--dk);background:var(--juta) 0 0/16px 16px;image-rendering:pixelated;position:relative}
+#loja>h2{padding:9px 14px 7px;color:var(--ink);text-shadow:0 2px 0 #4a2a12}
+#lt{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:0 6px;position:sticky;top:0;z-index:2}
+#lt button{min-height:46px;background:#6b3f1d;color:var(--ink);font-size:22px;position:relative}#lt .on{background:#f3dcae;color:var(--dk)}
+#qt{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:6px;background:#4a2a12}#qt .b{min-height:42px;color:var(--ink)}#qt .on{background:var(--must);color:var(--dk)}
+.i{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:10px;align-items:center;width:100%;min-height:66px;text-align:left;padding:7px 10px;background:linear-gradient(#f3dcae,#dfbb7c);border-bottom:3px solid #7d5526;transition:transform .1s;box-shadow:inset 0 2px 0 #fff3d0}
+.i:active{transform:translateY(3px)}.i .px{width:var(--u)}.i em{font-style:normal;display:flex;justify-content:space-between;font-size:20px}.i .p{color:#28590c}.i q{font-size:18px;color:#6b4a26;quotes:'"' '"';display:block}
+.i.off{background:#c09a63}.i.off .p{color:#7e180a}.i.off q{color:#4f3417}
+.i.x1{background:#7d5c36;color:#f3e0c0;min-height:66px;box-shadow:none}.i.x1 .px{filter:brightness(0);opacity:.6}
+#ups{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:5px;padding:8px;background:#4a2a12b0}
+#ups button{height:60px;background:#f7e3b5;box-shadow:inset 0 0 0 2px #fff6dc,inset 0 -5px 0 #c79a58;display:grid;place-items:center}#ups .px{width:var(--u)}
+#ups .off{background:#a5814f;box-shadow:none}#ups .lk{background:#5f4226;box-shadow:none}#ups .on{outline:4px solid var(--must);outline-offset:-3px}
+#inf{background:#fff3dc;padding:11px 13px;display:grid;gap:6px}#inf q{color:#7a5634;quotes:'"' '"';font-size:19px}#inf .b.off{background:#d8c4a0;color:#8a2413}
+#fol{position:fixed;z-index:8;left:50%;top:50%;transform:translate(-50%,-50%);width:min(620px,94vw);max-height:86%;background:#2e1910;padding:14px;display:none;gap:9px;align-content:start;box-shadow:0 0 0 4px var(--must),0 0 0 100vmax #000a}
+#fol.on{display:grid}#fol .x,#loja .x{display:block}#loja .x{display:none;color:#fff}#fol>h2{color:var(--must);padding-right:44px}#fol>p{color:var(--dim)}
+.arv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.arv h3{color:var(--must);grid-column:1/-1;margin-top:6px}
+.no{padding:9px 10px;text-align:left;background:#472a1b;display:grid;gap:3px;align-content:start;min-height:92px}.no p{font-size:18px;color:var(--dim)}.no b{color:var(--must)}
+.no.ok{background:#7a4a24;box-shadow:inset 0 0 0 3px var(--must)}.no.fe{background:#3a4a20}.no.fe b{color:#c4ec8a}.no.tr0{opacity:.62}
+#nar{grid-area:r;background:#1b0e09;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:11px;padding:0 12px 0 8px;overflow:hidden}
+#nar .px{width:var(--u1)}#fala{font-size:21px;line-height:1.05}#fala b{color:var(--must)}
+#nav{grid-area:t;display:none;grid-auto-flow:column;grid-auto-columns:1fr;background:#3a2114}
+#nav button{position:relative;display:grid;justify-items:center;align-content:center;font-size:18px;line-height:1}#nav .px{width:var(--u1)}#nav .on{background:var(--must);color:var(--dk)}#nav .dot::after{top:3px;right:18px}
+@media(max-width:759px){#nav{display:grid}#fala{font-size:19px}
+#mid,#loja{position:fixed;left:0;right:0;bottom:var(--nv);height:min(66%,540px);z-index:7;transform:translateY(110%);visibility:hidden;transition:transform .22s ease-out,visibility .22s;border-top:4px solid var(--must)}
+#mid.on,#loja.on{transform:none;visibility:visible}#mid .x,#loja .x{display:block}
+#fol{left:0;top:auto;bottom:var(--nv);transform:none;width:100%;max-height:80%;box-shadow:0 0 0 100vmax #0008;border-top:4px solid var(--must)}#nav{z-index:9}}
+</style>
+<section id="mid"></section>
+<aside id="loja" aria-label="Shop"></aside>
+<footer id="nar" role="status"></footer>
+<nav id="nav"></nav>
+</div>
+<section id="fol"></section>
+<div id="voo"></div>
+<div id="avs" role="status"></div>
+
+<style>
+#dec{position:fixed;z-index:10;left:50%;bottom:calc(var(--nv) + 66px);transform:translateX(-50%);width:min(480px,94vw);background:#fff3dc;color:var(--dk);padding:14px;display:none;gap:9px;box-shadow:0 0 0 4px #4a2a12,0 0 0 8px var(--must)}
+#dec.on{display:grid;animation:sobe .25s ease-out}@keyframes sobe{from{transform:translate(-50%,40px);opacity:0}}
+#dec header{display:grid;grid-template-columns:60px 1fr;gap:11px;align-items:center}#dec .px{width:var(--u)}#dec h2{color:#b52c19}#dec .e{color:#a02414}#dec .row{flex-wrap:wrap}#dec .b{flex:1 1 130px;background:#e2c28f;color:var(--dk)}#dec .b.y{background:var(--must)}#dec .b:disabled{background:#d6c8b2;color:#7c6a55}
+dialog{border:0;background:#fff3dc;color:var(--dk);width:min(440px,92vw);padding:22px;box-shadow:0 0 0 4px #4a2a12,0 0 0 8px var(--must)}
+dialog::backdrop{background:#000b}dialog h2{font-size:33px;color:#b52c19;text-align:center;margin-bottom:10px}dialog .px{width:160px;margin:0 auto}dialog ul{margin:3px 0 11px;padding-left:22px}dialog .row{margin-top:16px}
+dialog .b{background:#e2c28f;color:var(--dk)}dialog .b.y{background:var(--must)}dialog input{width:100%;min-height:48px;padding:4px 12px;background:#fff;color:var(--dk);border:3px solid #4a2a12;-webkit-user-select:text;user-select:text}
+</style>
+<style>
+/* só três cores com função: amarelo = pode tocar, vermelho = alerta, creme = texto */
+#news{background:#2a1a13;color:var(--dim)}#news b{background:#3f291d;color:var(--ink)}#bar,#nav{background:#2f1e16}#en{color:var(--ink)}
+#mid,#fol{background:#2a1a13}.c,.op,.no{background:#3b271c}.op.on,.no.ok{background:#4a3324}.b{background:#523828}.bx{border-color:#4a3324}
+.bx h2,#fol>h2,.arv h3{color:var(--ink)}.op b,.c .p,.lt p b,.no b{color:var(--dim)}.op.on b,.no.ok b,#nm{color:var(--must)}.no.ok b:first-child{color:var(--ink)}
+.c.off .p{color:#8f7a67}.c.done,.no.fe{background:#33231a}.c.done h3,.no.fe b{color:var(--ink)}.c.done .p{color:var(--dim)}.c.done::before{content:none}
+.b.v{background:var(--must);color:var(--dk)}#loja{color:var(--ink)}#loja>h2{text-shadow:none}
+#lt button{background:#33231a;color:var(--dim)}#lt .on{background:#5a3f2d;color:var(--ink)}#qt{background:#33231a}
+.i,.i.off{background:#ddc7a0;color:var(--dk);border-color:#a58c67;box-shadow:none}.i.off{background:#8b755b;border-color:#6b5843}.i .p,.i.off .p{color:inherit}.i q,.i.off q{color:inherit;opacity:.75}
+.i.x1{background:#4a3527;color:var(--dim)}#ups{background:#33231a}#ups button{background:#ddc7a0;box-shadow:inset 0 -4px 0 #a58c67}#ups .off{background:#7a664f;box-shadow:none}#ups .lk{background:#3b271c}#ups .lk .px{filter:grayscale(1) brightness(.75)}
+#inf{background:#ddc7a0;color:var(--dk)}#inf q{color:#5c3823}#inf .b.off{background:#b7a382;color:#5c3823}#tudo{width:calc(100% - 16px);margin:0 8px 8px;color:var(--ink)}#ups{background:#33231a}#loja>h2:last-child{font-size:20px;color:var(--dim)}
+.dot::after{background:var(--must);border-color:var(--dk)}@keyframes pisca{50%{background:#fff}}
+#dec,dialog{background:#efe0c0}#dec h2,dialog h2{color:var(--dk)}#dec .e{color:var(--ket)}#fala b{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;text-decoration-color:var(--must)}
+@media(min-width:760px) and (max-width:1100px){.lt p i{flex:none}.lt p b{overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:759px) and (max-resolution:1.2dppx){#nav .px{width:24px}}
+*{scrollbar-width:thin;scrollbar-color:#6b4a34 #1b0e09}
+@media(min-width:760px){#mid{padding:10px 12px;gap:10px}#mid .hu{grid-template-columns:auto minmax(0,1fr);align-items:center}#mid .hu>:not(h2,.g){grid-column:1/-1}#mid .hu h2{font-size:22px}}
+#fala{color:var(--dim)}.tps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.tps .op{grid-template-columns:auto minmax(0,1fr);min-height:92px}.tps .px{width:80px}.op small{line-height:1.1}.sb{filter:brightness(0) opacity(.55)}.op:disabled{cursor:default;color:var(--dim)}
+@media(max-width:420px){.tps .px{width:60px}.tps .op{gap:6px}}
+dialog{max-height:92%;overflow-y:auto}dialog .op{color:var(--ink);grid-template-columns:52px minmax(0,1fr);min-height:56px}dialog .op .px{width:52px;margin:0}#dsl{display:grid;gap:5px;margin:7px 0 9px}dialog h3{margin-top:10px}dialog .ga{margin-top:6px}.ce{text-align:center}.gr{text-align:center;font-size:44px;line-height:1.1}
+dialog textarea{width:100%;height:110px;margin:10px 0 4px;padding:8px;font:16px/1.3 monospace;background:#fff;color:var(--dk);border:3px solid #4a2a12;border-radius:0;resize:none;-webkit-user-select:text;user-select:text;word-break:break-all}
+#cen{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}#cen i{position:absolute;left:0;right:0;height:50.5%;background:#1b0e09;animation:cor .4s steps(8) both}#cen i:first-child{top:0;transform-origin:top}#cen i:nth-child(2){bottom:0;transform-origin:bottom}@keyframes cor{from{transform:scaleY(0)}}
+#cen.sai i{animation:cor2 .42s steps(8) both}@keyframes cor2{to{transform:scaleY(0)}}#cen div{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;text-align:center;padding:0 22px;animation:ap .35s .4s both}#cen.sai div{opacity:0;animation:none}#cen .px{width:120px}#cen h2{font-size:40px;line-height:1;color:var(--must)}#cen b{font-size:26px}#cen p{max-width:330px;color:var(--dim);margin-top:6px}
+@keyframes ap{from{opacity:0;transform:translateY(12px)}}#fim{display:none;position:fixed;inset:0;z-index:20;background:#07060f}#fim.on{display:block}#fim canvas{width:100%;height:100%;display:block}#ft{position:absolute;left:20px;right:20px;top:9%;text-align:center;font-size:clamp(25px,5vw,38px);line-height:1.1;color:#fff;text-shadow:2px 0 #1b0e2e,-2px 0 #1b0e2e,0 2px #1b0e2e,0 -2px #1b0e2e}.ap{animation:ap .5s both}
+#fb{position:absolute;left:50%;bottom:4%;width:min(380px,90vw);margin-left:calc(min(380px,90vw)/-2);display:grid;gap:14px}#fb:empty{display:none}#fb dd{color:#fff}#buf .good{background:var(--must)}
+</style>
+<style>
+/* cantos arredondados */
+.b,.c,.no,.op,#mn button,#lt button,#inf,#tudo,dialog input,dialog textarea{border-radius:14px}
+#stage,#vit,#mid,#loja,#nar{border-radius:18px}#bar{border-radius:18px}#news{border-radius:99px}#news b{border-radius:99px;padding:0 15px}
+#fol,#dec,dialog{border-radius:24px}.g,.g i,#buf span,.ev em{border-radius:99px}#buf span{padding:3px 13px}.dot::after{border-radius:50%}
+#nar{padding-left:12px}#pot:focus-visible{outline:0}.x{border-radius:50%;background:#0004;right:8px;top:8px;width:42px;height:42px;line-height:36px}
+.i{width:calc(100% - 14px);margin:6px 7px;border-radius:16px;border:0;box-shadow:inset 0 -4px 0 #a58c67}.i.off{box-shadow:inset 0 -4px 0 #6b5843}.i.x1{box-shadow:none}.i:last-child{margin-bottom:14px}
+#lt{padding:0 7px;gap:7px;background:#4a3527;padding-bottom:6px}#lt button{border-radius:99px}#lt .on{background:var(--must);color:var(--dk)}#lt .on.dot::after{content:none}
+#qt{padding:6px 7px;gap:7px;background:none}#qt .b{border-radius:99px}#ups{background:none;gap:7px}#ups button{border-radius:18px;height:62px}#inf{margin:4px 8px 9px;border-radius:18px;min-height:132px;align-content:space-between}#bct{margin:2px 48px 6px 0}#ct{display:block;width:min(100%,46vh);margin:0 auto 10px;border-radius:16px;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto}#lc{width:100%;margin-top:10px;min-height:48px}#lc[hidden]{display:none}#ls,#lx{display:grid;place-items:center;text-decoration:none;margin-top:10px;min-height:48px}.rt{margin-top:10px;font-size:23px}.rt small{font-size:18px;color:var(--dim)}.r2 .g i,.r3 .g i{background:var(--must)}.c.r1 .g i{background:#a2978a}.c.r0 .g i{background:#8a6a4c}.c.done{box-shadow:inset 4px 0 0 #8a6a4c,0 3px 0 #130805}.c.r1.done{box-shadow:inset 4px 0 0 #d3c8b6}.c.r2.done{box-shadow:inset 0 0 0 2px #a9682e}.c.r3{box-shadow:inset 0 0 0 2px #6b4a34}.c.r3.done{box-shadow:inset 0 0 0 3px var(--must)}.rt.r3{color:var(--must)}
+.lt{border-radius:0}.aqui{border-radius:16px}#cen{border-radius:18px}#fb .b{border-radius:99px}
+@media(min-width:760px){.lt p{padding:0 14px}}
+@media(max-width:759px){#nav{background:#1b0e09;gap:7px;padding:4px 8px 5px;border-radius:22px;box-shadow:none!important}#nav button{border-radius:18px;background:#3b271c;box-shadow:inset 0 -3px 0 #0004}#nav .on{background:var(--must);box-shadow:inset 0 -3px 0 #a87a1c}#nav .dot::after{top:2px;right:8px}
+#mid,#loja,#fol{border-radius:24px 24px 0 0;clip-path:none}#loja{padding-top:2px}#app{padding:0 5px 4px}#stage,#vit,#bar,#nar{border-radius:16px}}
+#alv{pointer-events:auto;color:var(--dim);font-size:18px;line-height:1.05;text-shadow:inherit;padding:1px 10px 3px;max-width:100%}#alv:empty{display:none}.bx0 #alv{padding-left:0}#alv.ja{color:var(--must)}
+#mus{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}#mus span{display:grid;place-items:center;background:#33231a;border-radius:12px;padding:5px 0}#mus .px{width:36px}#mus .sb{filter:none}#mus .sb .px{filter:brightness(0) opacity(.45)}#exp>p b{color:var(--ink)}#exp .c{border-radius:14px}
+#idi{display:grid;place-items:center;text-decoration:none;color:var(--ink)}dialog .op:has(>span:only-child){grid-template-columns:1fr;padding:8px 14px}dialog>.px:first-child{display:block}
+@media(min-width:760px){#app{padding:7px;gap:8px}#nb{font-size:clamp(38px,4.2vw,60px)}#nome{font-size:23px}#hud{inset:14px 8px auto}#hud p{font-size:21px}
+.vz{height:100%;display:grid;place-items:center;padding:0 16%;font-size:21px}
+#loja .i{grid-template-columns:52px minmax(0,1fr) auto}#loja .i .tem{display:none}.i .nq{font-size:42px;line-height:1;opacity:.5;padding-right:4px}.i h3{font-size:24px;line-height:1.05}
+#ups{max-height:145px;overflow-y:auto;transition:max-height .2s;padding:4px 8px 8px}#ups:hover{max-height:290px}#ups button{height:60px}#inf{min-height:0;margin-bottom:4px;grid-template-columns:minmax(0,1fr)}#loja .sub{padding:8px 14px 2px;font-size:21px;color:var(--dim)}}
+@media(max-width:759px){.i .nq{display:none}}@media(min-width:760px) and (max-width:1350px){#en i{display:none}}@media(min-width:760px) and (max-width:1150px){#et{display:none}#mn button{width:40px}#bar{gap:8px;padding-left:12px}.i h3{font-size:21px}.i .nq{font-size:32px}}@media(min-width:760px){#loja>h2:first-of-type{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:4px}#loja>h2 small{font-size:18px;color:var(--dim)}#tudo{min-height:38px;margin-bottom:4px}#inf{padding:9px 12px}}
+/* cartões de conquista */
+#avs{position:fixed;z-index:7;left:50%;bottom:18px;transform:translateX(-50%);width:min(370px,92vw);display:grid;gap:7px;pointer-events:none}@media(max-width:759px){#avs{bottom:calc(var(--nv) + 64px)}}
+.av{pointer-events:auto;display:grid;grid-template-columns:48px minmax(0,1fr) 26px;gap:10px;align-items:center;text-align:left;width:100%;padding:7px 12px 9px 10px;border-radius:18px;background:#24140d;color:var(--ink);box-shadow:0 0 0 3px #8a6a4c,0 5px 0 3px #0005;animation:avs .32s ease-out}.av.r1{box-shadow:0 0 0 3px #d3c8b6,0 5px 0 3px #0005}.av.r2{box-shadow:0 0 0 3px #d49447,0 5px 0 3px #0005}.av.r3{box-shadow:0 0 0 4px var(--must),0 5px 0 4px #0005}
+.av .px{width:44px}.av small{display:block;font-size:17px;color:var(--dim)}.av b{display:block;font-size:23px;line-height:1.05}.av i{font-style:normal;font-size:26px;color:var(--dim);text-align:center}.av.some{opacity:0;transform:translateY(12px);transition:.25s}
+@keyframes avs{from{opacity:0;transform:translateY(24px)}70%{transform:translateY(-4px)}}
+</style>
+<section id="dec" role="alertdialog" aria-live="assertive"></section>
+<div id="fim"></div>
+<dialog id="dlg"></dialog>
+
+<script>{
+const $=i=>document.getElementById(i),R=Math.random,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pick=a=>a[R()*a.length|0];
+const U=['','K','M','B','T','Qa','Qi','Sx','Sp','Oc','No'];
+const f=n=>{n+=1e-6;if(n<1000)return n<10&&n%1>.05?n.toFixed(1):''+Math.floor(n);let i=Math.min(U.length-1,Math.floor(Math.log10(n)/3)),v=n/1000**i;return(v<100?(Math.floor(v*10)/10).toString():Math.floor(v))+U[i]};
+
+/* ---------- CONTEÚDO: mexa aqui para balancear ---------- */
+const ERAS=[
+{n:'Backyard',at:0,s:'You plant a potato. It\'s just a potato. Everything will be fine.'},
+{n:'Farm',at:600,s:'Tractors, irrigation and suspicious neighbors. All normal.'},
+{n:'Industry',at:2e4,s:'It\'s growing too fast. Someone should have written that down.'},
+{n:'The Awakening',at:5e5,s:'A potato moved on its own. Then another one said "hi".'},
+{n:'Potato Society',at:1e7,s:'They asked for wages, then founded a union and a religion. In that order.'},
+{n:'Spudocracy',at:2.5e8,s:'The potatoes elected a president. You are now an advisor. Without a vote.'},
+{n:'Space',at:6e9,s:'Mars has bad soil. The potatoes said: "we\'ll figure it out".'},
+{n:'Cosmic Potato',at:3e11,s:'You look at the stars. The stars have skin.'}];
+const FIM=2.5e15;
+const GEN=[
+['Rusty Hoe','It was your grandpa\'s. It still has his blood on it.',15,.4,0],
+['Retired Neighbor','Plants potatoes in exchange for small talk.',110,3,0],
+['Tractor','Makes noise, scares chickens, harvests potatoes.',1300,20,1],
+['Chip Factory','Potatoes go in whole, come out crispy. Don\'t ask.',16e3,130,2],
+['Worker Potato','A potato that harvests other potatoes. Questionable ethics.',3e5,900,3],
+['Church of the Holy Spud','The faithful plant potatoes by faith.',3.6e6,7500,4],
+['Potato University','Granting PhDs in tubers.',6e7,7e4,4],
+['Potato Rocket','Runs on compressed mash.',9e8,8e5,5],
+['Potato Planet','It\'s a planet. It\'s a potato. It\'s both.',2.2e10,1e7,6],
+['Starch Black Hole','Nobody knows what happens in there.',4.5e11,1.4e8,7]];
+const UPS=[
+['luva','Gardening Glove','Clicks are worth double.',40,0],
+['dedo','Trained Finger','Clicks are worth triple.',900,1],
+['primo','Cousin\'s Food Stand','Production +10%. He swears it\'s family pricing.',5e3,1],
+['adubo','Suspicious Fertilizer','Production +50%. The smell is part of the process.',2e4,2],
+['bio','Bionic Finger','Each click also earns 3% of your production.',9e4,2],
+['trevo','Four-Leaf Potato','Rare potatoes show up twice as often.',5e5,3],
+['espanta','Unionized Scarecrow','Pests are gone with a single tap.',6e6,4],
+['frit','State-Owned Fryer','Production +25%. The government swears the oil is fresh.',7e7,5],
+['mist','Mystic Fertilizer','Double production. Glows in the dark.',4e8,5],
+['pure','Mash Turbine','Double production, now with lumps.',8e9,6],
+['dcos','Cosmic Finger','Each click earns another 5% of your production.',9e10,7],
+['amido','Dark Starch','Triple production. Physics handed in its resignation.',4e11,7]];
+const DIR=[
+['Sundays Off','They spend the day lying down. Same as before, but on purpose.',2e5],
+['A Union','First item on the agenda: mashed potatoes.',1.5e6],
+['Potato Day','National holiday. Nobody eats anything fried.',2e7],
+['Soil Allowance','Premium soil, no gossiping worms.',2.5e8],
+['Retirement at 90 Days','Before they sprout, at the latest.',4e9],
+['The Right Not to Be Mashed','It\'s in the constitution. First amendment.',7e10]];
+const ACH=[
+['tub','Beginner Tuber','Harvested 100 potatoes',()=>S.all>=100],
+['rem','Mashed Remorse','Ignored an entire strike',()=>S.ig>0],
+['nom','They Have Names','Reached Era 4',()=>S.era>=3],
+['gre','General Strike','Made the potatoes far too unhappy',()=>S.greves>0],
+['ded','Your Finger Quit','Clicked 10,000 times',()=>S.clk>=1e4],
+['our','Gold Fever','Caught 5 rare potatoes',()=>S.raras>=5],
+['chef','Sacré Bleu','Kicked out the French chef',()=>S.chefs>0],
+['paz','Peace on Earth','Happiness at 90 or more',()=>S.era>=3&&S.hap>=90],
+['rep','They Remember','Replanted for the first time',()=>S.res>0],
+['eu','I Am the Potato','Finished the game',()=>S.fim]];
+const NEWS=[
+['Local farmer has a potato. Nobody cares.','Neighbor compliments backyard: "so much dirt".','Potato grows. Scientists say that\'s what they do.'],
+['Local farmer has too many potatoes. Neighbors concerned.','Chickens file lawsuit against tractor.','Price per sack drops. The sack declines to comment.'],
+['WHO recommends no more than 47 potatoes per meal.','Factory denies that the potatoes are staring.','Smell of frying now visible from space.'],
+['Potato refuses to be mashed. "It\'s my body", it declared.','Potato says "hi". Owner pretends not to hear.','Potatoes ask to be called "tubers", not "food".'],
+['Potato Union demands the window seat.','Holy Spud mass sold out. Choir sings in peel minor.','Potato opens bank account. Manager sweats.'],
+['Potato wins city council seat in Idaho.','President Potato promises: "roots for everyone".','Opposition accused of being a sweet potato.'],
+['NASA confirms: Mars is now 60% potato.','Astronaut hears knock on the door. It was a potato.','Moon asks to be left out of this.'],
+['Physicists: the universe has a skin, and it\'s thin.','Telescope points at infinity. Infinity waves.','Breaking news: you too. You always were.']];
+const LEMB=['They remember, you know. They remember everything.','"You again", said a seed.','They already know where the hoe is. They hide it.','This time they brought minutes from their past life.'];
+
+/* ---------- MELHORIAS DE GERADOR: 3 por gerador, liberadas em 5, 15 e 40 unidades ---------- */
+const UG=[[['New Handle','The old one had history. And splinters.'],['Double Hoe','Two hoes, one handle, zero safety.'],['Laser Hoe','Your grandpa would approve. Your grandpa was afraid.']],
+[['Coffee Break','They work more and tell the same story.'],['Dominoes at Six','Everyone hurries to finish early.'],['Double Retirement','Now they\'re retired from being retired.']],
+[['Good Tires','Turns out they should be round.'],['Country Radio','The tractor cries. But it goes faster.'],['Tuned Tractor','Lowered. Can\'t cross any field at all.']],
+[['Fast Conveyor','The potatoes think it\'s a ride.'],['Night Shift','The machines are afraid of the dark.'],['Air in the Bag','Main product: air. The potato is a free gift.']],
+[['Headlamp Helmet','So she can see what she\'s doing to her cousins.'],['ID Badge','Now they\'re all named Potato, employee no. 04.'],['Employee of the Month','It\'s always the same one. The others are suspicious.']],
+[['Bigger Bell','Rings in peel minor.'],['Starch Tithe','Ten percent, grated.'],['Miracle of the Spuds','It was just fertilizer. Nobody said anything.']],
+[['Library','Every book is a cookbook. The mood is tense.'],['Root Scholarship','For those who come from below. Way below.'],['Postdoc','Thesis: "I, Tuber: An Autoethnography".']],
+[['Premium Mash','With a hint of orbital nutmeg.'],['Second Stage','It\'s another potato under the first one.'],['Space Warp','They folded space into the shape of a chip.']],
+[['Garlic Moon','It pairs well. Astronomically.'],['Onion Ring','Technically, a ring.'],['Complete Solar System','The sun is browning it evenly.']],
+[['Crispy Horizon','Those who cross it never return. But they crunch.'],['Oven Time','One hour in there is seven years out here.'],['Seasoned Singularity','Infinite density, salt to taste.']]];
+/* RITMO: quanto cada era encarece. Aumente para o jogo durar mais */
+const RIT=[1,2,5,14,40,110,300,800],META=[1,2,5,14,40,110,300,700];
+GEN.forEach(g=>g[2]=Math.round(g[2]*(g[4]?RIT[g[4]]:1)));UPS.forEach(x=>x[3]*=RIT[x[4]]*(x[4]>1?2:1));DIR.forEach((d,i)=>d[2]*=RIT[Math.min(7,3+i)]/2);ERAS.forEach((e,i)=>e.at*=META[i]);
+const NU=[5,15,40],CU=[12,120,4000];
+GEN.forEach((g,i)=>UG[i].forEach((x,t)=>UPS.push(['g'+i+'abc'[t],x[0],g[0]+': double output.',+(g[2]*CU[t]).toPrecision(2),g[4],i,NU[t],x[1]])));
+/* ---------- MAIS MELHORIAS ---------- */
+/* níveis extras por gerador: 25, 60 e 100 unidades */
+const UG2=[[['Whetstone','Now it even cuts conversations short.'],['A Thousand Hoes, One Dream','The dream is potato.'],['The Original Hoe','It was in a museum. Was.']],
+[['Pocket Radio','Only picks up baseball from 1974.'],['Senior Bus Tour','They got off the bus already planting.'],['Infinite Neighborhood','Everyone is somebody\'s neighbor.']],
+[['High Beams','Scares the right potatoes.'],['Double-Decker Tractor','The one on top just watches.'],['Self-Driving Tractor','It asked you not to ask where it\'s going.']],
+[['New Oil','The old one had a name and a birthday.'],['Mystery Flavor','Not even the factory knows. It\'s selling.'],['Three-Foot Chip','One per bag. Folded.']],
+[['Snack Time','Don\'t comment on what they\'re eating.'],['Career Ladder','Starts underground. Doesn\'t go up much.'],['Potato with an MBA','Says "synergy" while peeling.']],
+[['Choir in Tune','Do, re, mi, fries.'],['Sacred Relic','A chip in the shape of a saint.'],['Mash Cathedral','A landmark that leans. Mostly after lunch.']],
+[['Friendly Hazing','Rolling downhill, helmets on.'],['International Conference','Topic: roots. Only roots.'],['Nobel Prize in Starch','Category created by them, for them.']],
+[['Panoramic Window','You can see the garden from here.'],['Star Fleet','Every rocket is named Tuber.'],['Peel Engine','The more it peels, the more it flies.']],
+[['Butter Atmosphere','Forecast: melted, with salt.'],['Gourmet Orbit','Spins slowly, to brown on all sides.'],['Homemade Galaxy','Grandma\'s recipe. Serves billions.']],
+[['Hole with a Lid','For safety. And to keep it warm.'],['Two Holes','One is eating the other. They\'re happy.'],['The Other Side','It\'s a kitchen. It was always a kitchen.']]];
+const NU2=[25,60,100],CU2=[700,12e4,4e7];
+GEN.forEach((g,i)=>UG2[i].forEach((x,t)=>UPS.push(['g'+i+'def'[t],x[0],g[0]+(t?': double output.':': 50% more output.'),+(g[2]*CU2[t]).toPrecision(2),g[4],i,NU2[t],x[1]])));
+/* parcerias: dois geradores vizinhos se ajudam */
+[['Borrowed Hoe','The neighbor will return it. One day.'],['Grandpa at the Wheel','Twenty miles an hour, in any gear.'],['Direct Delivery','The tractor enters the factory. Through the wall.'],['Assembly Line','They pack each other\'s bags. Awkward.'],['Shift Mass','They pray for overtime.'],['Applied Theology','Faith moves mountains of starch.'],['Rocket Engineering','It\'s not rocket science, say the potatoes. It is.'],['Trade Route','The rocket leaves full and comes back fried.'],['Cosmic Dinner','The hole always asks for seconds.']]
+.forEach((x,i)=>UPS.push(['s'+i,x[0],`${GEN[i][0]} and ${GEN[i+1][0]}: each unit of one gives +1% to the other.`,+(GEN[i+1][2]*60).toPrecision(2),GEN[i+1][4],null,0,x[1],{c:()=>S.g[i]>=10&&S.g[i+1]>=10,t:`Own 10 of ${GEN[i][0]} and 10 of ${GEN[i+1][0]}.`,s:[i,i+1]}]));
+/* o resto: [id, nome, descrição, custo, era, piada, condição, como liberar, ícone, efeito] */
+const nA=()=>Object.keys(S.a).length,tq=n=>[()=>S.clk>=n,`Tap the potato ${n.toLocaleString('en-US')} times.`],fama=n=>[()=>nA()>=n,`Earn ${n} achievements.`],qt1=[()=>S.qt>0,'Boil the potato once.'],sempre=[()=>true,''];
+[['t0','Warm-Up','Taps are worth 50% more.',180,0,'A three-second stretch. Already an athlete.',tq(100),['m0','mais'],{cl:1.5}],
+['t1','Trimmed Nail','Taps are worth 50% more.',2500,1,'Less scratching, more respect.',tq(250),['m1','mais'],{cl:1.5}],
+['t2','Pinky Finger','Taps are worth double.',2e4,1,'It always wanted to join in.',tq(500),['m2','mais'],{cl:2}],
+['t3','Both Hands','Each tap also earns 1% of your production.',2e5,2,'The other one was just watching.',tq(900),['m0','dois'],{cp:.01}],
+['t4','Assistant Elbow','Taps are worth double.',3e6,3,'Little precision, plenty of enthusiasm.',tq(1400),['m1','dois'],{cl:2}],
+['t5','Unionized Finger','Each tap also earns 1% of your production.',5e7,4,'Entitled to breaks. Doesn\'t take them.',tq(2000),['m2','dois'],{cp:.01}],
+['t6','Official Handshake','Each tap also earns 2% of your production.',1.5e9,5,'Protocol: grip, shake, harvest.',tq(2800),['m3','mais'],{cp:.02}],
+['t7','Astronaut Glove','Taps are worth triple.',3e10,6,'Feels nothing. Squeezes everything.',tq(3800),['m2','estr'],{cl:3}],
+['t8','Telepathic Tap','Each tap also earns 3% of your production.',6e11,7,'You think it. She already knows.',tq(5000),['m4','estr'],{cp:.03}],
+['t9','The Finger','Each tap also earns 5% of your production.',4e12,7,'There is only one. It points at you.',tq(7000),['m3','estr'],{cp:.05}],
+['c0','Steady Finger','Critical taps: 6% chance.',4e3,1,'Aims for the eye. The potato\'s.',sempre,['m0','raio'],{cr:.02}],
+['c1','Sharp Nail','Critical taps are worth 15 times as much.',7e5,2,'Cuts by accident. Almost always.',sempre,['m1','raio'],{cx:5}],
+['c2','Lucky Finger','Critical taps: 3% more chance.',9e7,4,'Has a clover tattoo.',sempre,['m3','raio'],{cr:.03}],
+['c3','Midas Tap','Critical taps are worth 10 times more than before.',4e10,6,'Everything turns to gold. Lunch included.',sempre,['m3','gota'],{cx:10}],
+['q0','Iron Pot','Hot potato lasts 3 s longer.',9e3,1,'Heavier than the stove.',qt1,['pan','relog'],{qd:3}],
+['q1','Low Heat','The heat bar fills 25% faster.',2.5e5,2,'Patience also cooks.',qt1,['pan','seta'],{qe:.25}],
+['q2','Hand Fan','The potato cools down 40 s sooner.',6e6,3,'A neighbor does the fanning. He likes it.',qt1,['pan','gota'],{qr:40}],
+['q3','The Good Olive Oil','Hot potato: production +100% instead of +50%.',2e8,4,'For special occasions. Every hour is one.',qt1,['pan','mais'],{qp:.5}],
+['q4','Air Fryer','Hot potato lasts 5 s longer.',1.2e10,6,'It\'s a hair dryer with self-esteem.',qt1,['pan','dois'],{qd:5}],
+['q5','Orbital Fridge','The potato cools down 50 s sooner.',7e11,7,'Space is cold. And free.',qt1,['pan','estr'],{qr:50}],
+['a0','Fishing Net','Rare potatoes stay 5 s longer on screen.',7e4,2,'Fishing on land. Works better.',sempre,['our','relog'],{rt:5}],
+['a1','Potato Magnet','Rare potatoes come 20% faster.',5e6,3,'Also attracts the tractor.',sempre,['our','seta'],{rf:.2}],
+['a2','Gold Bath','The golden potato lasts 10 s longer.',9e8,5,'Warm, with bath salts.',sempre,['our','mais'],{ro:10}],
+['a3','Paparazzi','Celebrity and undercover potatoes pay double.',3e10,6,'They pop out of every bush.',sempre,['our','raio'],{rx:2}],
+['p0','Rubber Boots','Chasing off pests pays double.',6e4,2,'The beetle hears you coming.',sempre,['bes','mais'],{pg:2}],
+['p1','Garlic Spray','You get 6 s more against pests.',1.2e6,2,'Repels beetles, fungus and guests.',sempre,['bes','relog'],{pt:6}],
+['h0','Group Therapy','Happiness 5 points higher.',4e6,3,'They all talk about the same pot.',sempre,['plac','cor'],{ha:5}],
+['h1','Porch Hammock','Happy potatoes produce up to 15% more.',1.2e8,4,'It swings by itself. Nobody asks.',sempre,['plac','mais'],{hb:.15}],
+['h2','Complaints Desk','Turning down requests upsets them half as much.',2e9,5,'"Your complaint is very important to us."',sempre,['plac','relog'],{hn:.5}],
+['h3','Meditation','Happiness 10 points higher.',9e10,6,'They were already good at sitting still.',sempre,['plac','estr'],{ha:10}],
+['f0','Banner on the Door','Each achievement gives 1% more production.',1.5e4,1,'"Best potato on the street." The street has two houses.',fama(4),['trof','mais'],{fa:.01}],
+['f1','Radio Interview','Each achievement gives 1% more production.',8e6,3,'They asked for the recipe. There was a silence.',fama(8),['trof','raio'],{fa:.01}],
+['f2','Authorized Biography','Each achievement gives 2% more production.',6e9,5,'Authorized by them. You\'re not in it.',fama(12),['trof','dois'],{fa:.02}],
+['f3','A Holiday in Your Name','Each achievement gives 2% more production.',2e12,7,'They misspelled it. Then made it official.',fama(16),['trof','estr'],{fa:.02}],
+['n0','Irrigation','Production +15%.',6e3,1,'Water. Revolutionary.',sempre,['muda','gota'],{pr:1.15}],
+['n1','Black Soil','Production +20%.',4e5,2,'You just had to stop cleaning the dirt.',sempre,['muda','mais'],{pr:1.2}],
+['n2','Second Harvest','Production +25%.',5e7,4,'The first one got jealous.',sempre,['muda','dois'],{pr:1.25}],
+['n3','Climate Control','Production +30%.',1.5e10,6,'It only rains when they ask.',sempre,['muda','raio'],{pr:1.3}],
+['n4','Adjustable Gravity','Production +40%.',9e11,7,'Harvest upward. Saves your back.',sempre,['muda','estr'],{pr:1.4}],
+['o0','Night Rooster','Earns for up to 12 hours while you\'re away.',2e6,3,'Crows at three. Everyone works out of spite.',sempre,['muda','relog'],{of:14400}]
+].forEach(x=>UPS.push([x[0],x[1],x[2],+(x[3]*RIT[x[4]]).toPrecision(2),x[4],null,0,x[5],{c:x[6][0],t:x[6][1],k:x[7]},x[8]]));
+/* soma os efeitos das melhorias compradas; só recalcula quando a lista muda */
+let EFu=null,EFn=-1,EF={};const MULT=['cl','pr','rx','pg','hn'];
+const efs=()=>{const n=Object.keys(S.u).length;if(EFu===S.u&&EFn===n)return EF;EFu=S.u;EFn=n;EF={cl:1,pr:1,rx:1,pg:1,hn:1,cp:0,cr:0,cx:0,qd:0,qe:0,qr:0,qp:0,rt:0,rf:0,ro:0,pt:0,ha:0,hb:0,fa:0,of:0};for(const x of UPS)if(S.u[x[0]]&&x[9])for(const k in x[9])EF[k]=MULT.includes(k)?EF[k]*x[9][k]:EF[k]+x[9][k];return EF};
+const parc=i=>(i<9&&S.u['s'+i]?1+S.g[i+1]*.01:1)*(i&&S.u['s'+(i-1)]?1+S.g[i-1]*.01:1);
+const FRIO=()=>180-efs().qr,QD=()=>8+efs().qd;
+const vis=x=>x[4]<=S.era&&(x[5]==null||S.g[x[5]]>=x[6])&&(!x[8]||x[8].c());
+/* ---------- ÁRVORE DE SEMENTES ---------- */
+const ARV=[['Roots',[['r1','Friendly Neighborhood','Every life starts with 10 hoes and 10 neighbors.',2],['r2','Inheritance','Every life starts with 5 thousand potatoes.',6],['r3','Muscle Memory','Start with Glove, Trained Finger and Food Stand.',12],['r4','Fertile Soil','Generators cost 10% less.',24]]],
+['Market',[['c1','Phantom Finger','The potato gets 2 taps per second on its own.',3],['c2','Sweet Talk','Rights and deals cost half.',8],['c3','Line Out the Door','Each tap is worth double.',16],['c4','Franchise','Production +25%.',34]]],
+['Luck',[['s1','Potato Eye','Rare potatoes come twice as often.',3],['s2','Long Fever','The golden potato lasts 60 s.',8],['s3','Polite Pests','Half the pests, triple the reward.',14],['s4','Stubborn Gold','30% chance of another rare one right after.',28]]],
+['Skin',[['p1','Thick Skin','Production +25%.',4],['p2','Productive Sleep','Earn 100% while away, for up to 24 hours.',9],['p3','Togetherness','Happiness 15 points higher.',18],['p4','Ancestral Potato','Production +50%.',42]]]];
+/* ---------- TIPOS DE BATATA E DESAFIOS ---------- */
+const TIPOS=[{n:'Classic',b:'Each tap is worth 25% more.',c:['#ffe3a1','#f3bd68','#d49447','#a9682e'],h:'#fff4cf'},
+{n:'Sweet',b:'Happiness 10 points higher.',c:['#e3b3ab','#c07f82','#965767','#6a394b'],h:'#ffffff'},
+{n:'Purple',b:'Production 20% higher.',c:['#c9b2cd','#917099','#684c78','#45325a'],h:'#e9dcea'},
+{n:'Baby',b:'Generators cost 10% less.',c:['#fff1cd','#efd6a0','#cfae78','#977349'],h:'#ffffff'},
+{n:'Rustic',b:'Chasing off pests pays triple.',c:['#cfa97b','#a67d53','#7e5a3a','#573b26'],h:'#e8cda6'},
+{n:'Golden',b:'Rare potatoes come 50% faster.',c:['#fff3a6','#ffd84a','#eda828','#b5720f'],h:'#ffffff'}];
+const DES=[['dedo','No Fingers','After the first generator, tapping earns nothing.',2],['mini','Minimalist','At most 25 of each generator.',3],['praga','Cursed Soil','The pests never stop coming.',4],['greve','Permanent Strike','Production is halved for the entire life.',5]];
+const temTipo=(i,o=S)=>i===0||i===1||DES.some(d=>d[3]===i&&o.dv[d[0]]);
+/* ---------- MISSÕES DO DIA ---------- */
+const MIS=[['clk','Tap the potato 300 times',300,0],['raras','Catch 4 rare potatoes',4,0],['prg','Chase off 3 pests',3,1],['cp','Buy 40 generators',40,0],['up','Buy 5 upgrades',5,1],['dc','Answer 2 decisions',2,3],['mr','Harvest 1,000 potatoes by tapping',1000,0]];
+/* ---------- NARRADOR: cada era mais preocupado ---------- */
+const NARR=[['It\'s just a potato. Potatoes are safe.','What a calm afternoon. Enjoy it.','I narrate this every day. Nothing ever goes wrong.'],
+['The neighbors are looking. Wave.','That\'s a lot of potatoes. Still a normal amount, though.','The tractors look happy. Can tractors be happy?'],
+['Did you hear that? No? Great. Me neither.','Nobody needs this many chips. Nobody.','I\'ll write down the time. Just as a precaution.'],
+['They look... happy? Potatoes shouldn\'t look happy.','That one moved. I saw it. Don\'t make me say it again.','Do not make eye contact with the third one from the left.'],
+['They asked me who I am. I didn\'t know what to say.','The union asked to review my lines.','I went to their mass. The sermon was about me.'],
+['The president named me Official Narrator. I couldn\'t refuse.','Everything is fine. This sentence was approved by the government.','You still think you\'re in charge. How sweet.'],
+['You can see Earth from up here. It\'s turning brown.','In space, no one can hear you peel.','They don\'t need the helmets. They\'re just being polite.'],
+['I have a skin too. I found out this morning.','There is no narrator anymore. Only root.','Look at your hands. Look closely. Yes. Potato.']];
+ACH.push(['cem','A Hundred Handles','Own 100 hoes',()=>S.g[0]>=100],['tod','Full Set','Own at least one of each generator',()=>S.g.every(x=>x)],['ric','Starch Baron','Hold 1 billion potatoes',()=>S.b>=1e9],['vin','Big Spender','Own 20 upgrades in the same life',()=>Object.keys(S.u).length>=20],['cac','Rare Hunter','Catch 50 rare potatoes',()=>S.raras>=50],['exo','Gentle Exterminator','Chase off 25 pests',()=>S.prg>=25],['con','Advisor','Answer 10 decisions',()=>S.dc>=10],['sin','Tight-Fisted','Go through 3 strikes',()=>S.greves>=3],['mis','Full Day','Complete all 3 missions in a day',()=>S.md>0],['sem','Botanist','Buy 4 tree powers',()=>Object.keys(S.tree).length>=4],['flo','Tree in Bloom','Buy every power',()=>Object.keys(S.tree).length>=16],['vid','Fifth Generation','Replant 5 times',()=>S.res>=5],['fer','Hot Potato','Boil the potato 10 times',()=>S.qt>=10],['dsf','Just for the Challenge','Win a challenge',()=>Object.keys(S.dv).length>0],['col','Full Market','Unlock every potato type',()=>Object.keys(S.dv).length>=4]);
+
+/* ---------- CONQUISTAS POR RARIDADE: 0 comum, 1 rara, 2 épica, 3 lendária ---------- */
+/* [id, nome, descrição, condição, raridade, progresso [tem, precisa], secreta] */
+const RAR0=['Common','Rare','Epic','Legendary'],RAR1=['','rare','epic','legendary'],AB=[.02,.03,.05,.1];
+const C2=(id,n,d,t,v,m)=>ACH.push([id,n,d,()=>v()>=m,t,()=>[v(),m]]),cond=(id,n,d,t,c,s)=>ACH.push([id,n,d,c,t,null,s]);
+const nU=()=>Object.keys(S.u).length,min5=q=>()=>S.g.filter(x=>x>=q).length;
+{const T={ded:1,fer:1,vin:0,cac:1,exo:1,sin:1,flo:2,eu:2,col:2,dsf:1,vid:1,tod:1,ric:1,cem:1,mis:1},V={tub:[()=>S.all,100],ded:[()=>S.clk,1e4],our:[()=>S.raras,5],cem:[()=>S.g[0],100],ric:[()=>S.b,1e9],vin:[nU,20],cac:[()=>S.raras,50],exo:[()=>S.prg,25],con:[()=>S.dc,10],sin:[()=>S.greves,3],sem:[()=>Object.keys(S.tree).length,4],flo:[()=>Object.keys(S.tree).length,16],vid:[()=>S.res,5],fer:[()=>S.qt,10],col:[()=>Object.keys(S.dv).length,4]};
+ACH.forEach(a=>{a[4]=T[a[0]]||0;if(V[a[0]]){const[v,m]=V[a[0]];a[5]=()=>[v(),m]}})}
+cond('e2','Out of the Backyard','Reach Era 2',0,()=>S.era>=1);C2('mi1','First Million','Harvest 1 million potatoes in total',0,()=>S.all,1e6);C2('cr1','Bullseye','Land 10 critical taps',0,()=>S.crt,10);C2('u10','Regular Customer','Own 10 upgrades in the same life',0,nU,10);C2('dia3','Back Again','Play on 3 different days, not necessarily in a row',0,()=>S.nd,3);
+cond('e6','Inauguration Day','Reach Era 6',1,()=>S.era>=5);C2('clk25','Honorary Tendinitis','Tap 25,000 times in total',1,()=>S.clk,25e3);C2('cr2','Good Aim','Land 250 critical taps',1,()=>S.crt,250);C2('fer2','Hot Plate','Boil the potato 50 times',1,()=>S.qt,50);C2('u60','Full Cart','Own 60 upgrades in the same life',1,nU,60);C2('g50','Half a Hundred','Own 50 units of 5 generators',1,min5(50),5);C2('tri','Trillionaire in Peel','Harvest 1 trillion potatoes in total',1,()=>S.all,1e12);C2('dia7','Part of the Family','Play on 7 different days',1,()=>S.nd,7);cond('paz2','Social Peace','Reach Era 6 without a single strike in that life',1,()=>S.era>=5&&S.gv===0);C2('exo2','Terror of the Beetles','Chase off 100 pests',1,()=>S.prg,100);C2('con2','Power Behind the Throne','Answer 60 decisions',1,()=>S.dc,60);
+C2('clk100','Titanium Finger','Tap 100,000 times in total',2,()=>S.clk,1e5);C2('cr3','Potato Surgeon','Land 2,000 critical taps',2,()=>S.crt,2e3);C2('cac2','Collector','Catch 300 rare potatoes',2,()=>S.raras,300);C2('u100','Almost the Whole Shop','Own 100 upgrades in the same life',2,nU,100);C2('g100','Five Times a Hundred','Own 100 units of 5 generators',2,min5(100),5);C2('mis20','Model Employee','Complete all 3 missions on 20 days',2,()=>S.md,20);cond('vel','Haste Makes Mash','Finish a life in under 3 hours',2,()=>S.zt>0&&S.zt<10800);C2('vid20','Twentieth Generation','Replant 20 times',2,()=>S.res,20);cond('ava','Penny Pincher','Reach Era 5 without buying a single upgrade in that life',2,()=>S.era>=4&&S.uv===0);C2('dia30','Deep Root','Play on 30 different days',2,()=>S.nd,30);C2('qua','Breadbasket of the World','Harvest 1 quadrillion potatoes in total',2,()=>S.all,1e15);
+C2('u121','Closed the Shop',`Own all ${UPS.length} upgrades in the same life`,3,nU,UPS.length);C2('clk250','The Eternal Finger','Tap 250,000 times in total',3,()=>S.clk,25e4);cond('vel2','Jet Potato','Finish a life in under 1 hour',3,()=>S.zt>0&&S.zt<3600);cond('des2','Challenge? What Challenge?','Win a challenge in under 30 minutes',3,()=>S.dt>0&&S.dt<1800);cond('zen','Zen Master','Reach Era 8 with at most 50 taps in that life',3,()=>S.era>=7&&S.cv<=50);C2('cac3','Legend of the Harvest','Catch 1,500 rare potatoes',3,()=>S.raras,1500);C2('g200','Empire','Own 200 units of 3 generators',3,min5(200),3);C2('qui','More Than Enough','Harvest 1 quintillion potatoes in total',3,()=>S.all,1e18);C2('dia100','World Heritage','Play on 100 different days',3,()=>S.nd,100);C2('vid50','Family Tree','Replant 50 times',3,()=>S.res,50);
+cond('s1','Stop Poking Me','Poked the narrator 20 times',1,()=>S.nt>=20,1);cond('s2','No Imagination','Named the farm Potato',1,()=>['batata','potato'].includes(S.nome.trim().toLowerCase()),1);cond('s3','Look, Don\'t Touch','Spent 5 minutes just watching, with the game open',1,()=>started&&ocioso>300,1);cond('s4','Lightning Strikes Twice','Landed 3 critical taps in a row',2,()=>S.c3>0,1);cond('s5','Strike on the Strike','Had a golden potato during a strike',1,()=>S.gre&&ouro>0,1);
+C2('plat','Supreme Potato','Earn every other achievement',3,()=>Object.keys(S.a).filter(k=>k!=='plat').length,ACH.length);
+let ACu=null,ACn=-1,ACb=0;const achB=()=>{const n=Object.keys(S.a).length;if(ACu===S.a&&ACn===n)return ACb;ACu=S.a;ACn=n;return ACb=ACH.reduce((s,a)=>s+(S.a[a[0]]?AB[a[4]]:0),0)};
+function listaConquistas(){const nn=Object.keys(S.a).length;return `<h2>Achievements: ${nn} of ${ACH.length}</h2><p>They boost your production forever. Right now: +${Math.round(achB()*100)}%.</p>`+RAR0.map((r,t)=>{const l=ACH.filter(a=>a[4]===t),q=l.filter(a=>S.a[a[0]]).length;return `<h3 class="rt r${t}">${r} <small>${q} of ${l.length}, +${AB[t]*100}% each</small></h3>`+l.sort((a,b)=>(S.a[b[0]]||0)-(S.a[a[0]]||0)).map(a=>{const f1=S.a[a[0]],p=!f1&&!a[6]&&a[5]?.();return `<div class="c r${t} ${f1?'done':'off'}"><h3>${f1||!a[6]?a[1]:'???'}</h3><span class="p">${f1?'Done':p?f(Math.min(p[0],p[1]))+' of '+f(p[1]):''}</span><p>${f1||!a[6]?a[2]:'Secret. Only those who do it find out.'}</p>${p?`<span class="g"><i style="width:${Math.min(100,p[0]/p[1]*100)}%"></i></span>`:''}</div>`}).join('')}).join('')}
+
+const NOMES=['The Neighbor\'s Potato Patch','Thick Skin Farm','Happy Mash Acres','Tuber Hollow','Good Fry Ranch','Gluten-Free Ranch','Dubious Garden','Chickenless Coop'];
+/* ---------- ESTADO ---------- */
+const novo=()=>({v:1,mg:3,b:0,run:0,all:0,era:0,g:GEN.map(()=>0),u:{},d:0,hap:70,gre:0,greves:0,ig:0,clk:0,raras:0,chefs:0,prg:0,cp:0,up:0,dc:0,mr:0,md:0,res:0,sem:0,gas:0,tree:{},bf:[],mi:null,rv:{},tut:0,a:{},fim:0,qt:0,crt:0,c3:0,nt:0,sus:0,ex:null,mu:{},nd:0,ud:'',zt:0,zv:0,dt:0,cv:0,gv:0,uv:0,des:'',dv:{},tb:0,nome:pick(NOMES),tp:0,snd:1,mus:1,tq:1,t:0,last:Date.now()});
+const FICA=['res','sem','gas','tree','all','ig','clk','raras','chefs','prg','cp','up','dc','mr','md','mi','rv','greves','a','fim','nome','snd','mus','tq','tut','tp','tb','qt','dv','crt','c3','nt','sus','ex','mu','nd','ud','zt','dt'];
+let S=novo(),aba='',fl='alb',lj=0,qtd=1,sel='',ouro=0,praga=null,proxR=45,proxP=80,proxD=70,combo=0,quente=0,ultT=0,frio=0,ocioso=0,c3s=0,eraV=0;
+const tem=k=>S.tree[k]?1:0,bon=i=>S.tp===i&&S.tb<=0?1:0,desc=()=>(tem('r4')?.9:1)*(bon(3)?.9:1);
+const cost=(i,n=1)=>GEN[i][2]*desc()*1.15**S.g[i]*(1.15**n-1)/.15;
+const maxN=i=>Math.max(0,Math.floor(Math.log(S.b*.15/(GEN[i][2]*desc()*1.15**S.g[i])+1)/Math.log(1.15)));
+const teto=i=>S.des==='mini'?Math.max(0,25-S.g[i]):1/0;
+const qn=i=>Math.max(1,Math.min(teto(i),qtd||maxN(i)));
+const mil=n=>2**Math.floor(n/25);
+const u=k=>S.u[k]?1:0,gu=i=>2**(u('g'+i+'a')+u('g'+i+'b')+u('g'+i+'c')+u('g'+i+'e')+u('g'+i+'f'))*(u('g'+i+'d')?1.5:1);
+/* saves antigos: a semente passou a valer mais cara. Quem já tem poder na árvore não perde nenhum */
+let pesou=0;const migra=s=>{if(!s.mg){s.sem=Math.round(s.sem*3.5);s.mg=1}if(s.mg<2){if(s.sem)pesou=1;s.gas=ARV.reduce((t,[,l])=>t+l.reduce((q,x)=>q+(s.tree[x[0]]?x[3]:0),0),0);if(s.sem)s.sem=Math.max(1,Math.round(s.sem/12));s.gas=Math.min(s.gas,s.sem);s.mg=2}if(s.mg<3){if(s.run>600||s.res)pesou=1;s.zt=s.dt=0;s.mg=3}};
+const recado=()=>{if(pesou)diz('Bigger universe','The game got much longer: everything costs more and the end is farther away. You keep your powers and achievements.');pesou=0};
+const semp=()=>(1+S.sem*.01)*(1+achB()+efs().fa*Object.keys(S.a).length)*(1+Object.keys(S.mu).length*.02);
+const acordo=()=>tem('c2')?.5:1;
+const base=()=>efs().pr*(bon(2)?1.2:1)*(u('frit')?1.25:1)*(tem('c4')?1.25:1)*(u('primo')?1.1:1)*(u('adubo')?1.5:1)*(u('mist')?2:1)*(u('pure')?2:1)*(u('amido')?3:1)*(tem('p1')?1.25:1)*(tem('p4')?1.5:1)*semp();
+const humor=()=>S.era<3?1:.7+S.hap/100*(.6+efs().hb);
+const cada=i=>GEN[i][3]*S.g[i]*mil(S.g[i])*gu(i)*parc(i)*base();
+const ren=()=>GEN.reduce((s,g,i)=>s+cada(i),0); /* renda normal, sem efeitos passageiros */
+const pps=()=>ren()*humor()*(S.gre||S.des==='greve'?.5:1)*(quente>0?1.5+efs().qp:1)*(ouro>0?7:1)*(praga?.95:1)*S.bf.reduce((a,b)=>a*b.x,1);
+const clique=()=>S.des==='dedo'&&S.g.some(x=>x)?0:(bon(0)?1.25:1)*(quente>0?3:1)*(efs().cl*(tem('c3')?2:1)*(u('luva')?2:1)*(u('dedo')?3:1)*semp()*(ouro>0?7:1)+pps()*(.03*u('bio')+.05*u('dcos')+efs().cp));
+const dirC=()=>DIR[S.d][2]*acordo();
+const alvo=()=>Math.max(0,Math.min(100,64-(S.era-2)*20+S.d*15+tem('p3')*15+bon(1)*10+efs().ha));
+const sementes=()=>S.run<1e10?0:Math.max(1,Math.floor(.35*(S.run/1e6)**.22));
+const meta=i=>i>7?FIM:ERAS[i].at;
+const segs=(s,min=2e3)=>Math.max(min,ren()*s);
+const negCusto=()=>segs(45,5e3)*acordo();
+const add=n=>{S.b+=n;S.run+=n;S.all+=n};
+const feliz=n=>{if(n<0)n*=efs().hn;S.hap=Math.max(0,Math.min(100,S.hap+n))};
+const efeito=(n,x,t)=>{S.bf=S.bf.filter(b=>b.n!==n);S.bf.push({n,x,t})};
+const fimGreve=()=>{S.gre=0;diz('Strike over','They came back. Frowning, but they came back.');toca('ok');fechaDec(1);build()};
+
+function step(dt){
+  S.t+=dt;S.tb=Math.max(0,S.tb-dt);const p=pps();add(p*dt);if(tem('c1'))add(clique()*2*dt);
+  ouro=Math.max(0,ouro-dt);if(S.bf.length){for(const b of S.bf)b.t-=dt;S.bf=S.bf.filter(b=>b.t>0)}
+  if(S.era>=3){
+    S.hap+=(alvo()-S.hap)*Math.min(1,dt/60);
+    if(!S.gre&&S.hap<25){S.gre=1;S.greves++;S.gv++;toca('greve');chamaG=1;build()}
+    if(S.gre&&S.hap>=40)fimGreve()
+  }
+  if(praga?.k==='chef')S.b*=1-.015*dt;
+  let e=S.era;while(e<7&&S.run>=meta(e+1))e++;
+  if(e!==S.era){S.era=e;diz('Era '+(e+1)+', '+ERAS[e].n,ERAS[e].s);toca('era');cenaEra(e);manchete(pick(NEWS[e]));build()}
+  if(S.des&&S.era>=5)vence();
+  if(!S.zv&&S.era===7&&S.run>=meta(8)){S.zv=1;S.zt=S.zt?Math.min(S.zt,S.t):S.t}
+  if(S.era===7&&!S.fim&&S.run>=meta(8)){S.fim=1;if(started)final()}
+  for(const a of ACH)if(!S.a[a[0]]&&a[3]()){S.a[a[0]]=1;if(started){aviso(a);toca(a[4]>1?'era':'ach');if(a[4]>1)manchete('Farm earns "'+a[1]+'". Neighbors act unimpressed.');if(aba==='fol')folha()}}
+}
+
+/* ---------- ARTE EM PIXEL: tudo é desenhado aqui, em grade, sem arquivo de imagem ---------- */
+const by=()=>.5; /* cores chapadas, sem pontilhado */
+const mix=(a,b,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.slice(i,i+2),16)*(1-t)+parseInt(b.slice(i,i+2),16)*t).toString(16).padStart(2,'0')).join('');
+const ha=i=>{const v=Math.sin(i*127.1+3.7)*43758.5453;return v-Math.floor(v)};
+const PO=['#ffe3a1','#f3bd68','#d49447','#a9682e','#7a4521'],OU=['#fffbd0','#ffe05a','#f5ae22','#c0760f','#80480d'],DO=['#ffc1d6','#ee84ad','#bd5085','#863261','#5b1d45'],CO=['#d3b0ff','#9468ee','#6039bf','#3a2287','#201152'],
+MA=['#f2c078','#c98848','#99602f','#6b3f20'],FE=['#ffffff','#cfdae2','#93a4b2','#5f6f7e','#3e4a57'],VM=['#ff8a66','#e8432f','#a92430','#6f1630'],VD=['#c4ec6a','#79bf3f','#438c3a','#285c37'],PE=['#ffdcb0','#f0b380','#c47f55','#8c5238'],AM=['#fff3a0','#ffd23e','#e39a1c'],CR=['#fffaf0','#f3e3c3','#cfb48c'],AZ=['#a9dcff','#4f9be0','#2c62ac','#1d3d78'],K='#371a12';
+/* ---------- PALETA ÚNICA: mexa aqui para mudar as cores do jogo todo ---------- */
+const PAL=['#371a12','#5c3823','#7a4521','#a9682e','#d49447','#f3bd68','#ffe3a1','#fff4cf','#ffffff','#443b36','#6f655c','#a2978a','#d3c8b6','#a83c2a','#eeb43a','#a8b45c','#75803f','#4d5a30'];
+const DUO=[['#4b3b2f','#a99a82','#f1e8d4'],['#38382a','#86866a','#e4dfc6'],['#2f2c2a','#7a736c','#cfc6b8'],['#1d1823','#504659','#c4b8bd'],['#342220','#836055','#dfc5ae'],['#352a20','#93805f','#ebdcba'],['#110d0d','#483733','#ae9888'],['#0b0a14','#363148','#9d95b2'],['#3a2b22','#85735e','#cfc1a4']];
+const rgb=c=>{if(c.length===4)c='#'+c[1]+c[1]+c[2]+c[2]+c[3]+c[3];return[1,3,5].map(i=>parseInt(c.slice(i,i+2),16))};
+const PR=PAL.map(rgb),qm=new Map;
+const poucas=c=>{let v=qm.get(c);if(!v){const a=rgb(c);let m=1e9;PR.forEach((b,i)=>{const d=3*(a[0]-b[0])**2+4*(a[1]-b[1])**2+2*(a[2]-b[2])**2;if(d<m){m=d;v=PAL[i]}});qm.set(c,v)}return v};
+const duo=i=>{const m=new Map,D=DUO[i];return c=>{let v=m.get(c);if(!v){const a=rgb(c),t=Math.round((a[0]*.3+a[1]*.59+a[2]*.11)/255*10)/10;v=t<.5?mix(D[0],D[1],t*2):mix(D[1],D[2],t*2-1);m.set(c,v)}return v}};
+let MODO=poucas;const com=(m,fn)=>{const a=MODO;MODO=m;const x=fn();MODO=a;return x};
+function px(w,h,fn,lin=1){
+  const g=new Array(w*h).fill(0),d=(x,y,c)=>{x=Math.floor(x);y=Math.floor(y);if(x>=0&&y>=0&&x<w&&y<h)g[y*w+x]=c};
+  const A={w,h,d,g,
+  r:(x,y,a,b,c)=>{for(let j=0;j<b;j++)for(let i=0;i<a;i++)d(x+i,y+j,c)},
+  e:(cx,cy,rx,ry,c)=>{for(let y=Math.floor(cy-ry);y<=cy+ry;y++)for(let x=Math.floor(cx-rx);x<=cx+rx;x++)if(((x+.5-cx)/rx)**2+((y+.5-cy)/ry)**2<=1)d(x,y,c)},
+  s:(cx,cy,rx,ry,c,b=0)=>{const n=c.length;for(let y=Math.floor(cy-ry-3);y<=cy+ry+3;y++)for(let x=Math.floor(cx-rx-3);x<=cx+rx+3;x++){const u=(x+.5-cx)/rx,v=(y+.5-cy)/ry,a=Math.atan2(v,u),q=b?1+b*Math.cos(2*a+.9)+b*.7*Math.sin(3*a+.4):1,k=(u*u+v*v)/(q*q);if(k<=1){const z=Math.sqrt(1-k),l=1-(-u*.45-v*.62+z*.66);d(x,y,c[Math.max(0,Math.min(n-1,Math.floor(l*n*.68+(by(x,y)-.5)*.8)))])}}},
+  l:(x0,y0,x1,y1,c,t=1)=>{const n=Math.max(Math.abs(x1-x0),Math.abs(y1-y0))*2||1;for(let i=0;i<=n;i++)A.r(Math.round(x0+(x1-x0)*i/n),Math.round(y0+(y1-y0)*i/n),t,t,c)},
+  p:(P,c)=>{for(let y=0;y<h;y++)for(let x=0;x<w;x++){let k=0;for(let i=0,j=P.length-1;i<P.length;j=i++){const[a,b]=P[i],[e,f]=P[j];if(b>y+.5!==f>y+.5&&x+.5<(e-a)*(y+.5-b)/(f-b)+a)k=!k}if(k)d(x,y,c)}},
+  sky:(C,H)=>{const n=(C.length-1)*3;for(let y=0;y<H;y++){const q=Math.min(n,Math.floor(y/H*(n+1)))/3,i=Math.min(C.length-2,Math.floor(q));A.r(0,y,w,1,mix(C[i],C[i+1],q-i))}},
+  hill:(b,a,f,q,c,hi)=>{for(let x=0;x<w;x++){const y=Math.round(b-a*(.5+.5*Math.sin(x*f+q))-a*.3*Math.sin(x*f*2.3+q));A.r(x,y,1,h-y,c);A.r(x,y,1,2,hi)}}};
+  fn(A);
+  if(lin){const o=g.slice();for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(!o[y*w+x]&&((x&&o[y*w+x-1])||(x<w-1&&o[y*w+x+1])||(y&&o[y*w+x-w])||(y<h-1&&o[y*w+x+w])))g[y*w+x]=K}
+  const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');for(let i=0;i<g.length;i++)if(g[i]){x.fillStyle=MODO?MODO(g[i]):g[i];x.fillRect(i%w,i/w|0,1,1)}return c}
+/* batata-doce: comprida, pontas finas e levemente curva */
+const DC=['#e3b3ab','#c07f82','#965767','#6a394b'],docura=c=>DC.includes(c)?c:poucas(c),crua=t=>{const V=[...TIPOS[t].c,TIPOS[t].h,'#ffffff'];return c=>V.includes(c)?c:poucas(c)};
+function corpoBola(A,cx,cy,k,C){for(let y=0;y<A.h;y++)for(let x=0;x<A.w;x++){const u=(x+.5-cx)/(25.5*k),v=(y+.5-cy)/(23.5*k),q=u*u+v*v;if(q>1)continue;const l=-u*.5-v*.7+Math.sqrt(1-q)*.5;A.d(x,y,l>.74?C[0]:l>.28?C[1]:l>-.18?C[2]:C[3])}}
+const forma=t=>t===1?corpoDoce:t===3?corpoBola:corpo;
+function corpoDoce(A,cx,cy,k,C){for(let y=0;y<A.h;y++)for(let x=0;x<A.w;x++){const u=(x+.5-cx)/(35*k),q=Math.abs(u);if(q>=1)continue;
+  const v=(y+.5-cy-(3.5*u*u-2*u)*k)/((22.5+1.2*Math.sin(u*9))*k*(1-q**(u<0?2.1:2.9))**.72);if(Math.abs(v)>1)continue;
+  const l=-u*.42-v*.72+Math.sqrt(Math.max(0,1-Math.min(1,u*u*.7+v*v)))*.5;A.d(x,y,l>.76?C[0]:l>.3?C[1]:l>-.2?C[2]:C[3])}}
+function corpo(A,cx,cy,k,C){const f=(x,y)=>{const a=Math.hypot((x-cx+7.5*k)/1.12,y-cy-1.2*k)-20.5*k,b=Math.hypot((x-cx-12*k)/1.05,y-cy+3*k)-17.3*k,m=9*k,h=Math.max(m-Math.abs(a-b),0)/m;return Math.min(a,b)-h*h*m/4};
+  for(let y=0;y<A.h;y++)for(let x=0;x<A.w;x++){const X=x+.5,Y=y+.5,D=f(X,Y);if(D>0)continue;const nx=(X-cx)/(31*k),ny=(Y-cy)/(24*k),z=Math.sqrt(Math.max(0,1-Math.min(1,nx*nx+ny*ny))),l=-nx*.5-ny*.72+z*.5;A.d(x,y,l>.74?C[0]:l>.3?C[1]:l>-.16?C[2]:C[3])}}
+const olhinhos=(A,x,y,s=5)=>{for(const q of[x,x+s]){A.r(q,y,3,4,'#fff');A.r(q+1,y+1,2,2,K)}};
+const mao=(A,c)=>{A.r(6,1,4,12,c[1]);A.r(6,1,1,12,c[0]);A.r(9,2,1,9,c[2]);A.r(7,1,2,2,c[0]);A.r(6,10,14,8,c[1]);for(const x of[10,13,16]){A.r(x,8,3,6,c[1]);A.r(x,8,3,1,c[0]);A.r(x+2,9,1,5,c[2])}A.r(18,10,2,8,c[2]);A.r(6,17,14,1,c[2]);A.r(5,12,8,3,c[0]);A.r(5,14,8,1,c[2]);A.r(4,12,2,5,c[1])};
+const G24=[
+A=>{A.l(3,21,16,5,MA[2],2);A.l(2,20,15,4,MA[1],2);A.l(2,20,15,4,MA[0],1);A.p([[12,1],[17,1],[21,5],[23,13],[17,14],[17,8],[14,6]],FE[2]);A.p([[13,1],[17,1],[21,5],[23,13],[21,13],[19,7],[16,4]],FE[1]);A.l(17,13,22,12,FE[0]);for(const[x,y]of[[18,8],[19,10],[15,3],[18,5]])A.d(x,y,'#c2602c')},
+A=>{A.r(5,17,14,6,AZ[1]);A.r(5,17,14,1,AZ[0]);A.r(5,21,14,2,AZ[2]);A.r(8,17,2,6,VM[1]);A.r(14,17,2,6,VM[1]);A.s(12,11.5,6.5,6,PE);A.r(8,13,8,4,'#fff');A.r(9,17,6,2,'#fff');A.r(10,18,4,1,'#cfdae2');A.r(10,14,4,1,VM[2]);A.r(9,10,2,2,K);A.r(14,10,2,2,K);A.r(12,11,1,2,PE[2]);A.r(2,7,20,2,AM[2]);A.r(2,7,20,1,AM[1]);A.r(7,2,10,5,AM[1]);A.r(7,2,10,1,AM[0]);A.r(7,5,10,2,VM[1])},
+A=>{A.r(17,3,2,7,FE[3]);A.r(17,3,3,1,FE[2]);A.r(3,2,11,2,VM[1]);A.r(3,2,11,1,VM[0]);A.r(4,4,9,7,AZ[0]);A.r(5,5,2,4,'#fff');A.r(8,4,1,7,VM[2]);A.r(3,10,19,7,VM[1]);A.r(3,10,19,1,VM[0]);A.r(13,9,9,2,VM[0]);A.r(3,15,19,2,VM[2]);A.r(14,12,5,1,VM[2]);A.r(14,14,5,1,VM[2]);A.r(21,11,1,2,AM[0]);A.e(7.5,17,5.5,5.5,'#33303c');A.e(7.5,17,4,4,'#4d4a5a');A.e(7.5,17,2.6,2.6,AM[1]);A.r(7,16,1,1,AM[0]);A.e(18.5,19,3.5,3.5,'#33303c');A.e(18.5,19,1.8,1.8,AM[1])},
+A=>{A.r(3,3,4,12,VM[1]);A.r(3,3,1,12,VM[0]);A.r(6,3,1,12,VM[2]);A.r(3,5,4,2,CR[0]);A.r(9,5,3,10,VM[1]);A.r(9,5,1,10,VM[0]);A.r(9,7,3,2,CR[0]);for(const x of[2,9,16]){A.p([[x,14],[x+6,9],[x+6,14]],FE[3]);A.l(x,13,x+5,9,FE[1])}A.r(2,14,20,9,FE[2]);A.r(2,14,20,1,FE[1]);A.r(2,21,20,2,FE[3]);for(const x of[4,8,17]){A.r(x,16,3,3,AM[1]);A.r(x,16,3,1,AM[0])}A.r(12,16,4,7,MA[3]);A.r(12,16,4,1,MA[1])},
+A=>{A.l(18,21,21,8,MA[2],2);A.p([[13,8],[18,5],[23,7],[23,10],[18,8]],FE[1]);A.s(10,14,8,8,PO,.05);A.r(3,7,14,2,AM[2]);A.p([[4,7],[5,3],[8,1],[12,1],[15,3],[16,7]],AM[1]);A.r(6,2,3,4,AM[0]);A.r(9,1,3,6,AM[2]);olhinhos(A,6,11,5);A.r(8,17,5,1,K);A.r(15,14,4,3,PO[1])},
+A=>{A.r(11,1,2,6,AM[1]);A.r(9,2,6,2,AM[1]);A.r(11,1,1,6,AM[0]);A.r(4,13,16,10,CR[1]);A.r(4,13,2,10,CR[0]);A.r(18,13,2,10,CR[2]);A.p([[1,14],[12,5],[23,14]],VM[1]);A.p([[4,14],[12,8],[20,14]],CR[1]);A.l(1,13,11,5,VM[0]);A.e(12,12.5,2.7,2.2,PO[2]);A.d(11,11,PO[0]);A.r(9,17,6,6,MA[3]);A.r(10,16,4,1,MA[3]);A.r(9,17,3,6,MA[2]);A.d(11,20,AM[1]);A.r(6,16,2,4,AZ[1]);A.r(16,16,2,4,AZ[1])},
+A=>{A.s(12,15,8,7,PO,.05);A.r(7,12,5,5,'#fff');A.r(13,12,5,5,'#fff');A.r(6,11,13,1,K);A.r(6,17,6,1,K);A.r(13,17,6,1,K);A.r(6,11,1,7,K);A.r(12,11,1,7,K);A.r(18,11,1,7,K);A.r(9,14,2,2,K);A.r(15,14,2,2,K);A.r(10,19,4,1,K);A.r(6,7,12,3,'#3a3a5e');A.p([[12,0],[23,5],[12,10],[1,5]],'#4b4b78');A.p([[12,1],[20,5],[12,5],[4,5]],'#6b6ba0');A.l(12,5,20,7,AM[1]);A.r(20,7,2,5,AM[1]);A.r(20,11,2,2,AM[2])},
+A=>{A.p([[7,12],[2,18],[2,21],[8,18]],VM[1]);A.p([[17,12],[22,18],[22,21],[16,18]],VM[2]);A.s(12,11,5.5,9.5,PO);A.p([[8,6],[12,0],[16,6]],VM[1]);A.l(9,5,12,1,VM[0]);A.e(12,10.5,3,3,FE[1]);A.e(12,10.5,2,2,AZ[1]);A.d(11,9,'#fff');A.r(9,19,6,2,FE[3]);A.r(10,21,4,1,AM[1]);A.r(11,22,2,1,VM[0])},
+A=>{const an=f=>{for(let i=0;i<120;i++){const a=i/120*6.283;if((Math.sin(a)<0)===f){const x=12+11*Math.cos(a),y=12+3.4*Math.sin(a)-(Math.cos(a)*4);A.d(x,y,Math.cos(a)<0?AM[0]:AM[1]);A.d(x,y+1,AM[2])}}};an(true);A.s(12,12,7,7,PO,.02);A.e(9,9,1.6,1.2,PO[3]);A.e(15,14,1.8,1.4,PO[4]);A.e(10,16,1.2,1,PO[4]);an(false)},
+A=>{for(let y=0;y<24;y++)for(let x=0;x<24;x++){const u=x+.5-12,v=y+.5-12,r=Math.hypot(u,v),a=Math.atan2(v,u)+r*.42;if(r<11)A.d(x,y,r<4.6?'#07020f':r<5.8?'#fff3a0':Math.sin(a*3)>.2?(r<8?'#ffb347':'#e8585a'):(r<8?'#a24fd0':'#5b2c98'))}}];
+const U24={
+luva:A=>{for(const[x,y]of[[6,5],[9,2],[12,2],[15,4]]){A.r(x,y,3,12,VD[1]);A.r(x,y,1,12,VD[0]);A.r(x+2,y+1,1,11,VD[2])}A.r(6,11,12,7,VD[1]);A.p([[18,13],[21,8],[23,10],[19,17],[17,17]],VD[1]);A.r(6,16,12,2,VD[2]);A.e(12,13.5,3,2,CR[1]);A.r(6,18,12,4,VM[1]);A.r(6,18,12,1,VM[0])},
+dedo:A=>{mao(A,PE);A.r(7,18,11,4,AZ[1]);A.r(7,18,11,1,AZ[0]);for(const[a,b,c,e]of[[2,1,3,3],[13,1,12,3],[1,6,3,6],[13,5,15,5]])A.l(a,b,c,e,AM[1])},
+primo:A=>{A.r(3,9,2,14,MA[2]);A.r(19,9,2,14,MA[2]);A.r(3,15,18,7,MA[1]);A.r(3,15,18,1,MA[0]);A.r(3,18,18,1,MA[2]);for(const x of[6,11,16]){A.e(x+1,13.5,2.5,2,PO[1]);A.d(x,13,PO[0])}for(let i=0;i<7;i++){const x=1+i*3+(i>3?1:0);A.r(x,2,3,7,i%2?'#fff':VM[1]);A.r(x,8,3,2,i%2?FE[1]:VM[2])}A.r(1,2,22,1,VM[0])},
+adubo:A=>{A.p([[5,8],[19,8],[21,22],[3,22]],'#9aa659');A.p([[5,8],[8,8],[7,22],[3,22]],'#c1cc7c');A.p([[17,8],[19,8],[21,22],[18,22]],'#6b7a3c');A.p([[6,3],[18,3],[16,8],[8,8]],'#9aa659');A.r(8,7,8,2,MA[2]);A.e(12,15,4.5,4,'#fff');A.r(10,19,4,2,'#fff');A.r(9,14,2,3,K);A.r(13,14,2,3,K);A.d(11,20,K);A.d(12,20,K)},
+bio:A=>{mao(A,FE);A.r(6,5,4,1,FE[4]);A.r(6,8,4,1,FE[4]);A.r(7,1,2,3,VM[1]);A.r(7,1,1,1,'#fff');A.r(7,18,11,4,FE[3]);A.r(9,19,2,2,VD[0]);A.r(12,19,2,2,AM[1]);A.r(15,19,2,2,VM[0])},
+trevo:A=>{A.l(12,12,16,22,VD[2],2);for(const[x,y]of[[7,6],[17,6],[7,15],[17,15]])A.s(x,y,5,4.6,PO);A.r(10,9,4,4,VD[1]);A.r(10,9,2,2,VD[0])},
+espanta:A=>{A.r(11,14,2,9,MA[2]);A.r(1,12,22,2,MA[1]);A.r(6,12,12,8,AZ[1]);A.r(6,12,12,1,AZ[0]);A.r(6,17,12,1,AZ[2]);A.r(11,12,1,8,AZ[2]);A.r(8,14,2,2,VM[1]);for(const x of[1,21])A.r(x,11,2,5,AM[1]);A.e(12,8,4.5,4,AM[1]);A.r(9,7,2,2,K);A.r(13,7,2,2,K);A.r(10,10,4,1,K);A.r(4,4,16,2,VM[2]);A.p([[7,4],[10,0],[14,0],[17,4]],VM[1])},
+frit:A=>{[[4,3],[7,1],[10,4],[13,1],[16,3]].forEach(([x,y],i)=>{A.r(x,y,3,11,i%2?AM[0]:AM[1]);A.r(x+2,y,1,11,AM[2])});A.p([[2,10],[20,10],[18,21],[4,21]],FE[2]);A.r(2,10,18,2,FE[0]);for(let y=13;y<21;y+=2)for(let x=5;x<18;x+=3)A.r(x,y,2,1,FE[4]);A.r(19,11,5,2,K)},
+mist:A=>{A.r(9,1,6,2,MA[1]);A.r(10,3,4,6,'#d8f0ff');A.p([[10,8],[14,8],[21,19],[19,22],[5,22],[3,19]],'#d8f0ff');A.p([[7,14],[17,14],[20,19],[19,21],[5,21],[4,19]],'#a24fd0');A.p([[7,14],[17,14],[18,16],[6,16]],'#d78bff');A.r(8,17,2,2,'#fff');A.r(13,18,3,2,'#f2c8ff');A.r(11,5,1,8,'#fff')},
+pure:A=>{A.e(12,12,11,11,FE[3]);A.e(12,12,9,9,'#2f3947');for(let y=0;y<24;y++)for(let x=0;x<24;x++){const u=x+.5-12,v=y+.5-12,r=Math.hypot(u,v),a=Math.atan2(v,u)+r*.12;if(r<9&&Math.sin(a*3)>.05)A.d(x,y,Math.sin(a*3)>.75?CR[0]:r<8?AM[0]:AM[1])}A.e(12,12,2.6,2.6,VM[1]);A.d(11,10,VM[0]);A.l(3,6,7,2,FE[0])},
+dcos:A=>{A.e(12,12,11.4,11.4,'#271259');for(const[x,y]of[[4,8],[19,5],[20,15],[5,18],[16,3],[21,11]])A.d(x,y,'#fff');mao(A,['#ffd3f3','#ff8ad8','#c14fb0','#7a2c86']);A.r(7,18,11,3,'#6039bf')},
+amido:A=>{A.r(5,6,14,16,'#1d1828');A.r(5,6,2,16,'#4a4060');A.r(4,2,16,4,VM[1]);A.r(4,2,16,1,VM[0]);A.r(4,5,16,1,VM[2]);A.r(6,9,12,10,CR[1]);A.e(12,14,4,4,'#6039bf');A.e(12,14,2,2,'#07020f');A.l(7,16,16,11,AM[1])}};
+const bat=(c,x)=>A=>{A.s(12,14,9.5,8,c,.05);x(A)};
+const E24={our:bat(OU,A=>{A.r(11,1,2,6,VD[2]);A.e(8,3.5,3,2,VD[1]);A.e(16,3.5,3,2,VD[1]);olhinhos(A,7,11,6);A.r(9,18,6,1,K);A.r(10,19,4,1,VM[1]);A.r(4,10,1,3,'#fff')}),
+cel:bat(PO,A=>{A.r(3,9,18,1,K);A.r(4,9,7,6,K);A.r(13,9,7,6,K);A.r(5,10,2,2,FE[2]);A.r(14,10,2,2,FE[2]);A.r(9,18,7,1,K);A.r(10,19,5,1,'#fff')}),
+doce:bat(DO,A=>{olhinhos(A,7,9,6);A.r(6,15,12,2,K);A.r(5,14,2,2,K);A.r(17,14,2,2,K);A.r(12,15,1,1,DO[1]);A.r(4,5,16,2,'#4a4060');A.r(7,1,10,4,'#4a4060');A.r(7,4,10,1,VM[1])}),
+bes:A=>{for(const y of[11,15,19]){A.r(1,y,22,1,K);A.d(1,y+1,K);A.d(22,y+1,K)}A.l(8,3,5,0,K);A.l(15,3,18,0,K);A.e(12,15,7.5,7.5,VD[2]);A.e(11,14,6,6,VD[1]);A.r(12,8,1,15,VD[3]);A.r(7,12,3,3,AM[0]);A.r(15,13,3,3,AM[0]);A.r(8,18,2,2,AM[0]);A.r(14,18,2,2,AM[0]);A.e(12,6,4.5,3.6,'#4a4060');A.r(9,5,2,3,'#fff');A.r(14,5,2,3,'#fff');A.d(10,6,K);A.d(14,6,K)},
+fun:A=>{A.r(7,11,10,11,CR[1]);A.r(7,11,2,11,CR[0]);A.r(15,11,2,11,CR[2]);A.p([[1,13],[2,7],[7,2],[17,2],[22,7],[23,13]],'#a24fd0');A.r(6,3,8,2,'#d78bff');A.r(1,11,22,2,'#6b2f98');for(const[x,y]of[[5,7],[12,5],[17,8]])A.r(x,y,3,3,'#fff');A.r(9,14,2,3,K);A.r(14,14,2,3,K);A.r(8,13,2,1,K);A.r(15,13,2,1,K);A.r(10,19,5,1,K)},
+chef:A=>{A.r(4,18,16,5,'#fff');A.r(10,18,4,2,VM[1]);A.d(12,21,K);A.s(12,13,6.5,6,PE);A.r(8,12,2,2,K);A.r(14,12,2,2,K);A.r(6,15,12,2,K);A.r(5,14,2,1,K);A.r(17,14,2,1,K);A.r(12,14,1,2,PE[3]);A.r(6,6,12,4,'#fff');A.e(7,4,4,3.4,'#fff');A.e(12,3.6,4,3.4,'#fff');A.e(17,4,4,3.4,'#fff');A.r(6,8,12,1,FE[1])}};
+const sp=a=>a.map(f=>px(24,24,f)),img=c=>`<img class="px" alt="" draggable="false" src="${c.toDataURL()}">`;
+const SG=sp(G24),IC=SG.map(img),UI={},EV={};for(const k in U24)UI[k]=img(px(24,24,U24[k]));for(const k in E24)EV[k]=img(com(k==='our'?null:poucas,()=>px(24,24,E24[k])));
+const ic=s=>s;
+/* batatinhas do cenário e partículas */
+const MI=[0,1].map(o=>px(18,15,A=>{corpo(A,9,7.6,.27,PO);if(o)olhinhos(A,5,5,5)})),PQT=TIPOS.map((z,t)=>com(t?crua(t):poucas,()=>px(17,14,A=>forma(t)(A,8.5,6.5,t===3?.18:.19,z.c)))),MIT=TIPOS.map((z,t)=>com(t?crua(t):poucas,()=>px(22,18,A=>forma(t)(A,11,8,.27,z.c)))),SOM=px(64,9,A=>A.e(32,4.5,30,4,'#000'),0),NV=px(34,13,A=>{A.e(9,8,7,4,'#fff');A.e(17,6,8,5.4,'#fff');A.e(26,8,6,4,'#fff');A.r(4,10,27,2,'#d5e4f2')},0),FU=px(8,8,A=>{A.e(4,4,3.6,3.6,'#d5d2dc');A.e(3,3,2,2,'#fff')},0);
+/* batata grande: 80x78, centro em 40,48 */
+const PLA=px(16,24,A=>{A.r(7,11,2,12,MA[1]);A.r(1,1,14,11,CR[0]);A.r(1,11,14,1,CR[2]);A.r(3,4,10,2,VM[1]);A.r(3,8,7,1,VM[1])});
+const bc={};
+function grande(e,m,pis,t=S.tp){m=pis=0;const k=t+'-'+e+'-'+m+'-'+pis;return bc[k]??=com(e===7?null:t?crua(t):poucas,()=>px(80,78,A=>{
+  const Q=e===7?CO:TIPOS[t].c,liso=t!==1&&t!==3,esc1=mix(Q[3],'#2a1410',.35);
+  if(t===1){const C=Q,ris=(x,y,n,c)=>{for(let i=0;i<n;i++)if(A.g[(y+(i>n*.6?1:0))*80+x+i])A.d(x+i,y+(i>n*.6?1:0),c)};
+    A.l(5,50,1,55,C[2]);A.l(74,48,78,45,C[2]);corpoDoce(A,40,48,1,C);
+    if(e<7){for(const[x,y,n]of[[20,42,7],[29,51,9],[52,43,8],[44,61,8],[60,52,6],[18,54,5],[34,36,6]]){ris(x,y,n,C[3]);ris(x+1,y+1,n-3,y<48?C[0]:C[1])}
+      A.r(24,36,7,2,'#ffffff');A.r(21,38,3,2,'#ffffff');for(const[x,y]of[[40,46],[56,58],[26,60],[48,35],[66,47]])A.d(x,y,C[3]);
+      A.l(29,68,27,72,C[2]);A.l(52,68,54,71,C[2])}}
+  else if(t===3){corpoBola(A,40,48,1,Q);if(e<7){A.r(27,34,7,2,'#ffffff');A.r(24,36,4,3,'#ffffff');A.r(36,33,2,2,'#ffffff');for(const[x,y]of[[24,52],[50,40],[42,62],[57,54]]){A.r(x,y,4,1,Q[3]);A.r(x+1,y+1,2,1,Q[0])}for(const[x,y]of[[33,46],[47,52],[38,55],[54,46],[30,60],[44,36]])A.d(x,y,Q[3])}}
+  else corpo(A,40,48,1,Q);
+  if(t===4&&e<7){const P1=(x,y,n)=>{for(let j=-n;j<=n;j++)for(let i=-n*2;i<=n*2;i++)if(i*i/4+j*j<=n*n&&A.g[(y+j)*80+x+i])A.d(x+i,y+j,Q[3])};P1(24,62,3);P1(57,45,3);P1(45,34,2);P1(36,53,2);for(let i=0;i<34;i++){const x=16+ha(i)*46|0,y=30+ha(i+50)*36|0;if(A.g[y*80+x]&&A.g[y*80+x+2]){A.d(x,y,Q[2]);A.d(x+1,y,Q[2])}}A.l(30,69,28,73,Q[2]);A.l(40,69,42,73,Q[2]);A.l(66,58,70,61,Q[2])}
+  if(liso&&e<7){A.r(22,35,7,2,TIPOS[t].h);A.r(19,37,4,3,TIPOS[t].h);A.r(31,34,2,2,TIPOS[t].h)}
+  if(liso&&e<7)for(const[x,y,z]of[[17,50,0],[54,35,1],[58,52,0],[29,63,1],[46,61,0],[39,31,0]]){A.r(x,y,5,1,Q[3]);A.r(x-1,y-1,1,1,Q[3]);A.r(x+5,y-1,1,1,Q[3]);A.r(x+1,y+1,3,1,x>45?Q[1]:Q[0]);if(z)A.r(x+1,y-1,3,1,esc1)}
+  if(liso&&e<7)for(const[x,y]of[[24,56],[26,57],[48,30],[50,31],[57,44],[59,45],[38,64],[33,40]])A.d(x,y,Q[3]);
+  if(e===7){for(let i=0;i<34;i++){const a=ha(i)*6.28,r=Math.sqrt(ha(i+50))*.85,x=40+Math.cos(a)*28*r,y=48+Math.sin(a)*22*r;A.d(x,y,'#fff');if(i%5===0){A.d(x+1,y,'#ffd3f3');A.d(x-1,y,'#ffd3f3');A.d(x,y+1,'#ffd3f3');A.d(x,y-1,'#ffd3f3')}}
+    for(let i=0;i<200;i++){const a=i/200*6.283;if(Math.sin(a)>-.12){const x=40+38*Math.cos(a),y=52+9*Math.sin(a)-Math.cos(a)*7;A.r(x,y,1,2,'#ff8ad8');A.d(x,y+2,'#a24fd0')}}}
+  if(t===5&&e<7)for(const[x,y]of[[52,40],[30,54],[60,57]]){A.r(x,y-3,1,7,'#ffffff');A.r(x-3,y,7,1,'#ffffff')}
+  if(e===0){A.r(42,18,2,11,VD[2]);A.p([[42,20],[36,20],[31,16],[30,11],[37,12],[41,15]],VD[1]);A.p([[37,12],[30,11],[33,14],[41,18]],VD[0]);A.p([[44,18],[50,17],[54,12],[54,7],[48,9],[44,13]],VD[1]);A.p([[54,7],[48,9],[44,14],[51,11]],VD[0])}
+  if(e===1){A.e(40,29,29,5,AM[2]);A.e(40,28,28,4,AM[1]);A.p([[24,28],[28,13],[34,10],[46,10],[52,13],[56,28]],AM[1]);A.p([[27,25],[30,13],[36,10],[34,26]],AM[0]);A.r(24,23,32,4,VM[1]);A.r(24,23,32,1,VM[0]);for(let x=14;x<66;x+=4)A.d(x,29,AM[0])}
+  if(e===2||e===4){const c=e===2?AM:[VM[0],VM[1],VM[2]];A.p([[21,29],[23,18],[31,10],[49,10],[57,18],[59,29]],c[1]);A.p([[25,26],[27,18],[33,12],[36,12],[31,26]],c[0]);A.r(37,8,6,21,c[2]);A.r(37,8,2,21,c[0]);A.r(16,28,48,3,c[2]);A.r(16,28,48,1,c[0])}
+  if(e===4){A.r(67,24,3,38,MA[1]);A.r(67,24,1,38,MA[0]);A.r(57,4,22,17,CR[0]);A.r(57,19,22,2,CR[2]);A.r(60,8,16,2,VM[1]);A.r(60,12,12,2,VM[1]);A.r(60,16,15,1,VM[1]);A.r(64,50,7,5,Q[1])}
+  if(e===2){A.r(58,40,1,7,'#fff');A.r(55,43,7,1,'#fff');A.r(57,42,3,3,'#fff');A.r(51,50,1,3,'#fff');A.r(50,51,3,1,'#fff')}
+  if(e===5){for(let y=26;y<72;y++)for(let x=8;x<74;x++)if(A.g[y*80+x]&&Math.abs((x-12)-(y-53)*2.6)<9&&y>50)A.d(x,y,(x+y)%7===0?VD[0]:x-12<(y-53)*2.6-3?VD[2]:VD[1]);A.r(17,26,46,3,'#2d2740');A.r(17,26,46,1,'#5a5078');A.r(26,3,28,23,'#2d2740');A.r(26,3,4,23,'#5a5078');A.r(26,3,28,1,'#5a5078');A.r(26,20,28,5,VM[1]);A.r(26,20,28,1,VM[0]);A.e(57,65,3.6,3.6,AM[1]);A.r(55,63,2,2,AM[0])}
+  if(e===6){A.r(22,68,36,6,FE[2]);A.r(22,68,36,1,FE[0]);A.r(26,71,4,2,VM[1]);A.r(33,71,4,2,AM[1]);for(let y=6;y<78;y++)for(let x=0;x<80;x++){const r=Math.hypot((x+.5-40)/38,(y+.5-42)/35);if(r<=1&&r>.95&&y<69)A.d(x,y,y<40?'#fff':'#9fd0ee')}A.p([[12,32],[20,18],[24,20],[16,34]],'#fff');A.r(14,37,3,4,'#fff')}
+}))}
+const batata=(e,h=80)=>img(grande(e,h<35?0:h<60?1:2,0));
+/* cenários */
+const casa=(A,x,y,w,h,c,j)=>{A.r(x,y-h,w,h,c[1]);A.r(x,y-h,1,h,c[0]);A.r(x+w-2,y-h,2,h,c[2]);if(j)for(let a=y-h+3;a<y-4;a+=6)for(let b=x+3;b<x+w-4;b+=6)A.r(b,a,2,3,ha(a*7+b)>.35?j:c[2])};
+const arv=(A,x,y,s)=>{A.r(x-1,y-s,3,s,MA[2]);A.r(x-1,y-s,1,s,MA[1]);A.s(x,y-s-5,s*.62,s*.55,VD);A.s(x+s*.4,y-s,s*.4,s*.35,VD)};
+const estr=(A,H,n)=>{for(let i=0;i<n;i++)A.d(ha(i)*A.w,ha(i+200)*H,i%4?'#fff':'#ffd9a0')};
+const FUN=[
+(A,g)=>{A.sky(['#4aa8e8','#86d0f2','#c8ecf0','#fff0c0'],g);A.e(A.w*.8,g*.42,9,9,'#fff7c8');A.e(A.w*.8,g*.42,7,7,'#ffe06a');A.hill(g-6,14,.05,0,'#8fcf6a','#b8e58a');A.hill(g-1,8,.08,2,'#62ad4c','#8fcf6a');A.r(0,g-9,A.w,2,'#d9c79c');for(let x=-2;x<A.w;x+=11){A.r(x,g-13,6,13,'#f1e4c3');A.r(x+1,g-14,4,1,'#f1e4c3');A.r(x+5,g-13,1,13,'#cdb98c')}arv(A,9,g,24);return['#9a6238','#7c4a2a','#b97d4b']},
+(A,g)=>{A.sky(['#3f9fe0','#7ccaf0','#d5f2d0'],g);A.hill(g-8,16,.045,1,'#9ed26a','#c4ec8a');A.hill(g-2,9,.07,4,'#74b84a','#9ed26a');casa(A,4,g,13,38,FE);A.e(10.5,g-38,6.5,6,FE[1]);const x=A.w-32;A.r(x,g-24,28,24,VM[1]);A.p([[x-3,g-23],[x+3,g-34],[x+14,g-40],[x+25,g-34],[x+31,g-23]],VM[2]);A.l(x-2,g-24,x+3,g-34,'#fff',2);A.l(x+3,g-34,x+14,g-40,'#fff',2);A.l(x+14,g-40,x+25,g-34,'#fff',2);A.l(x+25,g-34,x+29,g-24,'#fff',2);A.r(x+8,g-15,12,15,'#fff');A.r(x+9,g-14,10,14,VM[2]);A.l(x+9,g-14,x+18,g-1,'#fff');A.l(x+18,g-14,x+9,g-1,'#fff');return['#6da23c','#4f8232','#93c950']},
+(A,g)=>{A.sky(['#46505e','#77818a','#b9a58c','#efc48a'],g);for(let x=0,i=0;x<A.w;i++){const w=12+ha(i)*12|0;casa(A,x,g,w,18+ha(i+9)*26|0,['#8b97a5','#717d8c','#5b6675']);x+=w}casa(A,6,g,7,58,VM);A.r(6,g-52,7,3,'#fff');casa(A,18,g,7,48,VM);A.r(18,g-43,7,3,'#fff');for(let x=0;x<A.w;x+=16){A.p([[x,g-12],[x+16,g-22],[x+16,g-12]],'#465060')}A.r(0,g-13,A.w,13,'#566272');for(let x=3;x<A.w;x+=9)A.r(x,g-9,5,4,AM[1]);return['#5a5f69','#454952','#737985']},
+(A,g)=>{A.sky(['#1d0f45','#432068','#7b3b8e','#c667a8'],g);estr(A,g*.8,50);A.s(A.w*.76,g*.4,13,13,['#fffbe8','#ffeec8','#e8c8d8','#b894c0']);A.hill(g-10,22,.06,2,'#4d2673','#7a44a0');A.hill(g-2,10,.09,0,'#351a55','#5b3386');return['#53306e','#3b2054','#75489a']},
+(A,g)=>{A.sky(['#8c2a5c','#d2475a','#f98a55','#ffcf74'],g);for(let x=0,i=3;x<A.w;i++){const w=11+ha(i)*11|0;casa(A,x,g,w,20+ha(i+5)*34|0,['#a8406a','#8a2f58','#6b2148'],'#ffe07a');x+=w+1}const m=A.w>>1;A.r(m-10,g-52,20,52,'#5a1a3e');A.p([[m-14,g-51],[m,g-74],[m+14,g-51]],'#7a2850');A.r(m-1,g-84,2,11,AM[1]);A.r(m-4,g-81,8,2,AM[1]);for(let x=0,i=0;x<A.w;x+=8,i++){const y=g*.52+Math.sin(x*.09)*5;A.p([[x,y],[x+7,y],[x+3.5,y+7]],[VM[1],'#fff',AM[1],AZ[1]][i%4]);A.r(x,y-1,8,1,'#fff')}return['#8a4a3a','#6a332c','#ad6749']},
+(A,g)=>{A.sky(['#6b1020','#b3282a','#e8742f','#ffd36a'],g);A.hill(g-2,14,.06,1,'#8a2a26','#c4522e');const m=A.w>>1,w=Math.min(A.w-6,92);A.r(m-1,g-88,2,28,FE[3]);A.r(m+1,g-88,20,13,VD[1]);A.r(m+1,g-77,20,2,VD[2]);A.e(m+11,g-81.5,5,3.6,PO[1]);A.p([[m-w/2-2,g-42],[m,g-64],[m+w/2+2,g-42]],CR[1]);A.l(m-w/2-2,g-43,m,g-64,'#fff',2);A.l(m,g-64,m+w/2,g-43,'#fff',2);A.r(m-w/2,g-42,w,42,CR[2]);A.r(m-w/2,g-42,w,3,'#fff');for(let x=m-w/2+2;x<m+w/2-5;x+=11){A.r(x,g-38,6,38,CR[1]);A.r(x,g-38,2,38,'#fff')}return['#c9b184','#a48b62','#e3cfa0']},
+(A,g)=>{A.sky(['#05040f','#170a22','#3f1424','#8a2f2a'],g);estr(A,g*.8,70);const x=A.w*.2,y=g*.42;A.s(x,y,10,10,PO,.03);for(let i=0;i<120;i++){const a=i/120*6.283;if(Math.sin(a)>-.2)A.d(x+17*Math.cos(a),y+4*Math.sin(a)-Math.cos(a)*4,AM[1])}A.hill(g-6,24,.07,1,'#8a3826','#b9573a');A.hill(g-1,9,.13,3,'#6b2a20','#8a3826');const q=A.w-15;A.s(q,g-22,6,20,FE);A.p([[q-5,g-34],[q,g-46],[q+5,g-34]],VM[1]);A.e(q,g-24,2.6,2.6,AZ[1]);A.p([[q-6,g-14],[q-11,g],[q-4,g-3]],VM[1]);A.p([[q+6,g-14],[q+11,g],[q+4,g-3]],VM[2]);return['#b4532f','#8c3b24','#d8764a']},
+(A,g)=>{A.sky(['#03020c','#0d0726','#27104d','#4b1c74'],g);for(let y=0;y<g;y++)for(let x=0;x<A.w;x++){const v=(y-g*.5+(x-A.w/2)*.35)/(g*.16),k=Math.exp(-v*v)*(.55+.35*Math.sin(x*.11+y*.07));if(k>by(x,y))A.d(x,y,k>.72?'#c25cc0':'#7a35a8')}estr(A,g,110);A.s(12,g*.36,8,7,PO,.05);A.s(A.w-9,g*.62,6,5,DO,.05);A.s(A.w*.84,g*.3,5,4.6,OU,.05);return['#32206a','#21134c','#4d3494']}];
+/* fundos dos lotes: ladrilho 96x56, chão em 33 */
+const LO=[
+A=>{A.sky(['#6cc4f0','#c5ecf4'],34);A.r(0,24,96,2,'#d9c79c');for(let x=0;x<96;x+=12){A.r(x,20,6,14,'#f1e4c3');A.r(x+1,19,4,1,'#f1e4c3');A.r(x+5,20,1,14,'#cdb98c')}return['#8f5a34','#744325']},
+A=>{A.sky(['#ffd08a','#ffe9b8'],34);for(const[x,c]of[[4,VM],[52,AZ]]){casa(A,x,34,22,14,CR);A.p([[x-3,21],[x+11,10],[x+25,21]],c[1]);A.l(x-2,20,x+11,11,c[0]);A.r(x+8,25,6,9,MA[2])}arv(A,38,34,11);arv(A,86,34,11);return['#93b04e','#74923c']},
+A=>{A.sky(['#7ccaf0','#e2f6d8'],34);A.hill(30,8,.0655,1,'#a8d86a','#c4ec8a');A.e(76,17,4,4,AM[1]);return['#7aa53a','#5d8630']},
+A=>{A.r(0,0,96,34,'#59657a');for(let y=12;y<34;y+=5)for(let x=(y%2)*5;x<96;x+=10)A.r(x,y,9,4,'#647189');for(const x of[8,40,72]){A.r(x,14,16,10,'#39424f');A.r(x+1,15,14,8,AM[1]);A.r(x+8,15,1,8,'#39424f')}return['#4a5060','#3a3f4d']},
+A=>{A.r(0,0,96,34,'#3f2a4e');for(let i=0;i<40;i++)A.r(ha(i)*96,ha(i+40)*34,4,2,i%2?'#4f3660':'#33203f');for(const x of[10,58]){A.r(x,12,4,22,MA[2]);A.r(x+28,12,4,22,MA[2]);A.r(x-2,12,36,4,MA[1]);A.r(x+14,16,4,4,AM[0])}for(const[x,y]of[[4,26],[50,20],[94,28]])A.r(x,y,2,2,'#7af0e0');return['#5a3d40','#43292f']},
+A=>{A.r(0,0,96,34,'#6b2348');for(const x of[8,40,72]){A.r(x,17,14,17,AM[1]);A.e(x+7,17,7,6,AM[1]);A.r(x+6,12,2,22,'#4d1634');A.r(x,22,14,2,'#4d1634');A.r(x+1,18,4,3,VM[0]);A.r(x+9,25,4,6,AZ[1])}for(const x of[0,30,62,94])A.r(x,10,3,24,'#8a3560');return['#a03040','#7a2034']},
+A=>{A.sky(['#4aa0c0','#bfe6d8'],34);A.r(14,20,66,14,CR[1]);A.p([[10,21],[47,10],[84,21]],CR[0]);for(let x=17;x<78;x+=9)A.r(x,22,4,12,'#fff');A.r(14,33,66,1,CR[2]);arv(A,5,34,10);arv(A,90,34,10);return['#5fa04e','#46803e']},
+A=>{A.sky(['#f0884a','#ffd08a'],34);for(const x of[12,60]){A.r(x,11,3,23,VM[2]);A.r(x+9,11,3,23,VM[2]);for(let y=12;y<34;y+=6){A.l(x+2,y,x+9,y+5,VM[1]);A.r(x,y,12,1,VM[2])}}A.e(40,33,12,5,'#fff');A.e(88,33,10,5,'#fff');return['#6a6f7a','#50545f']},
+A=>{A.r(0,0,96,56,'#0d0a26');estr(A,56,46);A.s(80,19,6,6,AZ);return 0},
+A=>{for(let y=0;y<56;y++)for(let x=0;x<96;x++){const k=.5+.5*Math.sin(x*.0655*2+Math.sin(y*.15)*2);A.d(x,y,k*.8>by(x,y)?'#2c0f52':'#12041f')}estr(A,56,30);return 0}
+].map(fn=>com(duo(8),()=>px(96,56,A=>{const c=fn(A);if(c){A.r(0,33,96,23,c[0]);A.r(0,33,96,1,c[1]);for(let y=37;y<56;y+=5)for(let x=(y*7)%13;x<96;x+=13)A.r(x,y,6,1,c[1])}},0)));
+/* texturas da interface */
+{const t=(n,w,h,fn)=>document.documentElement.style.setProperty(n,`url(${com(null,()=>px(w,h,fn,0)).toDataURL()})`);
+t('--wood',64,24,A=>{A.r(0,0,64,24,'#4e3527');for(const y of[0,12]){A.r(0,y,64,1,'#5d4130');A.r(0,y+11,64,1,'#33201a');for(let i=0;i<9;i++)A.r(ha(i+y)*60,y+3+ha(i+y+20)*7,5+ha(i)*9,1,i%2?'#48301f':'#543a2a')}for(const[x,y]of[[20,0],[50,12]]){A.r(x,y,1,12,'#33201a');A.r(x+3,y+3,1,1,'#4a2a18');A.r(x+3,y+8,1,1,'#4a2a18')}});
+t('--juta',8,8,A=>{A.r(0,0,8,8,'#4a3527');for(let y=0;y<8;y++)for(let x=0;x<8;x++)if((x+y)%4===0)A.d(x,y,'#453123');else if((x-y+8)%4===2)A.d(x,y,'#4f392a')})}
+
+/* ---------- PALCO: um canvas só, 60 quadros por segundo ---------- */
+const cv=$('cv'),X=cv.getContext('2d');let L2=2,W=0,H=0,DP=1,P=2,cy=0,fundo=null,chao=0,sq0=0,sv=0,PT=[],TX=[],CH=[],olX=0,olY=0,mostra=-1;
+function pinta(era,w,h,chao){return com(duo(era),()=>px(w,h,A=>{const c=FUN[era](A,chao);for(let y=chao;y<h;y++)for(let x=0;x<w;x++){const t=(y-chao)/(h-chao);A.d(x,y,t<.1?c[0]:t<.45?mix(c[0],c[1],.5):c[1])}A.r(0,chao,w,1,c[2]);for(let i=0;i<w*h/520;i++){const y=chao+3+ha(i)*(h-chao-3);A.r(ha(i+70)*w,y,2+(y-chao)/9,1,i%2?c[2]:c[1])}},0));}
+let LX=.5;function cena(){eraV=S.era;if(!W)return;const bx=H<310&&W>420;LX=bx?.73:.5;cls($('stage'),'bx0',bx);P=Math.max(1,Math.round(Math.max(2,Math.min(W*.74/66,(H-(bx?8:60))/(bx?84:92)))*DP-.35))/DP;const w=Math.ceil(W/P),h=Math.ceil(H/P);cy=Math.round(bx?h-33:Math.max(h*.56,Math.min(h-30,122/P+48)));$('pot').style.left=LX*100+'%';chao=cy+8;
+  fundo=pinta(eraV,w,h,chao);
+  const b=$('pot');b.style.width=64*P+'px';b.style.height=54*P+'px';b.style.top=cy*P+'px'}
+const gi=new Map,giro=(c,a,n=8)=>{const q=((Math.round(a/6.2832*n)%n)+n)%n;if(!q)return c;let m=gi.get(c);if(!m)gi.set(c,m={});return m[q+'/'+n]??=(()=>{const z=Math.max(c.width,c.height),o=document.createElement('canvas');o.width=o.height=z;const x=o.getContext('2d');x.imageSmoothingEnabled=false;x.translate(z/2,z/2);x.rotate(q/n*6.2832);x.drawImage(c,-c.width/2,-c.height/2);return o})()};
+const sn=v=>Math.round(v*DP)/DP;
+const spr=(c,x,y,s=P,sx=1,sy=1,r=0)=>{X.save();X.translate(sn(x),sn(y));if(r)X.rotate(r);X.scale(s*sx,s*sy);X.drawImage(c,-c.width/2,-c.height/2);X.restore()};
+/* luz atrás da batata: raios em degraus de pixel, oito quadros pré-desenhados que giram devagar */
+const LZ=[];for(let q=0;q<8;q++){const c=document.createElement('canvas'),R0=74;c.width=c.height=R0*2;const x=c.getContext('2d');x.fillStyle='#fff3dc';for(let i=0;i<R0*2;i++)for(let j=0;j<R0*2;j++){const u=i-R0+.5,v=j-R0+.5,r=Math.hypot(u,v);if(r>R0)continue;const a=(Math.atan2(v,u)/6.28319*10+q/8+20)%1,raio=Math.abs(a-.5)<.26;x.globalAlpha=r<44?.26:r<54?raio?.2:.12:r<64?raio?.13:.05:raio?.07:0;if(x.globalAlpha)x.fillRect(i,j,1,1)}LZ.push(c)}
+let sobre=0,sob=0;$('pot').addEventListener('pointerenter',e=>{sobre=e.pointerType==='mouse'?1:0});$('pot').addEventListener('pointerleave',()=>sobre=0);
+function palco(t,d){
+  if(!fundo)return;X.setTransform(DP,0,0,DP,0,0);X.imageSmoothingEnabled=false;X.drawImage(fundo,0,0,fundo.width*P,fundo.height*P);
+  const e=eraV;
+  if([0,1,2,5].includes(e))for(let i=0;i<3;i++){const L=W+44*P;X.globalAlpha=.45,spr(NV,((ha(i)*L+t*(5+i*3))%L)-22*P,(chao*(.3+i*.17))*P,P),X.globalAlpha=1}
+  if([3,6,7].includes(e))for(let i=0;i<14;i++){if(Math.sin(t*2+i*2.4)>.3){X.fillStyle='#fff';const x=ha(i+31)*W,y=ha(i+77)*chao*P*.8;X.fillRect(x-P,y,P*3,P);X.fillRect(x,y-P,P,P*3)}}
+  if(e===7)for(const[a,b,z]of[[.12,.62,1],[.88,.4,1]])spr(giro(SG[9],calm?0:t*.4*z,16),W*a,chao*P*b);
+  /* chuva de batatas */
+  if(!calm){const n=Math.min(W>500||H>600?26:12,3+Math.round(Math.log10(1+pps())*2));while(CH.length<n)CH.push({x:R()*W,y:-R()*H,v:45+R()*45,r:R()*6,w:R()*3-1.5});
+    for(let i=CH.length;i--;){const o=CH[i];o.y+=o.v*d;o.r+=o.w*d;if(o.y>chao*P){if(CH.length>n){CH.splice(i,1);continue}o.y=-20;o.x=R()*W}X.globalAlpha=Math.min(.6,(chao*P-o.y)/80);spr(giro(PQT[S.tp],o.r,8),o.x,o.y);X.globalAlpha=1}}
+  /* plateia */
+  const q=Math.min(W>520?9:6,Math.round(Math.log2(1+S.g.reduce((a,b)=>a+b)))),Y0=(cy+34)*P,Y1=H-9*P;
+  if(Y1>=Y0-6*P)for(let l=0;l<2;l++)for(let i=l;i<q;i+=2){const k=Math.ceil((q-l)/2),y=Math.min(Y1,l?Math.max(Y0,Y1):Math.max(Y0-4*P,Y1-15*P)),x=W*((i>>1)+(l?.5:.28)+.1*ha(i))/Math.max(1,k),h=calm?0:Math.max(0,Math.sin(t*(2+ha(i))+i*1.7))*4*P*(e>=3?1:0);X.fillStyle='#0003';X.fillRect(sn(x-6*P),sn(y+6*P),12*P,2*P);if(S.gre&&i%2===0)spr(PLA,x+7*P,y-h-10*P);spr(MIT[S.tp],x,y-h)}
+  const cx=W*LX,py=cy*P;X.globalAlpha=[.75,.75,.8,.5,.75,.75,.3,.4][e];spr(LZ[calm?0:Math.floor(t*2)%8],cx,py-8*P);X.globalAlpha=1;
+  sob+=(sobre-sob)*Math.min(1,d*14);
+  if(ouro>0){X.save();X.translate(cx,py);X.rotate(calm?0:t*.25);X.fillStyle='#ffe05a40';for(let i=0;i<10;i++){X.rotate(.6283);X.beginPath();X.moveTo(0,0);X.lineTo(-9*P,-80*P);X.lineTo(9*P,-80*P);X.fill()}X.restore()}
+  /* batata com mola */
+  const F=Math.min(.033,d);sv+=(-430*sq0-15*sv)*F;sq0+=sv*F;const s=Math.abs(sq0)<.004?0:sq0,pis=e>=3&&(t%3.7)<.13,m=S.hap<35?0:S.hap<60?1:2,c=grande(e,m,pis?1:0);
+  X.globalAlpha=.3;spr(SOM,cx,py+23*P,P,1+s);X.globalAlpha=1;if(!calm&&Math.abs(sq0)<.002&&t%4<.03)sv=1.1;
+  X.save();/* a partir da Era 4 ela treme sozinha; com raiva, treme mais */const tre=!calm&&susto>0?(Math.sin(t*60)>0?P:-P):!calm&&e>=3&&(t%(S.gre||S.hap<35?1.4:6)<.55)?(Math.sin(t*55)>0?P:-P):0;X.translate(sn(cx+tre),sn(py+23*P));X.scale(P*(1+s)*(1+perto*.2+sob*.05),P*(1-s)*(1+perto*.2+sob*.05));X.drawImage(c,-40,-71);
+  X.restore();
+  if(quente>0){X.globalAlpha=.55;for(let i=0;i<7;i++){const u=(t*.9+i*.31)%1,z=P*(1.1+u);spr(FU,cx+(i-3)*9*P+Math.sin(t*3+i)*3*P,py-(20+u*26)*P,z)}X.globalAlpha=1}
+  const esf=quente<=0&&frio>0&&performance.now()-ultT<1600;
+  if((combo>.04||quente>0||esf)&&!emCena){const w=52*P,v=quente>0?quente/QD():esf?1-frio/FRIO():combo,x=sn(cx-w/2),y=sn(py+29*P);X.fillStyle=K;X.fillRect(x-P,y-P,w+2*P,5*P);X.fillStyle='#6b4a34';X.fillRect(x,y,w,3*P);X.fillStyle=quente>0&&t%.3<.15?'#fff4cf':esf?'#a2978a':'#f0b93f';X.fillRect(x,y,sn(w*v),3*P)}
+  for(let i=PT.length;i--;){const o=PT[i];o.t+=d;if(o.t>o.f){PT.splice(i,1);continue}o.vy+=620*d;o.x+=o.vx*d;o.y+=o.vy*d;if(o.c){X.fillStyle=o.c;const z=P*(o.t<o.f*.6?2:1);X.fillRect(o.x,o.y,z,z)}else{o.r+=o.w*d;spr(giro(PQT[S.tp],o.r,4),o.x,o.y)}}
+  X.textAlign='center';for(let i=TX.length;i--;){const o=TX[i];o.t+=d;if(o.t>1.3){TX.splice(i,1);continue}const k=Math.min(1,o.t*9),y=o.y-26-(o.g?80:105)*(1-(1-Math.min(1,o.t))**2);X.font=`400 ${Math.round((o.g?54:29)*(.6+.4*k))}px "Jersey 20",sans-serif`;X.globalAlpha=Math.max(0,Math.min(1,(1.3-o.t)*3));X.lineWidth=5;X.strokeStyle=K;X.strokeText(o.s,o.x,y);X.fillStyle=o.g||ouro>0?'#ffd84a':'#fff';X.fillText(o.s,o.x,y);X.globalAlpha=1}
+}
+function estouro(x,y,n,g){sv+=g?7:3.4;TX.push({x:x+(R()-.5)*(g?10:34),y,s:n?'+'+f(n)+(g?'!':''):'nada',t:0,g});if(TX.length>22)TX.shift();if(calm)return;
+  for(let i=0;i<3&&PT.length<70;i++)PT.push({x,y,vx:(R()-.5)*300,vy:-150-R()*190,t:0,f:.9,r:R()*6,w:R()*12-6});
+  for(let i=0;i<6&&PT.length<90;i++)PT.push({x,y,vx:(R()-.5)*380,vy:-60-R()*260,t:0,f:.45+R()*.25,c:pick(['#fff3a0','#ffd23e','#fff','#a9682e'])})}
+/* ---------- LAVOURA: cada lote se mexe do seu jeito ---------- */
+const nasc=GEN.map(()=>[]),cont=GEN.map(()=>-1);
+function lavoura(t){const pn=$('vit'),a=pn.scrollTop,b=a+pn.clientHeight;
+  for(const el of pn.querySelectorAll('.lt')){const o=el.offsetTop;if(o+112<a||o>b)continue;const i=+el.dataset.l,c=el.firstChild,w=el.clientWidth;if(c.width!==Math.round(w*DP)){c.width=Math.round(w*DP);c.height=Math.round(112*DP)}
+    const n=Math.min(20,S.g[i]);if(cont[i]<0)cont[i]=n;for(let k=cont[i];k<n;k++)nasc[i][k]=t+(k-cont[i])*.04;cont[i]=n;
+    const x=c.getContext('2d');x.setTransform(DP*L2,0,0,DP*L2,0,Math.round((112-56*L2)*DP));x.imageSmoothingEnabled=false;const g=w/L2;for(let q=0;q<g;q+=96)x.drawImage(LO[i],q,0);
+    const cl=Math.ceil(n/2),ps=Math.min(25,(g-34)/Math.max(1,cl-1));
+    for(const l of[0,1])for(let k=l;k<n;k+=2){const j=k>>1,ph=k*1.9,m=calm||S.gre?0:t;let ux=5+j*ps+l*9,uy=(l?31:18),r=0,sx=1,sy=1;
+      if(i===0)r=m&&Math.sin(m*4+ph)>.3?-.5:0;else if(i===1||i===4||i===6){const h=Math.abs(Math.sin(m*(i===4?5.5:3)+ph));uy-=h*3;sy=1}
+      else if(i===2){ux+=Math.sin(m*1.1+ph)*4;uy+=Math.sin(m*22+ph)>0?.5:0}else if(i===7){uy-=2+Math.sin(m*3+ph)*3}
+      else if(i===8){uy+=Math.sin(m*1.6+ph)*3-2}else if(i===9){r=m*1.4+ph;uy-=2}
+      const nb=nasc[i][k];if(nb!=null){const z=(t-nb)/.45;if(z<0)continue;if(z<1)uy-=(z<.6?(1-(z/.6)**2)*40:Math.sin((z-.6)/.4*3.14)*5);else nasc[i][k]=null}
+      if(i!==9&&i!==8){x.fillStyle='#0004';x.fillRect(ux+3,(l?31:18)+22,18,2)}
+      if(i===7&&m){x.fillStyle=Math.sin(m*40+k)>0?'#ffd23e':'#ff8a66';x.fillRect(ux+10,uy+22,4,3+Math.sin(m*31+k)*2)}
+      {const z=DP*L2,q=v=>Math.round(v*z)/z;x.drawImage(giro(SG[i],r,i===9?16:12),q(ux),q(uy+(i===9?0:1)),24,24)}
+      if(S.gre&&k%2)x.drawImage(PLA,ux+8,uy-13-(calm?0:Math.abs(Math.sin(t*5+k))*4));
+      if((i===3||i===2)&&m){const u=(m*.8+ha(k))%1;x.globalAlpha=1-u;x.drawImage(FU,ux+(i===3?1:14)+u*4,uy-3-u*13,4+u*5,4+u*5);x.globalAlpha=1}
+      if(i===5&&m&&k%3===0){const u=(m*.5+ha(k))%1;x.globalAlpha=1-u;x.fillStyle='#fff3a0';x.fillRect(ux+18+Math.sin(u*9)*2,uy-u*12,2,4);x.fillRect(ux+18+Math.sin(u*9)*2,uy-u*12,4,1);x.globalAlpha=1}}
+  }}
+let q0=0;function quadro(ms){requestAnimationFrame(quadro);const t=ms/1000,d=Math.min(.05,t-q0);q0=t;if(!started)return;
+  palco(t,d);lavoura(t);
+  mostra=mostra<0||Math.abs(S.b-mostra)<1?S.b:mostra+(S.b-mostra)*Math.min(1,d*11);set('nb',F(mostra))}
+const med=()=>{DP=devicePixelRatio||1;L2=Math.round(2*DP)/DP;for(const[n,v]of[['--u',2],['--u1',1.55],['--u3',3]])document.documentElement.style.setProperty(n,Math.max(1,Math.round(v*DP))/DP*24+'px');W=$('stage').clientWidth;H=$('stage').clientHeight;cv.width=Math.round(W*DP);cv.height=Math.round(H*DP);cena()};
+matchMedia('(max-width:759px)').addEventListener('change',()=>{if(started)build()});
+const obs=new ResizeObserver(med);obs.observe($('stage'));
+addEventListener('pointermove',e=>{const r=$('pot').getBoundingClientRect();olX=Math.max(-1,Math.min(1,(e.clientX-r.x-r.width/2)/160));olY=Math.max(-1,Math.min(1,(e.clientY-r.y-r.height/2)/160))},{passive:true});
+addEventListener('pointerdown',e=>{const r=$('pot').getBoundingClientRect();olX=Math.max(-1,Math.min(1,(e.clientX-r.x-r.width/2)/80));olY=Math.max(-1,Math.min(1,(e.clientY-r.y-r.height/2)/80))},{passive:true});
+requestAnimationFrame(quadro);
+
+/* ---------- ÍCONES DO MENU ---------- */
+const M24={gear:A=>{for(let i=0;i<8;i++){const a=i*.7854;A.e(12+8.6*Math.cos(a),12+8.6*Math.sin(a),2.4,2.4,FE[2])}A.e(12,12,8,8,FE[2]);A.e(11.5,11.5,6.6,6.6,FE[1]);A.e(12,12,3.4,3.4,'#3a2114')},
+disk:A=>{A.r(3,3,18,18,AZ[1]);A.r(3,3,18,1,AZ[0]);A.r(3,20,18,1,AZ[3]);A.r(7,3,10,7,FE[1]);A.r(13,4,3,5,AZ[3]);A.r(6,13,12,8,'#fff');A.r(8,15,8,1,FE[2]);A.r(8,18,8,1,FE[2])},
+trof:A=>{A.r(2,4,20,3,AM[2]);A.r(2,4,3,7,AM[2]);A.r(19,4,3,7,AM[2]);A.r(4,10,16,2,AM[2]);A.p([[5,2],[19,2],[18,11],[14,15],[10,15],[6,11]],AM[1]);A.p([[6,2],[10,2],[10,13],[7,10]],AM[0]);A.r(10,15,4,4,AM[2]);A.r(6,19,12,3,MA[2]);A.r(6,19,12,1,MA[1])},
+muda:A=>{A.r(11,8,2,9,VD[2]);A.p([[11,9],[3,8],[2,3],[8,3]],VD[1]);A.p([[13,8],[21,7],[22,1],[15,2]],VD[0]);A.e(12,19,8,4,MA[2]);A.r(6,17,10,1,MA[1])},
+loja:A=>{G24[0];A.s(12,13,9.5,8,PO,.05);A.d(8,12,PO[4]);A.d(9,13,PO[4]);A.d(15,9,PO[4]);A.d(14,17,PO[4])},
+graf:A=>{A.r(3,12,5,10,VM[1]);A.r(3,12,2,10,VM[0]);A.r(10,7,5,15,AM[1]);A.r(10,7,2,15,AM[0]);A.r(17,2,5,20,VD[1]);A.r(17,2,2,20,VD[0])},
+cad:A=>{A.r(7,3,10,3,FE[2]);A.r(6,5,3,8,FE[2]);A.r(15,5,3,8,FE[2]);A.r(4,11,16,11,AM[1]);A.r(4,11,16,2,AM[0]);A.r(4,20,16,2,AM[2]);A.r(11,14,2,5,K)},
+narr:A=>{A.r(5,17,14,6,'#4b4b78');A.r(11,17,2,6,'#fff');A.s(12,12,7,7,PO,.04);A.r(5,2,14,3,'#4b4b78');A.r(8,0,8,4,'#4b4b78');A.r(7,10,3,3,'#fff');A.r(14,10,3,3,'#fff');A.r(8,11,2,2,K);A.r(14,11,2,2,K);A.r(8,15,8,2,'#8b8398');A.r(17,18,5,3,FE[3]);A.r(20,16,3,3,FE[1])},
+sind:A=>{A.s(11,15,8.5,7.4,PO,.05);A.r(2,8,18,2,VM[2]);A.p([[4,8],[6,3],[15,3],[18,8]],VM[1]);A.r(7,3,3,5,VM[0]);olhinhos(A,6,12,6);A.l(5,11,9,12,K);A.l(16,11,13,12,K);A.r(8,19,6,1,K);A.r(19,9,4,5,PO[1]);A.r(19,9,4,1,PO[0]);A.r(20,14,2,5,PO[2])},
+pres:A=>{A.s(12,15,9,7.6,PO,.05);A.r(3,8,18,2,'#2d2740');A.r(6,1,12,7,'#2d2740');A.r(6,1,2,7,'#5a5078');A.r(6,6,12,2,VM[1]);olhinhos(A,7,11,6);A.r(9,17,6,1,K);A.l(4,18,18,21,VD[1],2);A.r(16,19,3,3,AM[1])},
+plac:A=>{A.r(11,12,2,11,MA[1]);A.r(2,2,20,11,CR[0]);A.r(2,12,20,1,CR[2]);A.r(5,5,14,2,VM[1]);A.r(5,9,9,2,VM[1])},
+crua:A=>{A.s(12,13,10,8,PO,.05);for(const[x,y]of[[7,12],[14,9],[15,17],[9,18]]){A.r(x,y,2,1,PO[4]);A.d(x,y+1,PO[3])}}};
+const MI24={};for(const k in M24)MI24[k]=img(px(24,24,M24[k]));
+GEN.forEach((g,i)=>[0,1,2,3,4,5].forEach(t=>{const cs=[['#e8a468','#b06a34'],FE,AM,VD,VM,['#fff','#443b36']][t],s=px(24,24,A=>{G24[i](A);A.e(18.5,18.5,5.5,5.5,K);A.e(18.5,18.5,4.6,4.6,cs[1]);A.p([[18.5,15],[22,18.6],[15,18.6]],'#fff');A.r(17,18,3,3,'#fff')});UI['g'+i+'abcdef'[t]]=img(s)}));
+/* ícones das melhorias extras: um desenho base e um símbolo no canto */
+{const SI={mais:A=>{A.r(4,1,2,8,'#fff');A.r(1,4,8,2,'#fff')},dois:A=>{for(const x of[1,6]){A.r(x,2,1,1,'#fff')}A.p([[1,1],[3,1],[9,9],[7,9]],'#fff');A.p([[7,1],[9,1],[3,9],[1,9]],'#fff')},raio:A=>A.p([[5,0],[1,6],[4,6],[3,10],[9,4],[6,4],[7,0]],AM[1]),gota:A=>{A.p([[5,0],[1,6],[9,6]],FE[1]);A.e(5,6.4,3.8,3.2,FE[1])},relog:A=>{A.e(5,5,4.6,4.6,'#fff');A.r(4,2,1,4,K);A.r(4,5,3,1,K)},seta:A=>{A.p([[5,0],[10,5],[0,5]],'#fff');A.r(3,5,4,4,'#fff')},estr:A=>A.p([[5,0],[6.4,3.4],[10,4],[7.2,6.2],[8.2,10],[5,7.8],[1.8,10],[2.8,6.2],[0,4],[3.6,3.4]],AM[1]),cor:A=>{A.e(3,3.4,2.6,2.6,VM[1]);A.e(7,3.4,2.6,2.6,VM[1]);A.p([[.6,4.6],[9.4,4.6],[5,9.6]],VM[1])}};
+const RA=[PE,['#e8a468','#b06a34','#7a4521','#5c3823'],FE,[AM[0],AM[1],AM[2],AM[2]],['#c9b2cd','#917099','#684c78','#45325a']];
+const BA={pan:A=>{A.s(11,10,7,6,PO,.05);A.r(1,13,20,7,'#443b36');A.r(1,13,20,1,'#a2978a');A.r(3,20,16,1,'#443b36');A.r(20,14,4,2,MA[2])},our:E24.our,bes:E24.bes,plac:M24.plac,trof:M24.trof,muda:M24.muda};RA.forEach((c,i)=>BA['m'+i]=A=>{mao(A,c);A.r(7,18,11,4,i===4?'#371a12':AZ[1])});
+const bola=(c,x,y,r,k='#371a12')=>{c.fillStyle=k;for(let j=0;j<24;j++)for(let i=0;i<24;i++)if((i+.5-x)**2+(j+.5-y)**2<=r*r)c.fillRect(i,j,1,1)};
+const cola=(a,b)=>{const c=document.createElement('canvas');c.width=c.height=24;const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(a,0,0);b(x);return img(c)};
+for(const x of UPS){const k=x[8]?.k,s=x[8]?.s;
+  if(k){const cru=k[0]==='our'||k[0]==='m4',a=com(cru?null:poucas,()=>px(24,24,BA[k[0]])),q=com(poucas,()=>px(10,10,A=>SI[k[1]](A),0));UI[x[0]]=cola(a,c=>{bola(c,18,18,6);c.drawImage(q,14,14,8,8)})}
+  if(s)UI[x[0]]=cola(SG[s[0]],c=>{bola(c,16.5,16.5,7.5);bola(c,16.5,16.5,6.6,'#d3c8b6');c.drawImage(SG[s[1]],11,11,12,12)})}}
+
+
+/* ---------- NARRADOR E NOTÍCIAS ---------- */
+let fila=[],falou=0,ocio=0;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+function diz(a,b){if(!started)return;if(fila.length>3)fila.shift();fila.push([a,b])}
+function fala(a,b){$('nar').innerHTML=MI24.narr+`<p id="fala">${a?`<b>${esc(a)}.</b> `:''}${esc(b)}</p>`}
+function narra(d){falou-=d;ocio-=d;if(falou>0)return;const x=fila.shift();if(x){fala(x[0],x[1]);falou=Math.min(5,2.2+x[1].length*.035);ocio=9;return}
+  const t=dica();if(t){if($('fala')?.dataset.t!==t){fala('',t);$('fala').dataset.t=t}return}if(ocio<=0){fala('',pick(NARR[S.era]));ocio=15}}
+let mq=[],man=null;const manchete=t=>{mq.unshift(t);if(mq.length>3)mq.pop()};
+function roda(){const e=$('tick');e.textContent=mq.shift()||pick(R()<.75?NEWS[S.era]:NEWS[R()*(S.era+1)|0]);const W=$('news').clientWidth;if(!W){mq=[];setTimeout(roda,400);return}const w=e.offsetWidth;if(calm){e.style.left='100px';setTimeout(roda,9000);return}
+  man=e.animate([{transform:`translateX(${W}px)`},{transform:`translateX(${-w}px)`}],{duration:(W+w)/85*1000});man.onfinish=roda}
+
+/* ---------- DICAS DO COMEÇO ---------- */
+const cel=()=>matchMedia('(max-width:759px)').matches;
+const PASSOS=[[()=>S.g[0]>0||S.b>=15,'Tap the potato. Get 15.',()=>'#pot'],
+[()=>S.g[0]>0,'You can afford a hoe. It harvests by itself. Buy it in the Shop.',()=>cel()&&aba!=='loja'?'#nav [data-t=loja]':cel()&&lj?'[data-k=L0]':'[data-k=g0]'],
+[()=>S.u.luva,'Potatoes pay for everything here. Get 40 and buy the Gardening Glove in Shop, Upgrades.',()=>S.b<40?(aba?'':'#pot'):cel()&&aba!=='loja'?'#nav [data-t=loja]':lj||!cel()?'[data-k=uluva]':'[data-k=L1]'],
+[()=>S.g[1]>0,'That\'s all. The next step is a retired neighbor.',()=>'']];
+const dica=()=>PASSOS[S.tut]?.[1]||'';
+function tutor(){while(PASSOS[S.tut]?.[0]()){S.tut++;toca('ok')}const q=PASSOS[S.tut]?.[2]();document.querySelectorAll('.aqui').forEach(e=>q&&e.matches(q)||e.classList.remove('aqui'));if(q)document.querySelector(q)?.classList.add('aqui')}
+
+/* ---------- A TELA APARECE AOS POUCOS ---------- */
+const APARECE=[['loja',()=>S.b>=15||S.g[0]>0,'#loja,#nav'],['lav',()=>S.g.some(x=>x),'#vit'],['mid',()=>S.era>2,'#mid,#nav [data-t=mid]','Potato mood','Happy ones produce more. Angry ones go on strike.'],['mel',()=>S.run>=40&&S.g[0]>0,'#lt'],['era',()=>S.era>0,'#news,#bar,#nav [data-t=alb]','Breaking news','You\'re in the news now. Daily missions are under the trophy.'],['app',()=>S.era>1&&!naTela&&naWeb,'#mn [data-t=opc]','Tip','You can install the game and play offline. It\'s under the gear.'],['exp',()=>S.era>4,'#exp','Expeditions','They want to travel. Pick a destination under Crew.'],['sem',()=>S.run>=1e10||S.res>0,'[data-t=sem]','Ancestral Seeds','You can replant now. Check the sprout. No rush, they\'ll wait.']];
+function revela(){let n=0;for(const[k,c,q,a,b]of APARECE){if(!S.rv[k]&&c()){S.rv[k]=1;n=1;if(started){if(a)diz(a,b);const y=q;setTimeout(()=>document.querySelectorAll(y).forEach(e=>{e.classList.add('surge');setTimeout(()=>e.classList.remove('surge'),500)}))}}cls($('app'),'v-'+k,S.rv[k]&&(k!=='mid'||S.era>2))}return n}
+/* ---------- TELAS ---------- */
+const F=n=>n<1e9?Math.floor(n).toLocaleString('en-US'):f(n);
+const set=(i,t)=>{const e=$(i);if(e&&e.textContent!==t)e.textContent=t},cls=(e,c,v)=>e&&e.classList.toggle(c,!!v);
+const card=(k,h,p,v,c='')=>`<button class="c ${c}" data-k="${k}"><h3>${h}</h3><span class="p">${v}</span><p>${p}</p></button>`;
+const FX='<button class="x" data-k="x" aria-label="Close">×</button>';
+function menu(){$('mn').innerHTML=[['snd','','Sound'],['opc',MI24.gear,'Options and potato type'],['sav',MI24.disk,'Save','pc'],['alb',MI24.trof,'Missions and achievements','pc'],['sem',MI24.muda,'Seeds and replanting','pc']].map(x=>`<button data-t="${x[0]}" class="${x[3]||''}" aria-label="${x[2]}" title="${x[2]}">${x[1]}</button>`).join('');
+  $('nav').innerHTML=[['loja',MI24.loja,'Shop'],['mid',MI24.plac,'<span id="nmi">Mood</span>'],['alb',MI24.trof,'Missions'],['sem',MI24.muda,'Seeds']].map(x=>`<button data-t="${x[0]}">${x[1]}${x[2]}</button>`).join('');icoSom()}
+function icoSom(){S.mus=S.snd;musica();document.querySelector('[data-t=snd]').innerHTML=`<svg viewBox="0 0 12 12" width="30" shape-rendering="crispEdges" fill="#fff"><path d="M1 4h2v4H1zM3 3h1v6H3zM4 2h1v8H4zM5 1h1v10H5z"/>${S.snd?'<path d="M7 4h1v4H7zM9 2h1v8H9z"/>':'<path fill="#ff8a66" d="M7 4h1v1H7zM8 5h1v1H8zM9 6h1v1H9zM10 7h1v1h-1zM10 4h1v1h-1zM9 5h1v1H9zM8 6h1v1H8zM7 7h1v1H7z"/>'}</svg>`}
+function abre(a){aba=a;for(const x of['loja','mid','fol'])cls($(x),'on',aba===x);document.querySelectorAll('#nav button').forEach(b=>cls(b,'on',b.dataset.t===aba||aba==='fol'&&b.dataset.t===fl))}
+function vai(t){if(t==='snd'){S.snd=S.snd?0:1;icoSom();save();return}if(t==='sav'){save();diz('Game saved','In this browser. The potatoes kept a copy.');falou=0;toca('ok');return}
+  if(t==='loja'||t==='mid'){abre(aba===t?'':t);return}if(aba==='fol'&&fl===t){abre('');return}fl=t;folha();abre('fol');$('fol').scrollTop=0}
+/* no computador, melhorias e geradores ficam juntos; no celular, em duas abas */
+function loja(){
+  const e=$('loja'),t=e.scrollTop,tu=$('ups')?.scrollTop||0,pc=!cel(),mel=S.rv.mel;let h=FX+`<h2>Shop${pc&&mel?`<small>${Object.keys(S.u).length} of ${UPS.length} upgrades</small>`:''}</h2>`+(mel&&!pc?`<div id="lt"><button data-k="L0" class="${lj?'':'on'}">Generators</button><button data-k="L1" class="${lj?'on':''}" id="l1">Upgrades</button></div>`:'');
+  if(mel&&(pc||lj)){const l=UPS.filter(x=>vis(x)&&!S.u[x[0]]).sort((a,b)=>a[3]-b[3]),k=UPS.filter(x=>!vis(x)&&x[4]<=S.era+1&&(x[5]==null||x[4]<=S.era&&S.g[x[5]]>0)).sort((a,b)=>a[3]-b[3]).slice(0,6),y=[...l,...k].find(x=>x[0]===sel)||l[0]||k[0];sel=y?.[0]||'';
+    const inf=y?vis(y)?`<div id="inf"><h3>${y[1]}</h3><p>${y[2]}</p>${y[7]?`<q>${y[7]}</q>`:''}<button class="b v" data-k="u${y[0]}">Buy for ${f(y[3])} potatoes</button></div>`:`<div id="inf"><h3>???</h3><p>${y[4]>S.era?`Unlocks in Era ${y[4]+1}.`:y[5]!=null?`Own ${y[6]} of ${GEN[y[5]][0]} to unlock.`:y[8].t}</p></div>`:'';
+    const tudo=l.length>1?`<button class="b" id="tudo" data-k="Bu">Buy all you can afford</button>`:'',ups=`<div id="ups">${l.map(x=>`<button data-k="s${x[0]}" data-u="${x[0]}" class="${x===y?'on':''}" aria-label="${x[1]}">${UI[x[0]]}</button>`).join('')+k.map(x=>`<button data-k="s${x[0]}" class="lk ${x===y?'on':''}" aria-label="Locked upgrade">${MI24.cad}</button>`).join('')}</div>`,nu=`${Object.keys(S.u).length} of ${UPS.length} bought`;
+    h+=pc?ups+inf+tudo:inf+tudo+ups+`<h2>${nu}</h2>`}
+  if(pc||!mel||!lj){if(S.g[0]>=5||S.res)h+=`<div id="qt">${[1,10,0].map(n=>`<button class="b ${n===qtd?'on':''}" data-k="q${n}">${n?'x'+n:'Max'}</button>`).join('')}</div>`;
+    let x=0;GEN.forEach((g,i)=>{const cedo=!S.rv.lav&&i;if(g[4]<=S.era&&!cedo)h+=`<button class="i" data-k="g${i}">${IC[i]}<span><h3>${g[0]}</h3><em><span class="p"></span><span class="tem">Own: ${S.g[i]}</span></em>${S.g[i]?'':`<q>${g[1]}</q>`}</span><b class="nq">${S.g[i]||''}</b></button>`;else if((pc||!cedo&&(S.g[1]||S.era))&&x++<2)h+=`<div class="i x1">${IC[i]}<span><h3>???</h3>${f(cost(i))} potatoes${g[4]>S.era?`, in Era ${g[4]+1}`:''}</span></div>`})}
+  e.innerHTML=h;e.scrollTop=t;if($('ups'))$('ups').scrollTop=tu}
+function meio(){const e=$('mid'),t=e.scrollTop;cls(e,'h4',S.era>=3);let h=FX;
+  if(S.era>=3)h+=`<div class="bx hu"><h2>Potato mood</h2><span class="g"><i id="hb"></i></span><p id="ht"></p>${S.gre?'<button class="b k" id="neg" data-k="neg"></button>':''}${S.d<6?card('d',DIR[S.d][0],DIR[S.d][1],f(dirC())+' potatoes'):'<p>All 6 rights granted.</p>'}<p>Rights won: ${S.d} of 6</p></div>`;
+  h+=boxExp();e.innerHTML=h;e.scrollTop=t}
+function vitrine(){if(!$('vit').style.backgroundImage){$('vit').style.background=`linear-gradient(#24130cc4,#24130cc4),url(${LO[0].toDataURL()}) 0 0/192px 112px`;$('vit').style.imageRendering='pixelated'}const k='L'+S.res+S.g.map(x=>x?1:0).join(''),v=$('vit');if(v.dataset.k===k)return;v.dataset.k=k;
+  v.innerHTML=GEN.map((g,i)=>S.g[i]?`<div class="lt" data-l="${i}"><canvas></canvas><p><i>${g[0]}</i><b id="gi${i}"></b></p></div>`:'').join('')||'<p class="vz">Your field is empty. Whatever you buy in the Shop shows up here, working.</p>'}
+const livre=()=>S.sem-S.gas;
+function folha(){const e=$('fol'),t=e.scrollTop;let h=FX;
+  if(fl==='alb'){missoes();h+=`<button class="b y" id="bct" data-k="ocar">Make a card to share</button><h2>Today's missions</h2><p>Each one pays 3 minutes of production. All three give 3 Ancestral Seeds. They change at midnight.</p>`+S.mi.k.map(k=>{const m=MIS.find(x=>x[0]===k),v=Math.min(m[2],S[k]-S.mi.b[k]),d=S.mi.f[k];return `<div class="c ${d?'done':''}"><h3>${m[1]}</h3><span class="p">${d?'Done':f(v)+' of '+f(m[2])}</span><span class="g"><i style="width:${d?100:v/m[2]*100}%"></i></span></div>`}).join('');
+    h+=`<h2>Stats</h2><dl><dt>Total harvested</dt><dd id="e0"></dd><dt>Taps</dt><dd id="e1"></dd><dt>Rare potatoes</dt><dd>${S.raras}</dd><dt>Replants</dt><dd>${S.res}</dd><dt>Achievements</dt><dd>${Object.keys(S.a).length} of ${ACH.length}</dd></dl>`;
+    h+=listaConquistas()}
+  if(fl==='sem'){const n=sementes();h+=`<h2>Ancestral Seeds: ${livre()}</h2><p>You've earned ${S.sem} so far, and each one gives +1% production forever, even after you spend it. The further a life goes, the more seeds it gives.</p><button class="b y" data-k="rep" ${n?'':'disabled'}>${n?`Replant and earn ${n} seed${n>1?'s':''}`:'Harvest 10 billion in this life to replant'}</button><p>${S.des?'Challenge in progress: '+DES.find(d=>d[0]===S.des)[1]+'.':'When you replant, you can pick a challenge and earn a new potato type.'} Won: ${Object.keys(S.dv).length} of ${DES.length}.</p>${S.des?'<button class="b" data-k="odes">Give up the challenge</button>':''}`;
+    for(const[t,l]of ARV)h+=`<div class="arv"><h3>${t}</h3>${l.map((x,i)=>{const f1=S.tree[x[0]],ab=!i||S.tree[l[i-1][0]];return `<button class="no ${f1?'fe':ab&&livre()>=x[3]?'ok':ab?'':'tr0'}" data-k="t${x[0]}"><b>${x[1]}</b><p>${x[2]}</p><b>${f1?'Yours forever':ab?x[3]+' seeds':'Buy the previous one'}</b></button>`}).join('')}</div>`}
+  if(fl==='opc')h+=`<h2>Potato type</h2><p>${S.tb>0?`The ${TIPOS[S.tp].n.toLowerCase()} potato bonus starts in ${Math.ceil(S.tb/60)} min.`:'Only the potato in use gives its bonus, starting 3 minutes after you switch.'}</p><div class="tps">${TIPOS.map((z,i)=>{const o=temTipo(i),d=DES.find(d=>d[3]===i);return `<button class="op ${S.tp===i?'on':''}" data-k="p${i}" ${o?'':'disabled'} aria-pressed="${S.tp===i}">${tipoImg(i,!o)}<span>${o?z.n:'???'}<small>${o?z.b:'Win the '+d[1]+' challenge.'}</small></span></button>`}).join('')}</div><h2>Options</h2><button class="b ${S.snd?'y':''}" data-k="osnd">Music: ${S.snd?'on':'off'}</button>${naTela||!naWeb?'':'<button class="b y" data-k="oins">Install on this device</button>'}<a class="b" id="idi" data-i="pt" href="../" lang="pt-BR">Jogar em português</a><button class="b" data-k="onom">Rename the farm</button><button class="b" data-k="osav">Save now</button><div class="row"><button class="b" data-k="ocop">Copy backup code</button><button class="b" data-k="ores">Restore from a code</button></div><button class="b k" data-k="ozer">Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p><p>Music: Apple Cider by Zane Little Music.</p>`;
+  e.innerHTML=h;e.scrollTop=t}
+function build(){revela();loja();meio();vitrine();if(aba==='fol')folha();draw()}
+function draw(){
+  if(revela()){build();return}
+  const p=pps(),e=S.era;set('nome',S.nome);set('pps',f(p));
+  const a=meta(e),z=meta(e+1),q=Math.max(0,Math.min(100,(S.run-a)/(z-a)*100));
+  const en=`Era ${e+1}<i>: ${ERAS[e].n}</i>`;if($('en').innerHTML!==en)$('en').innerHTML=en;set('et',cel()?Math.floor(q)+'%':S.fim&&e===7?'You are the potato':`${Math.floor(q)}% to ${e<7?'Era '+(e+2):'the end'}`);$('eb').style.width=q+'%';
+  const bh=(S.des?`<span>${DES.find(d=>d[0]===S.des)[1]}: reach Era 6</span>`:'')+(quente>0?`<span class="good">Boiling: ${Math.ceil(quente)}s</span>`:'')+(ouro>0?`<span class="good">Production x7: ${Math.ceil(ouro)}s</span>`:'')+(S.gre?'<span class="bad">Strike: -50%</span>':'')+(praga?`<span class="bad">${praga.t}${praga.n>1?' '+praga.n+' left.':''} 0:${String(Math.ceil(praga.s)).padStart(2,'0')}</span>`:'')+S.bf.map(b=>`<span class="${b.x>1?'good':'bad'}">${b.n} ${b.x>1?'+':''}${Math.round((b.x-1)*100)}%: ${b.t>99?tempo(b.t):Math.ceil(b.t)+'s'}</span>`).join('');if($('buf').innerHTML!==bh)$('buf').innerHTML=bh;
+  const pode=UPS.some(x=>!S.u[x[0]]&&vis(x)&&S.b>=x[3]);cls($('l1'),'dot',pode&&!lj);cls($('tudo'),'off',!pode);cls(document.querySelector('#nav [data-t=loja]'),'dot',aba!=='loja'&&(pode||GEN.some((g,i)=>g[4]<=e&&!S.g[i]&&S.b>=cost(i))));
+  cls(document.querySelector('#nav [data-t=mid]'),'dot',aba!=='mid'&&e>=3&&(S.gre||S.ex?.v||S.d<6&&S.b>=dirC()));
+  const sd=ARV.some(([,l])=>l.some((x,i)=>!S.tree[x[0]]&&(!i||S.tree[l[i-1][0]])&&livre()>=x[3]));document.querySelectorAll('[data-t=sem]').forEach(b=>cls(b,'dot',sd));
+  GEN.forEach((g,i)=>{const b=document.querySelector(`#loja [data-k="g${i}"]`);if(!b)return;const n=qn(i),c=cost(i,n);cls(b,'off',S.b<c||teto(i)<1);const o=b.querySelector('.p'),t=teto(i)<1?'Challenge limit':'Cost: '+f(c)+(n>1?` (x${n})`:'');if(o.textContent!==t)o.textContent=t});
+  {document.querySelectorAll('#ups [data-u]').forEach(b=>cls(b,'off',S.b<UPS.find(x=>x[0]===b.dataset.u)[3]));const y=UPS.find(x=>x[0]===sel);const bt=document.querySelector('#inf .b');if(y&&bt){const q=S.b<y[3],r=ritmo(),t=q&&r>0?f(y[3])+' potatoes, in '+tempo((y[3]-S.b)/r):'Buy for '+f(y[3])+' potatoes';cls(bt,'off',q);if(bt.textContent!==t)bt.textContent=t}}
+  GEN.forEach((g,i)=>set('gi'+i,f(cada(i))+'/s, doubles at '+(Math.floor(S.g[i]/25)+1)*25));
+  set('e0',F(S.all));set('e1',F(S.clk));
+  if(e>=3&&$('hb')){$('hb').style.width=S.hap+'%';$('hb').style.background=S.hap<35?'var(--ket)':'var(--must)';const t=alvo();set('ht',`${Math.round(S.hap)}%, heading to ${Math.round(t)}%. `+(t<25?'Below 25% they go on strike.':'Happy potatoes produce more.'));if($('neg')){set('neg','Give in for '+f(negCusto())+' potatoes');$('neg').disabled=S.b<negCusto()}if(S.d<6)cls(document.querySelector('#mid [data-k=d]'),'off',S.b<dirC())}
+  mostraMeta();set('nmi',e>4||S.ex?'Crew':'Mood');
+  if(S.ex&&$('exb')){const x=EXP[S.ex.d],k=1-falta()/x[3];$('exb').style.width=k*100+'%';set('ext','Back in '+tempo(falta())+'.');set('exd',DIARIO[Math.max(0,Math.min(5,Math.floor(k*6)))])}
+  tutor()}
+
+/* ---------- AÇÕES ---------- */
+function act(k){
+  const o=k[0],r=k.slice(1),i=+k[1];let ok=1,sm='ok';
+  if(k==='x'){abre('');return}
+  if(k==='rep'){telaReplantar();return}if(k==='onom'){telaNome();return}if(k==='ocar'){telaCartao();return}if(k==='ocop'){telaCopiar();return}if(k==='ores'){telaRestaurar();return}if(k==='odes'){S.des='';diz('Challenge canceled','The rule is gone. The potatoes pretended not to notice.');build();save();return}if(k==='ozer'){telaApagar();return}
+  if(k==='erec'){abreMala();return}if(k==='oins'){instala();return}
+  if(k==='osav'){vai('sav');return}if(k==='osnd'){S.snd=S.snd?0:1;icoSom();folha();save();return}
+  if(k==='neg'){const c=negCusto();if(S.b<c)ok=0;else{S.b-=c;feliz(45);if(S.gre&&S.hap>=40)fimGreve()}}
+  else if(k==='d'){const d=DIR[S.d],c=dirC();if(S.b<c)ok=0;else{S.b-=c;S.d++;feliz(15);manchete('Potatoes win: '+d[0].toLowerCase()+'. Party goes on until dawn.')}}
+  else if(o==='e'){if(!parte(i))ok=0;else sm='melhora'}
+  else if(o==='q')qtd=+r;else if(o==='L')lj=+r;else if(o==='s'){const x=UPS.find(x=>x[0]===r);if(!cel()&&(sel===r||matchMedia('(hover:hover)').matches)&&vis(x)&&S.b>=x[3]){act('u'+r);return}sel=r}else if(o==='p'){if(!temTipo(i))ok=0;else if(S.tp!==i){S.tp=i;S.tb=started?180:0}}
+  else if(o==='g'){const n=qn(i),c=cost(i,n);if(S.b<c||teto(i)<1)ok=0;else{const m=mil(S.g[i]);if(cont[i]<0)cont[i]=Math.min(20,S.g[i]);S.b-=c;S.g[i]+=n;S.cp+=n;sm='compra';if(mil(S.g[i])>m){diz(GEN[i][0]+' doubled',`You own ${S.g[i]}. Each unit is worth double.`);sm='ach'}}}
+  else if(o==='B'){let c=0;for(const x of UPS.filter(x=>!S.u[x[0]]&&vis(x)).sort((a,b)=>a[3]-b[3])){if(S.b<x[3])break;S.b-=x[3];S.u[x[0]]=1;S.up++;S.uv++;c++}if(c){sm='melhora';diz('Shopping done',c>1?c+' upgrades in one go.':'One new upgrade.')}else ok=0}
+  else if(o==='u'){const x=UPS.find(x=>x[0]===r);if(!x||S.u[r]||!vis(x)||S.b<x[3])ok=0;else{S.b-=x[3];S.u[r]=1;S.up++;S.uv++;sm='melhora';diz(x[1],x[7]||x[2])}}
+  else if(o==='t'){for(const[,l]of ARV)l.forEach((x,j)=>{if(x[0]!==r)return;if(S.tree[r]||j&&!S.tree[l[j-1][0]]||livre()<x[3])ok=0;else{S.gas+=x[3];S.tree[r]=1;sm='era';diz(x[1],'The roots remember. Now you do too.')}})}
+  toca(ok?sm:'nao');if(!ok)return;build();save();
+  if(o==='g'||o==='u')document.querySelector(o==='g'?`#loja [data-k="${k}"]`:'#inf')?.classList.add('pop');
+  if(o==='g'){const l=document.querySelector(`.lt[data-l="${i}"]`),n=$('vit');if(l&&(l.offsetTop<n.scrollTop||l.offsetTop+100>n.scrollTop+n.clientHeight))n.scrollTo({top:l.offsetTop,behavior:calm?'auto':'smooth'})}}
+function limpa(){susto=perto=chega=0;combo=quente=frio=0;chamaG=0;cont.fill(-1);nasc.forEach(a=>a.length=0);mostra=-1;ouro=0;praga=null;$('evs').innerHTML=$('voo').innerHTML='';proxR=45;proxP=80;proxD=70;fechaDec(1);$('vit').dataset.k=''}
+function comeca(){if(tem('r1')){S.g[0]=S.g[1]=10}if(tem('r2'))S.b=5e3;if(tem('r3'))S.u={luva:1,dedo:1,primo:1}}
+function replantar(ds=''){const n=sementes();if(!n)return;const o=S;S=novo();for(const k of FICA)S[k]=o[k];S.sem+=n;S.res++;S.des=ds;limpa();comeca();cena();fl='sem';folha();abre('fol');build();toca('era');diz('Replanted',LEMB[(S.res-1)%LEMB.length]);if(ds){const d=DES.find(d=>d[0]===ds);diz(d[1],d[2]+' Reach Era 6 to win.')}save()}
+
+/* ---------- JANELAS ---------- */
+let acoes=[];function janela(h,bt){acoes=bt.map(b=>b[1]);const d=$('dlg');d.innerHTML=h+`<div class="row">${bt.map((b,i)=>`<button class="b ${b[2]||''}" data-e="${i}">${b[0]}</button>`).join('')}</div>`;if(!d.open)d.showModal()}
+$('dlg').onclick=e=>{const b=e.target.closest('[data-e]');if(b){const a=acoes[+b.dataset.e];if(!a||a()!==false)$('dlg').close()}};
+function telaNome(){janela('<h2>Farm name</h2><input id="nm1" maxlength="24" aria-label="Farm name" autocomplete="off">',[['Random',()=>{$('nm1').value=pick(NOMES);return false}],['Save',()=>{S.nome=$('nm1').value.trim()||S.nome;save();draw()},'y']]);$('nm1').value=S.nome}
+function telaApagar(){janela('<h2>Delete everything?</h2><p>Potatoes, seeds, tree and achievements will be gone. There is no way back.</p>',[['Delete',()=>{const a=S.snd,b=S.mus,c=S.tq;S=novo();S.snd=a;S.mus=b;S.tq=c;limpa();cena();abre('');build();save();diz('New soil','No potato remembers you.')}],['Back',null,'y']])}
+
+/* ---------- EXPEDIÇÕES: tempo de relógio, contam com o jogo fechado ---------- */
+/* [id, destino, frase, segundos, era, quanto rende vender (fração do tempo de viagem), segundos de produção em dobro, achados] */
+const EXP=[['man','Cassava Kingdom','A peace mission. Bring cake.',1800,5,.3,900,[['m0','Diplomatic Flour','A sealed bag. Inside: cassava flour and an apology.'],['m1','Tapioca Crown','It was the king\'s. He doesn\'t know yet.'],['m2','Deep-Fried Peace Treaty','Signed on both sides. In grease.']]],
+['fun','Center of the Earth','Just go straight. Down.',14400,5,.2,3600,[['f0','Snoring Rock','It snores at night. By day, it pretends to be a rock.'],['f1','The Oldest Root','It asked what year it is, then sighed.'],['f2','Letter from an Armadillo','"Please stop digging. Kind regards."']]],
+['mar','Mars','The soil is bad. They already have a plan.',28800,6,.15,5400,[['a0','Red Dust','The lab confirmed it: paprika.'],['a1','Another Potato\'s Flag','Someone got there first. The handwriting is yours.'],['a2','Warm Egg','On the way back, nobody wanted to sit next to it.']]],
+['fim','Edge of the Universe','There\'s a railing. Don\'t lean on it.',72000,7,.12,10800,[['u0','Piece of Sky Peel','It came off by itself. There\'s light on the other side.'],['u1','Giant Fork','It was leaning against the universe. Waiting.'],['u2','Note from the Cook','"Back in fifteen billion years. Do not touch."']]]];
+const DIARIO=['Everyone\'s aboard. One forgot her coat.','"Are we there yet?", asked the one in the back. Fourth time.','They found a shortcut. It wasn\'t a shortcut.','They\'re singing. They only know three songs.','They spotted something. It spotted them back.','They\'re heading home. The headcount came up one extra.'];
+const RELIQ=EXP.flatMap(e=>e[7]),nMu=()=>Object.keys(S.mu).length;
+const tempo=s=>{const m=Math.ceil(s/60);return m<2?'1 min':m<60?m+' min':m<2880?Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':''):Math.floor(m/1440)+' days'};
+const falta=()=>Math.max(0,(S.ex.f-Date.now())/1000);
+function parte(i){const e=EXP[i];if(S.ex||!e||e[4]>S.era)return 0;const novas=[0,1,2].filter(j=>!S.mu[e[7][j][0]]);S.ex={d:i,i:novas.length&&R()<.8?pick(novas):R()*3|0,f:Date.now()+e[3]*1000,v:0};diz('Safe travels',DIARIO[0]);return 1}
+function volta(){if(S.ex&&!S.ex.v&&!falta()){S.ex.v=1;diz('They\'re back','The expedition returned and brought something. Check Crew.');toca('era');build();save()}}
+function boxExp(){if(S.era<5&&!S.ex)return'';let h='<div class="bx" id="exp"><h2>Expeditions</h2>';
+  if(S.ex){const e=EXP[S.ex.d];h+=S.ex.v||!falta()?`<p>Back from: ${e[1]}. Something is moving in the suitcase.</p><button class="b y" data-k="erec">Open the suitcase</button>`:`<p><b>${e[1]}</b></p><span class="g"><i id="exb"></i></span><p id="ext"></p><p id="exd"></p>`}
+  else h+=`<p>Send a crew and come back later. Time passes even with the game closed.</p>`+EXP.map((e,i)=>e[4]<=S.era?card('e'+i,e[1],e[2],tempo(e[3])):e[4]===S.era+1?`<div class="c off"><h3>???</h3><span class="p">Era ${e[4]+1}</span></div>`:'').join('');
+  return h+`<h2>Museum: ${nMu()} of ${RELIQ.length}</h2><p>Each piece gives +2% production forever.</p><div id="mus">${RELIQ.map(r=>`<span class="${S.mu[r[0]]?'':'sb'}" ${S.mu[r[0]]?`title="${r[1]}"`:''}>${RI[r[0]]}</span>`).join('')}</div></div>`}
+function abreMala(){if(!S.ex||falta())return;const x=S.ex,e=EXP[x.d],r=e[7][x.i],g=segs(e[3]*e[5]),tem1=S.mu[r[0]];
+  janela(`${RI[r[0]]}<h2>${r[1]}</h2><p class="ce">${r[2]}</p><div id="dsl">${[['v','Sell it','Earns '+f(g)+' potatoes now.'],['d','Put it to work',`Double production for ${tempo(e[6])}, while the game is open.`],tem1?null:['g','Send it to the museum','+2% production forever.']].filter(Boolean).map(o=>`<button class="op" data-m="${o[0]}"><span>${o[1]}<small>${o[2]}</small></span></button>`).join('')}</div>${tem1?'<p class="ce">The museum already has one. They hate each other.</p>':''}`,[['Decide later',null]]);
+  acoes.mala=o=>{if(S.ex!==x)return;S.ex=null;if(o==='v'){add(g);diz('Sold','It earned '+f(g)+' potatoes. The buyer asked no questions.')}else if(o==='d'){efeito('Discovery',2,e[6]);diz('In the field',r[1]+' now works for you.')}else{S.mu[r[0]]=1;diz('New museum piece',r[1]+'. Please don\'t touch. It doesn\'t like it either.')}toca('ach');build();save()}}
+$('dlg').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b&&acoes.mala){const a=acoes.mala;$('dlg').close();a(b.dataset.m)}});
+/* peças do museu, em 24 por 24 */
+const R24={m0:A=>{A.p([[6,7],[18,7],[22,20],[19,23],[5,23],[2,20]],CR[1]);A.p([[6,7],[10,7],[7,23],[5,23],[2,20]],CR[0]);A.r(6,5,12,3,VM[1]);A.e(12,16,4,4,AM[1])},
+m1:A=>{A.p([[2,6],[7,12],[12,3],[17,12],[22,6],[20,20],[4,20]],CR[0]);A.r(4,17,16,4,CR[2]);A.r(7,18,2,2,VM[1]);A.r(11,18,2,2,AM[1]);A.r(15,18,2,2,VM[1])},
+m2:A=>{A.r(4,3,16,18,CR[0]);A.r(2,2,20,3,CR[2]);A.r(2,19,20,3,CR[2]);A.r(7,8,10,1,MA[2]);A.r(7,11,8,1,MA[2]);A.e(16,16,3,3,AM[1])},
+f0:A=>{A.s(12,14,10,8,FE,.06);A.r(6,13,4,1,K);A.r(14,13,4,1,K);A.r(10,17,4,2,K)},
+f1:A=>{A.p([[8,2],[16,2],[17,10],[13,23],[11,16],[6,22],[8,11]],MA[1]);A.p([[8,2],[11,2],[10,12],[8,18],[8,11]],MA[0]);A.l(16,8,21,13,MA[1],2);A.l(8,8,3,12,MA[1],2)},
+f2:A=>{A.r(2,5,20,14,CR[0]);A.l(2,5,12,13,MA[2],1);A.l(21,5,12,13,MA[2],1);A.e(12,14,3,3,VM[1])},
+a0:A=>{A.r(7,2,10,4,MA[2]);A.p([[7,6],[17,6],[20,11],[20,22],[4,22],[4,11]],FE[0]);A.r(5,13,14,8,VM[1]);A.r(5,13,14,2,VM[0])},
+a1:A=>{A.r(5,2,2,21,FE[2]);A.p([[7,3],[22,5],[18,9],[22,14],[7,13]],VM[1]);A.s(13,8.5,3.4,2.8,PO,0)},
+a2:A=>{A.e(12,13,8,10,CR[0]);A.e(10,11,4,6,'#fff');A.e(16,9,2,2,VM[1]);A.e(9,18,2,2,VM[1]);A.e(15,17,1.5,1.5,VM[1])},
+u0:A=>{A.p([[3,8],[9,2],[20,4],[22,14],[14,22],[5,18]],PO[2]);A.p([[6,9],[10,5],[18,6],[19,13],[13,18],[7,15]],'#2d2740');A.d(10,9,'#fff');A.d(15,8,'#fff');A.d(13,13,'#fff');A.d(9,13,AM[1])},
+u1:A=>{for(const x of[6,11,16])A.r(x,1,2,9,FE[1]);A.r(6,9,12,4,FE[1]);A.r(10,12,4,11,FE[1]);A.r(10,12,1,11,FE[0])},
+u2:A=>{A.r(4,3,16,18,AM[0]);A.r(4,3,16,4,AM[1]);A.r(7,10,10,1,K);A.r(7,13,8,1,K);A.r(7,16,9,1,K)}};
+const RI={};for(const k in R24)RI[k]=img(px(24,24,R24[k]));
+/* ---------- CARTÕES DE CONQUISTA ---------- */
+function aviso(a){const q=$('avs'),b=document.createElement('button');b.className='av r'+a[4];b.innerHTML=MI24.trof+`<span><small>${RAR1[a[4]]?'New '+RAR1[a[4]]+' achievement':'New achievement'}</small><b>${esc(a[1])}</b><small>${esc(a[2])}</small></span><i>×</i>`;q.append(b);while(q.children.length>(cel()?2:4))q.firstChild.remove();
+  const sai=()=>{b.classList.add('some');setTimeout(()=>b.remove(),260)};b.onclick=sai;setTimeout(sai,(a[4]>1?9000:cel()?4000:6500))}
+/* ---------- PRÓXIMA META: o que comprar e em quanto tempo ---------- */
+const ritmo=()=>ren()*humor()*(S.gre||S.des==='greve'?.5:1);
+function proxima(){const l=UPS.filter(x=>!S.u[x[0]]&&vis(x)).map(x=>[x[3],x[1],'u',x[0]]);GEN.forEach((g,i)=>{if(g[4]<=S.era&&!S.g[i])l.push([cost(i),g[0],'g',i])});if(S.era>=3&&S.d<6)l.push([dirC(),DIR[S.d][0],'d']);
+  const ja=l.filter(x=>x[0]<=S.b).sort((a,b)=>b[0]-a[0])[0];return ja||l.sort((a,b)=>a[0]-b[0])[0]||null}
+let metaT=-1e9,metaX=null;
+function mostraMeta(){const n=performance.now();if(n-metaT<900)return;metaT=n;const e=$('alv'),r=ritmo(),x=metaX=S.tut>=PASSOS.length&&S.rv.era?proxima():null;let t='';
+  if(x)t=x[0]<=S.b?'Ready: '+x[1]:r>0?x[1]+' in '+tempo((x[0]-S.b)/r):'';else if(S.rv.era&&r>0&&!(S.fim&&S.era===7))t=(S.era<7?'Era '+(S.era+2):'The end')+' in '+tempo((meta(S.era+1)-S.run)/r);
+  set('alv',t);cls(e,'ja',x&&x[0]<=S.b)}
+function vaiMeta(){const x=metaX;if(!x)return;if(x[2]==='d'){if(aba!=='mid')abre('mid');return}lj=x[2]==='u'?1:0;if(lj)sel=x[3];abre('loja');build();toca('ok')}
+/* ---------- INSTALAR COMO APLICATIVO ---------- */
+const RAIZ='../',naTela=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true,naWeb=/^http/.test(location.protocol);let convite=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();convite=e});
+addEventListener('appinstalled',()=>{convite=null;diz('Installed','The potato now lives on your device.')});
+if(naWeb&&'serviceWorker'in navigator)navigator.serviceWorker.register(RAIZ+'sw.js',{scope:RAIZ}).catch(()=>{});
+if(naTela)navigator.storage?.persist?.().catch(()=>{});
+function instala(){if(convite){convite.prompt();convite=null;return}const ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
+  janela(`<h2>Install the game</h2>${ios?'<p>In Safari, tap Share, then Add to Home Screen.</p><p class="ga">On iPhone, the app starts from scratch. Copy your backup code first, then restore it in there.</p>':'<p>Open your browser menu and choose Install app or Add to Home screen.</p><p class="ga">You keep your progress, and you can play offline.</p>'}`,[...(ios?[['Copy backup',()=>{setTimeout(telaCopiar);}]]:[]),['Got it',null,'y']])}
+/* ---------- CARTÃO PARA POSTAR ---------- */
+const LINK='https://vieira-security.github.io/they-have-names/en/';
+const FRASE=['I have a potato. Just the one, for now.','The neighbors are worried about my potatoes.','I opened a chip factory and heard laughter inside.','The potato moved on its own. I saw it.','My potatoes formed a union.','I\'m an advisor to a president who is a potato.','I planted potatoes on Mars. It went too well.','The universe is a potato. I checked.'];
+/* texto com contorno, quebrado em linhas que cabem em max; devolve o y da próxima linha */
+function escreve(x,t,px0,py0,tam,cor,max,lin=1.02){x.font=`400 ${tam}px "Jersey 20",sans-serif`;x.lineJoin='round';x.lineWidth=tam*.2;x.strokeStyle='#2a140d';x.fillStyle=cor;const quebra=m=>{const L=[];let l='';for(const w of t.split(' ')){const n=l?l+' '+w:w;if(l&&x.measureText(n).width>m){L.push(l);l=w}else l=n}L.push(l);return L};let L=quebra(max);/* equilibra as linhas */for(let m=max-20;m>max*.45;m-=20){const q=quebra(m);if(q.length>L.length||q.some(z=>x.measureText(z).width>max))break;L=q}for(const q of L){x.strokeText(q,px0,py0);x.fillText(q,px0,py0);py0+=tam*lin}return py0}
+function quadroCena(e,W0,H0,Z,chao,bx,by0,z,tp=S.tp){const c=document.createElement('canvas');c.width=W0;c.height=H0;const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(pinta(e,Math.ceil(W0/Z),Math.ceil(H0/Z),Math.round(chao/Z)),0,0,Math.ceil(W0/Z)*Z,Math.ceil(H0/Z)*Z);
+  const B=grande(e,2,0,tp);x.globalAlpha=.3;x.drawImage(SOM,bx-32*z,by0-5*z,64*z,9*z);x.globalAlpha=1;x.drawImage(B,bx-40*z,by0-71*z,80*z,78*z);return[c,x]}
+const melhorConq=()=>ACH.filter(a=>S.a[a[0]]).sort((a,b)=>b[4]-a[4])[0];
+async function cartao(){try{await document.fonts.load('400 60px "Jersey 20"')}catch{}
+  const e=S.era,[c,x]=quadroCena(e,1080,1080,8,640,540,740,7);x.textAlign='center';x.textBaseline='alphabetic';
+  escreve(x,FRASE[e],540,92,74,'#fff3dc',980);
+  x.fillStyle='#24130c';x.beginPath();x.roundRect(40,784,1000,256,44);x.fill();
+  const m=melhorConq(),n=Object.keys(S.a).length,cx=[206,540,874],D3=[['Potatoes harvested',f(S.all)],['Era',(e+1)+' of 8'],['Achievements',n+' of '+ACH.length]];
+  D3.forEach(([a,b],i)=>{x.font='400 62px "Jersey 20",sans-serif';x.fillStyle='#f0b93f';x.fillText(b,cx[i],866);x.font='400 34px "Jersey 20",sans-serif';x.fillStyle='#e3c8a6';x.fillText(a,cx[i],904)});
+  x.font='400 38px "Jersey 20",sans-serif';x.fillStyle='#fff3dc';x.fillText(m?`${RAR0[m[4]]} achievement: ${m[1]}`:S.nome,540,962);
+  x.font='400 32px "Jersey 20",sans-serif';x.fillStyle='#e3c8a6';x.fillText('They Have Names, '+S.nome+(S.res?`, life ${S.res+1}`:''),540,1010,940);
+  return c}
+async function telaCartao(){const c=await cartao(),bl=await new Promise(o=>c.toBlob(o,'image/png')),arq=new File([bl],'they-have-names.png',{type:'image/png'}),t=FRASE[S.era]+'\n\nThey Have Names, a free browser game:\n'+LINK;
+  janela(`<img id="ct" alt="Card with your results" src="${c.toDataURL('image/png')}"><p id="cb2" class="ce"></p><button class="b y" id="lc" hidden>Share</button><a class="b" id="ls" download="they-have-names.png" href="${c.toDataURL('image/png')}">Save image</a><a class="b" id="lx" target="_blank" rel="noopener" href="https://x.com/intent/post?text=${encodeURIComponent(t)}">Open X with the text ready</a>`,[['Close',null],['Copy text',()=>{const no=()=>set('cb2','Couldn\'t copy from here. Use the X button.');try{navigator.clipboard.writeText(t).then(()=>set('cb2','Text copied. Now just paste it.'),no)}catch{no()}return false}]]);
+  let pode=false;try{pode=!!navigator.canShare?.({files:[arq]})}catch{}
+  if(pode){$('lc').hidden=false;$('lc').onclick=()=>navigator.share({files:[arq],text:t}).catch(e=>{if(e.name!=='AbortError')set('cb2','Couldn\'t share from here. Save the image and attach it to your post.')})}else $('ls').classList.add('y')}
+/* ---------- PRIMEIROS SUSTOS: antes da Era 3, uma vez só ---------- */
+let susto=0,perto=0,chega=0;
+function sustos(d){susto=Math.max(0,susto-d);perto+=((chega?1:0)-perto)*Math.min(1,d*(chega?.5:14));if(S.sus>2||S.era>1)return;
+  if(!S.sus&&S.clk>=22){S.sus=1;susto=.9;toca('bate');diz('','Did it move? No. That was the wind. Potatoes don\'t move.');falou=0}
+  else if(S.sus===1&&S.clk>=40&&ocioso>6&&!aba){S.sus=2;chega=1;diz('','It was farther away before, wasn\'t it?');falou=0}
+  else if(S.sus===2&&ocioso<.3){S.sus=3;chega=0;diz('','Never mind. It\'s the perspective.');falou=0}}
+
+/* ---------- CENA DE TROCA DE ERA ---------- */
+let emCena=0;
+function cenaEra(e){if(!started||calm){cena();return}emCena=1;const c=$('cen');c.innerHTML=`<i></i><i></i><div>${img(grande(e,2,0))}<h2>Era ${e+1}</h2><b>${ERAS[e].n}</b><p>${esc(ERAS[e].s)}</p></div>`;c.className='on';
+  setTimeout(cena,420);setTimeout(()=>c.className='on sai',2900);setTimeout(()=>{c.className='';c.innerHTML='';emCena=0},3350)}
+/* ---------- FINAL: a câmera se afasta até o universo virar uma batata ---------- */
+let fimT=0;
+function final(){save();toca('era');abre('');const o=$('fim');o.innerHTML='<canvas></canvas><p id="ft"></p><div id="fb"></div>';o.className='on';const c=o.firstChild,x=c.getContext('2d'),B=grande(7,2,0),id=++fimT,FR=[[.4,'You look at the stars.'],[4,'The stars have skin.'],[7.5,'The whole universe was always a potato.'],[11.5,'You were just the part of it that clicked.']];
+  let t0=performance.now(),fr='',acabou=0;const DUR=11.5;
+  const qd=ms=>{if(id!==fimT||!o.className)return;requestAnimationFrame(qd);const t=(ms-t0)/1000,w=o.clientWidth,h=o.clientHeight;if(c.width!==Math.round(w*DP)||c.height!==Math.round(h*DP)){c.width=Math.round(w*DP);c.height=Math.round(h*DP)}
+    x.setTransform(DP,0,0,DP,0,0);x.imageSmoothingEnabled=false;x.fillStyle='#07060f';x.fillRect(0,0,w,h);
+    const k=Math.min(1,t/DUR),g=1-(1-k)**2.2,fimZ=Math.min(w/110,h/190),z=Math.exp(Math.log(fimZ*46)*(1-g)+Math.log(fimZ)*g);
+    for(let i=0;i<90;i++){const r=ha(i+7)*1.1+.25,a=ha(i+60)*6.283+t*.01,q=Math.max(w,h)*.75*r;x.fillStyle=i%5?'#ffffff':'#c9b4ff';x.globalAlpha=Math.max(0,(g-.55)/.45)*(.35+.65*Math.abs(Math.sin(t*1.4+i)));const p=i%4?2:3;x.fillRect(w/2+Math.cos(a)*q,h*.42+Math.sin(a)*q,p,p)}x.globalAlpha=1;
+    const by0=k>=1?Math.sin((t-DUR)*1.3)*6:0;x.save();x.translate(w/2,h*.42+by0);x.scale(z,z);x.drawImage(B,-40,-47);x.restore();
+    let f1='';for(const[a,b]of FR)if(t>=a)f1=b;if(f1!==fr){fr=f1;const p=$('ft');p.textContent=f1;p.className='';void p.offsetWidth;p.className='ap'}
+    if(k>=1&&!acabou){acabou=1;const m=Math.max(1,Math.round(S.t/60));$('fb').innerHTML=`<dl><dt>Farm</dt><dd>${esc(S.nome)}</dd><dt>This life lasted</dt><dd>${m>=60?Math.floor(m/60)+' h ':''}${m%60} min</dd><dt>Potatoes harvested</dt><dd>${f(S.run)}</dd><dt>Taps</dt><dd>${F(S.clk)}</dd><dt>Strikes</dt><dd>${S.greves}</dd></dl><div class="row"><button class="b" data-f="0">Keep playing</button><button class="b" data-f="1">Replant</button></div><button class="b y" data-f="2">Share my result</button>`;$('fb').className='ap';toca('ach')}};
+  if(calm)t0-=DUR*1000;requestAnimationFrame(qd);
+  o.onclick=e=>{const b=e.target.closest('[data-f]');if(b){o.className='';o.innerHTML='';if(b.dataset.f==='1')telaReplantar();if(b.dataset.f==='2')telaCartao()}else if(!acabou&&performance.now()-t0>800)t0=Math.min(t0,performance.now()-DUR*1000)}}
+/* ---------- DESAFIOS ---------- */
+let escolha='';
+function telaReplantar(){const n=sementes();if(!n)return;escolha='';
+  janela(`<h2>Replant</h2><p>You lose ${F(S.b)} potatoes, your generators, upgrades and rights.</p><p class="ga">You gain ${n} ${n>1?'Ancestral Seeds':'Ancestral Seed'} (+${n}% production forever).</p><h3>What will the next life be like?</h3><div id="dsl">${[['','Normal life','No rules at all.'],...DES].map(d=>`<button class="op ${d[0]?'':'on'}" data-d="${d[0]}">${d[0]?tipoImg(d[3],!S.dv[d[0]]):MI24.muda}<span>${d[1]}<small>${d[2]}${d[0]?S.dv[d[0]]?' Already won.':' Reward: '+TIPOS[d[3]].n.toLowerCase()+' potato.':''}</small></span></button>`).join('')}</div><p>To win a challenge, reach Era 6.</p>`,[['Not yet',null],['Replant',()=>replantar(escolha),'y']])}
+$('dlg').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){escolha=b.dataset.d;document.querySelectorAll('#dsl .op').forEach(o=>cls(o,'on',o===b));toca('ok')}});
+function vence(){S.dt=S.dt?Math.min(S.dt,S.t):S.t;const d=DES.find(d=>d[0]===S.des),novo1=!S.dv[d[0]];S.des='';S.dv[d[0]]=1;if(!started)return;toca('era');manchete('Impossible: farm wins the "'+d[1]+'" challenge. Potatoes demand a rematch.');
+  if(novo1)setTimeout(()=>{if(!$('dlg').open&&!$('fim').className)janela(`${tipoImg(d[3])}<h2>Challenge won</h2><p>"${d[1]}" is behind you and the rule is gone. You unlocked the ${TIPOS[d[3]].n.toLowerCase()} potato: ${TIPOS[d[3]].b.toLowerCase()}</p>`,[['Later',null],['Use it now',()=>act('p'+d[3]),'y']])},3600);else diz('Challenge won',d[1]+'. Again. Show-off.')}
+const tipoImg=(i,som)=>img(grande(0,2,0,i)).replace('class="px"',`class="px ${som?'sb':''}"`);
+/* ---------- VOLTA AO JOGO ---------- */
+const ABS=[['The potato rolled two feet. Nobody saw it. Everybody\'s talking.','A worm asked for directions and left.'],['The tractor tried to escape. It lacked fuel and courage.','The neighbors held a meeting about you. There was cake.'],['The factory ran by itself and asked us not to tell.','Someone left the chimney on. It was the chimney.'],['The potatoes switched places. You\'ll never know which ones.','Laughter was heard in the soil. It was muffled.'],['They founded another union, to keep an eye on the first.','There was a wedding at the Church of the Holy Spud. The bride was you, in a photo.'],['The president spoke for nine hours. The audience sprouted.','Your advisor position was abolished and recreated three times.'],['Mars called collect.','A potato rocket came back with one extra on board.'],['The universe browned a little on the left side.','You were gone for minutes. For them, it was eras.']];
+function ausente(s){if(s<30)return;const n=ren()*humor()*Math.min(s,tem('p2')?86400:28800+efs().of)*(tem('p2')?1:.5);if(n<1)return;add(n);S.t+=s;
+  if(s<300||$('dlg').open||$('fim').className){diz('While you weren\'t looking','The potatoes made '+f(n)+' on their own.');return}
+  const m=Math.floor(s/60),h=Math.floor(m/60);janela(`${batata(S.era)}<h2>While you were away</h2><p class="ce">${h>47?Math.floor(h/24)+' days':h?h+' h '+m%60+' min':m+' min'} went by and the potatoes made</p><p class="gr">+${F(n)}</p><p class="ce">Breaking news: ${pick(ABS[S.era])}</p>`,[['Harvest','','y']])}
+/* ---------- BACKUP ---------- */
+const codigo=()=>{save();return 'BATATA1.'+btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(S))))};
+function telaCopiar(){const c=codigo();janela('<h2>Backup code</h2><p>Keep this code somewhere safe, like a message to yourself. It takes your game to any device.</p><textarea id="cb1" readonly aria-label="Backup code"></textarea><p id="cb2"></p>',[['Close',null],['Copy',()=>{const t=$('cb1');t.select();const ok=()=>set('cb2','Copied.'),no=()=>set('cb2','Couldn\'t copy it automatically. The text is selected, copy it by hand.');try{navigator.clipboard.writeText(c).then(ok,no)}catch{no()}return false},'y']]);$('cb1').value=c}
+/* confere campo por campo: código torto não entra no jogo */
+function limpo(o){if(!o||typeof o!=='object'||o.v!==1||!Array.isArray(o.g)||o.g.length!==GEN.length)return null;const n=novo(),N=v=>typeof v==='number'&&isFinite(v)&&v>=0;if(!o.g.every(N))return null;
+  for(const k in n){if(!(k in o))continue;const a=n[k],b=o[k];if(typeof a==='number'){if(!N(b))return null;n[k]=b}else if(k==='g')n.g=b.map(Math.floor);else if(k==='ex'){if(b&&N(b.f)&&EXP[b.d]&&[0,1,2].includes(b.i))n.ex={d:b.d,i:b.i,f:Math.min(b.f,Date.now()+EXP[b.d][3]*1000),v:0}}else if(k==='ud')n.ud=String(b).slice(0,10);else if(k==='nome')n.nome=String(b).slice(0,24)||n.nome;else if(k==='des')n.des=DES.some(d=>d[0]===b)?b:'';
+    else if(['u','tree','a','rv','dv','mu'].includes(k)&&b&&typeof b==='object'){const V=k==='u'?UPS.map(x=>x[0]):k==='tree'?ARV.flatMap(x=>x[1].map(y=>y[0])):k==='a'?ACH.map(x=>x[0]):k==='dv'?DES.map(x=>x[0]):k==='mu'?RELIQ.map(x=>x[0]):APARECE.map(x=>x[0]);n[k]={};for(const q of V)if(b[q])n[k][q]=1}}
+  n.era=Math.min(7,Math.floor(n.era));n.d=Math.min(6,Math.floor(n.d));n.hap=Math.min(100,n.hap);if(!temTipo(n.tp,n))n.tp=0;n.last=Date.now();n.mg=N(o.mg)?o.mg:0;migra(n);return n}
+function telaRestaurar(){janela('<h2>Restore game</h2><p>Paste your backup code. The current game on this device will be replaced.</p><textarea id="cb1" aria-label="Backup code" placeholder="BATATA1..."></textarea><p id="cb2"></p>',[['Cancel',null],['Restore',()=>{let n=null;try{const t=$('cb1').value.replace(/\s/g,'');if(t.startsWith('BATATA1.'))n=limpo(JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.slice(8)),c=>c.charCodeAt(0)))))}catch{}if(!n){set('cb2','That code doesn\'t work. Check that you copied all of it, starting at BATATA1.');toca('nao');return false}S=n;limpa();cena();abre('');build();icoSom();save();diz('Game restored','The potatoes had a safe trip.');recado();toca('era')},'y']])}
+
+/* ---------- SINDICATO, PRESIDENTE E GREVE ---------- */
+/* opção: [texto, custo em segundos de renda, efeito, manchete] */
+const SIN=[
+['We want a break to sunbathe. Just a little one. All together.',[['Go ahead',0,()=>{feliz(18);efeito('Sunbathing',.8,60)},'Potatoes return from the sun slightly roasted.'],['There\'s sun in the field',0,()=>feliz(-14),'Boss denies sun. Potatoes deny good morning.']]],
+['Mashed potato is mourning. We request a minute of silence.',[['Everyone, stand',0,()=>{feliz(15);efeito('Silence',.5,30)},'Minute of silence lasts thirty seconds. Nobody corrects it.'],['After the shift',0,()=>feliz(-12),'Tribute to the mashed is postponed. Again.']]],
+['We demand a raise: from zero to something.',[['Give a raise',40,()=>feliz(22),'Potatoes receive wages and ask what money is.'],['Give fertilizer',15,()=>feliz(8),'Fertilizer bonus accepted with suspicion.'],['Refuse',0,()=>feliz(-16),'Wage talks end in peels.']]],
+['The coffee machine serves hot starch. It\'s offensive.',[['Replace the machine',25,()=>feliz(14),'New machine serves coffee. Potatoes have no mouths. They loved it.'],['It\'s cultural',0,()=>feliz(-9),'The coffee remains a relative.']]],
+['We want to work to polka music.',[['Turn it up',0,()=>{feliz(10);efeito('Polka',1.25,90)},'Production rises to the rhythm of the accordion.'],['Productive silence',0,()=>feliz(-10),'Potatoes drum in protest. It sounded good.']]],
+['The tractor gave a coworker a dirty look.',[['Suspend the tractor',0,()=>{feliz(13);efeito('Tractor suspended',.88,90)},'Tractor states: "it\'s my headlight, it\'s just like that".'],['Defend the tractor',0,()=>feliz(-11),'Tractor seen laughing. Tractors don\'t laugh.']]],
+['Office party. With cake. Not made of potato.',[['Big party',60,()=>feliz(28),'Office party ends at six. In the morning. On Thursday.'],['Pizza',18,()=>feliz(-4),'The pizza was potato pizza. Terrible mood.'],['No party',0,()=>feliz(-12),'Employees dance anyway, with hatred.']]]];
+const PRE=[
+['A tax on french fries. Thoughts, advisor?',[['Tax them',0,()=>{add(segs(90));feliz(-13)},'Government taxes fries. Oil marches on the capitol.'],['Exempt them',0,()=>feliz(12),'Fries are tax-free. The people weep, greasily.']]],
+['The Cassava Kingdom called us a "side dish".',[['Recipe duel',0,()=>{if(R()<.55){efeito('Victory',2,90);feliz(8)}else{efeito('Defeat',.7,60);feliz(-8)}},'Duel with Cassava ends in broth.'],['Diplomatic barbecue',40,()=>feliz(18),'Peace: Potato and Cassava share the same grill.']]],
+['I want a statue of me. A hundred feet tall. In mash.',[['Mash',30,()=>{feliz(-6);efeito('Pride',1.4,120)},'Mash statue is unveiled and drips away.'],['Bronze',80,()=>feliz(20),'Bronze statue already the smartest member of the government.'],['Better not',0,()=>feliz(-5),'President stands still in the square, for free.']]],
+['A three-day national holiday. The reason: me.',[['Declare it',0,()=>{feliz(22);efeito('Holiday',.7,60)},'Long weekend: entire country lies down in the dirt.'],['Work double',0,()=>{feliz(-12);efeito('Work drive',1.3,60)},'Government swaps holiday for work drive. Nobody claps.']]],
+['Shall we move the capital underground?',[['Dig',20,()=>efeito('New capital',1.35,120),'New capital: no windows, no traffic, no sun.'],['Stay up here',0,()=>feliz(6),'Capital stays put. Moles express regret.']]],
+['Elections: secret ballot or shouted?',[['Secret',0,()=>feliz(12),'Secret ballot: only the soil knows.'],['Shouted',0,()=>{feliz(-5);efeito('Shouting',1.25,90)},'Shouted vote elects whoever has the biggest lungs. Potatoes have none.']]],
+['The sweet potato wants a ministry.',[['Give it Culture',0,()=>{add(segs(60));feliz(-9)},'Sweet potato takes over Culture and paints everything purple.'],['Just a desk job',0,()=>feliz(7),'Sweet potato becomes a secretary. Loving it.']]]];
+const GRE=['We demand Sundays off and an end to mash!','Not fried, not baked, not silent!','Stop eyeing us! We have enough eyes!','If the potato bakes, who turns off the oven?'];
+let D=null,chamaG=0;
+function decide(d){D=d;d.s=d.s||70;d.ab=Date.now();$('dec').innerHTML=`<header>${d.i}<h2>${d.t}</h2></header><p>"${d.x}"</p>${d.e?`<p class="e">${d.e}</p>`:''}<div class="row">${d.o.map((o,i)=>`<button class="b ${i?'':'y'}" data-o="${i}">${o[0]}${o[1]?'<br>'+f(o[4]=segs(o[1])*acordo())+' potatoes':''}</button>`).join('')}</div>`;cls($('dec'),'on',1);toca('aviso')}
+function fechaDec(g){if(D&&(!g||D.g||g===1)){D=null;cls($('dec'),'on',0)}}
+$('dec').onclick=e=>{const b=e.target.closest('[data-o]');if(!b||!D||Date.now()-D.ab<450)return;responde(+b.dataset.o)};
+function responde(i){const d=D,o=d.o[i],c=o[1]?o[4]:0;if(S.b<c){toca('nao');return}S.b-=c;if(!d.g)S.dc++;D=null;cls($('dec'),'on',0);o[2]();if(o[3]){manchete(o[3]);diz('Breaking news',o[3])}toca('ok');if(S.gre&&S.hap>=40)fimGreve();build();save()}
+function greve(){fechaDec();decide({g:1,s:1e9,i:MI24.sind,t:'General potato strike',x:pick(GRE),e:'Production: -50% until settled',o:[['Give in',45,()=>feliz(45),'Deal reached. Potatoes return, mash under review.'],['Ignore',0,()=>{S.ig++;feliz(-3);proxD=100},'Owner ignores strike. Picket signs get bigger.']]});diz('Strike','I warned you. Not in those words, but I did.')}
+function novaDecisao(){if(S.gre){greve();return}const p=S.era>=5&&R()<.55,x=pick(p?PRE:SIN);decide({i:p?MI24.pres:MI24.sind,t:p?'President Potato':'Potato Union',x:x[0],o:x[1].map(a=>[...a])})}
+function decRelogio(d){if(!D)return;D.s-=d;document.querySelectorAll('#dec [data-o]').forEach((b,i)=>{const o=D.o[i];b.disabled=!!(o[1]&&S.b<o[4])});if(D.s<0)responde(D.o.length-1)}
+
+/* ---------- MISSÕES ---------- */
+const hoje=()=>{const d=new Date;return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+function missoes(){const h=hoje();if(S.mi?.d===h)return;let s=[...h].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7);const p=MIS.filter(m=>m[3]<=Math.max(S.era,S.res?3:0)),k=[];while(k.length<3){s=Math.abs(s*1103515245+12345|0);k.push(p.splice(s%p.length,1)[0][0])}S.mi={d:h,k,b:Object.fromEntries(k.map(x=>[x,S[x]])),f:{}}}
+function vemissoes(){missoes();if(S.ud!==hoje()){S.ud=hoje();S.nd++}for(const k of S.mi.k){const m=MIS.find(x=>x[0]===k);if(!S.mi.f[k]&&S[k]-S.mi.b[k]>=m[2]){S.mi.f[k]=1;const n=Math.max(200,ren()*180);add(n);diz('Mission done',m[1]+'. Reward: '+f(n)+' potatoes.');toca('ach');if(S.mi.k.every(x=>S.mi.f[x])){S.md++;S.sem+=3;diz('Full day','You earned 3 Ancestral Seeds.')}if(aba==='fol')folha()}}}
+
+/* ---------- RARAS E PRAGAS ---------- */
+function rara(){const k=pick(['our','our','cel','doce']),nm={our:'Golden potato',cel:'Celebrity potato',doce:'Undercover sweet potato'}[k],id=S.res,b=document.createElement('button');b.className='tr';b.style.top=22+R()*34+'%';b.setAttribute('aria-label',nm);b.innerHTML=EV[k];$('voo').append(b);toca('rara');
+  if(calm)b.style.left='40%';const t=setTimeout(()=>b.remove(),(10+efs().rt)*1000);b.style.setProperty('--tr',10+efs().rt+'s');
+  b.onpointerdown=b.onclick=()=>{if(!b.isConnected)return;b.remove();clearTimeout(t);if(id!==S.res)return;S.raras++;toca('ach');const p=Math.max(pps(),1);
+    if(k==='our'){ouro=(tem('s2')?60:30)+efs().ro;diz('Golden potato',`Production x7 for ${ouro} seconds!`)}
+    if(k==='cel'){const m=Math.max(50,p*60)*efs().rx;add(m);diz('Celebrity potato','She did a sponsored post for you. It earned '+f(m)+' potatoes.')}
+    if(k==='doce'){const n=Math.max(80,p*75)*efs().rx;add(n);diz('Undercover agent exposed','She confessed and handed over '+f(n)+' potatoes.')}
+    falou=0;if(tem('s4')&&R()<.3)setTimeout(rara,1500)}}
+function novaPraga(){const k=pick(S.era>=2?['bes','bes','fun','chef']:['bes','fun']),me=u('espanta'),n=k==='chef'?1:Math.ceil((k==='bes'?6:4)/(me?2:1));let vida=k==='chef'?(me?3:6):1;
+  const P0=praga={k,n,s:(me?18:12)+efs().pt,t:{bes:'Beetle invasion!',fun:'Fungus in the field!',chef:'French chef!'}[k]};
+  if(k==='chef')diz('French chef','He\'s taking your recipe and your potatoes. Tap him!');else diz(P0.t.slice(0,-1),'They\'re eating your production. Tap each one to chase it off.');falou=0;toca('aviso');
+  for(let i=0;i<n;i++){const b=document.createElement('button');b.className='ev'+(n>1?' s':'');b.style.left=12+((i+.5)/n*76)+(R()*8-4)+'%';b.style.top=(i%2?78:50)+R()*10+'%';b.innerHTML=EV[k]+(vida>1?`<em>x${vida}</em>`:'');b.setAttribute('aria-label',P0.t);$('evs').append(b);
+    b.onpointerdown=e=>{e.preventDefault();bate(b)};b.onclick=e=>{if(e.detail===0)bate(b)}}
+  function bate(b){if(praga!==P0||!b.isConnected)return;toca('bate');if(--vida>0&&k==='chef'){b.lastChild.textContent='x'+vida;return}b.remove();if(--P0.n>0)return;praga=null;S.prg++;if(k==='chef')S.chefs++;const g=Math.max(20,ren()*20*(tem('s3')?3:1)*(bon(4)?3:1)*efs().pg);add(g);diz(k==='chef'?'Adieu, chef':'Pests gone','Reward: '+f(g)+' potatoes.');toca('ach')}}
+function pragaRelogio(d){if(!praga)return;praga.s-=d;if(praga.s<=0){const n=S.b*.05;S.b-=n;diz(praga.k==='chef'?'The chef got away':'The pests ate well','You lost '+f(n)+' potatoes.');praga=null;$('evs').innerHTML='';toca('nao')}}
+
+/* ---------- SOM E MÚSICA ---------- */
+let AC,GM;
+function liga(){if(!started)return;try{AC??=new AudioContext;if(!GM){GM=AC.createGain();GM.gain.value=0;GM.connect(AC.destination)}if(AC.state==='suspended')AC.resume();musica()}catch{}}
+addEventListener('pointerup',liga);addEventListener('keydown',liga);
+/* o jogo não tem efeitos, só a música. As chamadas a toca() ficaram nos lugares certos, caso um dia voltem */
+function toca(){}
+/* uma faixa só, bem baixa, em loop: Apple Cider, de Zane Little Music (CC0). Só baixa depois do primeiro toque e com a música ligada */
+const VOL=.25;let faixa=null,baixando=0,tocando=0;
+async function buscaMusica(){if(faixa||baixando)return;baixando=1;try{const q=await fetch(RAIZ+'musica.mp3');if(!q.ok)throw 0;const b=await q.arrayBuffer();
+  /* decodificar a 24 kHz gasta metade da memória, e a faixa já vem sem agudos */
+  let a;try{a=await new OfflineAudioContext(2,1,24000).decodeAudioData(b.slice(0))}catch{a=await AC.decodeAudioData(b)}
+  faixa=AC.createBufferSource();faixa.buffer=a;faixa.loop=true;faixa.connect(GM);faixa.start();musica()}catch{faixa=null;setTimeout(()=>baixando=0,20000)}}
+function musica(){if(!AC||!started)return;const on=S.snd&&S.mus?1:0;if(on&&!faixa)buscaMusica();if(!faixa||on===tocando)return;tocando=on;const g=GM.gain,t=AC.currentTime;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);g.linearRampToValueAtTime(on?VOL:0,t+(on?5:.6))}
+document.addEventListener('visibilitychange',()=>{if(AC)(document.hidden?AC.suspend():AC.resume()).catch(()=>{})});
+
+/* ---------- TOQUE ---------- */
+const colhe=(x,y)=>{const mudo=S.des==='dedo'&&S.g.some(x=>x),cr=!mudo&&R()<.04+efs().cr,n=clique()*(cr?10+efs().cx:1),q=$('stage').getBoundingClientRect();add(n);S.clk++;S.cv++;ocioso=0;if(cr){S.crt++;if(++c3s>2)S.c3=1}else c3s=0;S.mr+=n;estouro(x-q.x,y-q.y,n,cr);toca(cr?'critico':'clique');
+  ultT=performance.now();if(!mudo&&quente<=0&&frio<=0){combo+=.0125*(1+efs().qe);if(combo>=1){combo=0;quente=QD();frio=FRIO();S.qt++;toca('ach');if(S.qt<4||S.qt%10===0){diz('Hot potato',`Taps x3 and production +${50+efs().qp*100}% for ${QD()} seconds. Then it needs to cool down.`);falou=0}}}};
+$('pot').onpointerdown=e=>{if(e.button===0){liga();colhe(e.clientX,e.clientY)}};
+$('pot').onclick=e=>{if(e.detail===0){const r=$('pot').getBoundingClientRect();colhe(r.x+r.width/2,r.y+r.height/3)}};
+$('pot').onkeydown=e=>{if(e.repeat)e.preventDefault()};
+for(const i of['loja','mid','fol'])$(i).onclick=e=>{const b=e.target.closest('[data-k]');if(b)act(b.dataset.k)};
+$('loja').onmouseover=e=>{const b=e.target.closest('#ups [data-k]');if(b&&matchMedia('(hover:hover)').matches&&b.dataset.k.slice(1)!==sel){sel=b.dataset.k.slice(1);loja();draw()}};
+for(const i of['mn','nav'])$(i).onclick=e=>{const b=e.target.closest('[data-t]');if(b)vai(b.dataset.t)};
+$('nome').onclick=telaNome;$('alv').onclick=vaiMeta;$('alv').onpointerdown=e=>e.stopPropagation();$('fol').addEventListener('click',e=>{const a=e.target.closest('#idi');if(a){save();try{localStorage.setItem('batata-idioma',a.dataset.i)}catch{}}});$('nar').onclick=()=>{S.nt++;const m={3:'Yes?',7:'I\'m working here.',12:'You have an entire potato to tap.',16:'I\'m calling the union.'}[S.nt];if(m){fila.length=0;diz('Narrator',m);falou=0}};$('stage').addEventListener('pointerdown',()=>{if(aba&&cel())abre('')});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&aba)abre('')});
+
+/* ---------- LAÇO E SAVE ---------- */
+let started=0,lt=0,ls=0;
+function save(){S.last=Date.now();try{localStorage.setItem('batata-clicker',JSON.stringify(S))}catch{}}
+function calor(d){if(quente>0)quente=Math.max(0,quente-d);else if(frio>0){frio=Math.max(0,frio-d);if(!frio)diz('Cooled down','You can boil the potato again.')}else if(performance.now()-ultT>900)combo=Math.max(0,combo-d*.1)}
+function loop(){const n=Date.now(),d=(n-lt)/1000;lt=n;if(d>30){ausente(d);step(.1)}else step(Math.min(d,30));
+  calor(d);if(!document.hidden&&d<5)ocioso+=d;if(d<5)sustos(d);
+  if(!document.hidden&&d<5){const livreJ=!D&&!praga&&!$('dlg').open&&!emCena&&!$('fim').className;proxR-=d;if(!S.gre)proxP-=d;if(S.era>=3&&!D)proxD-=d;
+    if(chamaG&&livreJ){chamaG=0;if(S.gre)greve()}else if(livreJ){
+    if(proxR<0){proxR=(50+R()*50)/(u('trevo')?2:1)/(tem('s1')?2:1)/(bon(5)?1.5:1)/(1+efs().rf);rara()}
+    else if(proxP<0){proxP=S.des==='praga'?14+R()*12:(90+R()*70)*(tem('s3')?2:1);if(S.era>=1&&!S.gre)novaPraga()}
+    else if(proxD<0){proxD=110+R()*70;novaDecisao()}}
+    pragaRelogio(d);decRelogio(d);narra(d)}
+  volta();if((ls+=d)>5){ls=0;vemissoes();save()}draw()}
+function start(){
+  let o=null;try{o=JSON.parse(localStorage.getItem('batata-clicker'))}catch{}
+  if(o?.v===1){S=Object.assign(novo(),{mg:0},o);if(S.m)S.b+=S.m;delete S.m;delete S.rs;for(const k of['dem','fm','pure','vd','auto'])delete S[k];if(S.era<3)delete S.rv.mid;if(S.mi?.k.includes('vd'))S.mi=null;migra(S);if(!temTipo(S.tp))S.tp=0;if(o.uv==null){S.uv=S.gv=1;S.cv=1e6}/* vida começada antes destas conquistas não conta para as de vida limpa */if(S.all>2000){S.tut=9;S.rv={loja:1,lav:1,mel:1,...S.rv}}}
+  if(!S.mus)S.snd=0;menu();cena();build();started=1;recado();missoes();if(o?.v)ausente((Date.now()-S.last)/1000);
+  lt=Date.now();roda();setInterval(loop,100);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)save()})}
+/* para testar no console: batata.S.b=1e9, batata.passa(60), batata.rara(), batata.novaPraga(), batata.novaDecisao(), batata.greve() */
+window.batata={parte,abreMala,volta,EXP,proxima,tempo,cartao,quadroCena,escreve,final,cenaEra,ausente,codigo,limpo,TIPOS,DES,quente:()=>quente,efs,UI,ACH,get frio(){return frio},set frio(v){frio=v},get S(){return S},passa:s=>{for(let i=0;i<s;i++)step(1);draw()},act,vai,cost,pps,clique,alvo,sementes,vis,gu,ERAS,GEN,UPS,DIR,ARV,rara,novaPraga,novaDecisao,greve,responde,cena,build,palco,lavoura,get D(){return D}};
+start();
+}</script>
+</body></html>

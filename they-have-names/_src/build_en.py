@@ -18,7 +18,7 @@ for pt,en in T['falas'].items():
     if a not in s:falta.append('fala sumiu: '+pt[:90]);continue
     s=s.replace(a,"'"+en.replace("\\'","'").replace("'","\\'")+"'")
 # 4. arquivos ficam uma pasta acima
-U='https://vieira-security.github.io/batata-clicker/'
+U='https://vieira-security.github.io/they-have-names/'
 for a,b in [('<link rel="canonical" href="'+U+'">','<link rel="canonical" href="'+U+'en/">'),('<meta property="og:url" content="'+U+'">','<meta property="og:url" content="'+U+'en/">'),(U+'previa.png',U+'en/preview.png'),
   ('href="favicon','href="../favicon'),('href="icone-192.png"','href="../icone-192.png"'),('href="fonte.woff2"','href="../fonte.woff2"'),('url(fonte.woff2)','url(../fonte.woff2)')]:
     assert a in s,a;s=s.replace(a,b)
@@ -27,7 +27,7 @@ prontos='\n'.join([*T['trechos'].values(),*T['falas'].values()])
 limpo=re.sub(r'/\*.*?\*/','',re.sub(r'<style>.*?</style>','',s,flags=re.S),flags=re.S)
 for m in re.finditer(r"'(?:[^'\\\n]|\\.)*'|>[^<>{}`$]{3,}<",limpo):
     t=m.group();
-    if re.search(r'[ãõçáéíóúâêôà]| (de|da|do|para|com|uma|um|batatas?|você|não|em|por) ',t) and 'Jogar em' not in t and 'Batata Clicker' not in t and t.strip("'") not in prontos:falta.append('sem tradução: '+t[:120])
+    if re.search(r'[ãõçáéíóúâêôà]| (de|da|do|para|com|uma|um|batatas?|você|não|em|por) ',t) and 'Jogar em' not in t and 'They Have Names' not in t and t.strip("'") not in prontos:falta.append('sem tradução: '+t[:120])
 for m in re.finditer(r'.{25}[ãõçáéíóúâêôàÃÕÇÁÉÍÓÚÂÊÔ].{25}',limpo):
     if not any(x in m.group() for x in ('Jogar em','Sacré')):falta.append('acento: '+m.group())
 if falta:print('\n'.join(falta));sys.exit(1)
