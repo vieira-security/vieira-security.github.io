@@ -127,7 +127,6 @@ dl{display:grid;grid-template-columns:auto auto;gap:5px 10px;margin:0}dt{color:v
 #inf{background:#fff3dc;padding:11px 13px;display:grid;gap:6px}#inf q{color:#7a5634;quotes:'"' '"';font-size:19px}#inf .b.off{background:#d8c4a0;color:#8a2413}
 #fol{position:fixed;z-index:8;left:50%;top:50%;transform:translate(-50%,-50%);width:min(620px,94vw);max-height:86%;background:#2e1910;padding:14px;display:none;gap:9px;align-content:start;box-shadow:0 0 0 4px var(--must),0 0 0 100vmax #000a}
 #fol.on{display:grid}#fol .x,#loja .x{display:block}#loja .x{display:none;color:#fff}#fol>h2{color:var(--must);padding-right:44px}#fol>p{color:var(--dim)}
-.arv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.arv h3{color:var(--must);grid-column:1/-1;margin-top:6px}
 .no{padding:9px 10px;text-align:left;background:#472a1b;display:grid;gap:3px;align-content:start;min-height:92px}.no p{font-size:18px;color:var(--dim)}.no b{color:var(--must)}
 .no.ok{background:#7a4a24;box-shadow:inset 0 0 0 3px var(--must)}.no.fe{background:#3a4a20}.no.fe b{color:#c4ec8a}.no.tr0{opacity:.62}
 #nar{grid-area:r;background:#1b0e09;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:11px;padding:0 12px 0 8px;overflow:hidden}
@@ -203,6 +202,14 @@ dialog textarea{width:100%;height:110px;margin:10px 0 4px;padding:8px;font:16px/
 #loja .i{grid-template-columns:52px minmax(0,1fr) auto}#loja .i .tem{display:none}.i .nq{font-size:42px;line-height:1;opacity:.5;padding-right:4px}.i h3{font-size:24px;line-height:1.05}
 #ups{max-height:145px;overflow-y:auto;transition:max-height .2s;padding:4px 8px 8px}#ups:hover{max-height:290px}#ups button{height:60px}#inf{min-height:0;margin-bottom:4px;grid-template-columns:minmax(0,1fr)}#loja .sub{padding:8px 14px 2px;font-size:21px;color:var(--dim)}}
 @media(max-width:759px){.i .nq{display:none}}@media(min-width:760px) and (max-width:1350px){#en i{display:none}}@media(min-width:760px) and (max-width:1150px){#et{display:none}#mn button{width:40px}#bar{gap:8px;padding-left:12px}.i h3{font-size:21px}.i .nq{font-size:32px}}@media(min-width:760px){#loja>h2:first-of-type{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:4px}#loja>h2 small{font-size:18px;color:var(--dim)}#tudo{min-height:38px;margin-bottom:4px}#inf{padding:9px 12px}}
+#asc{display:none;position:fixed;inset:0;z-index:12;background:#1c100a;grid-template-rows:auto minmax(0,1fr) auto;color:var(--ink)}#asc.on{display:grid}
+#asc header{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:10px 12px;background:#2a1a13}#asc header h2{flex:1 1 auto}#asc header b{color:var(--must);font-size:22px}#asc header .b{padding:4px 14px;min-height:40px}
+#mapa{display:grid;overflow:auto;overscroll-behavior:contain;background:radial-gradient(circle at 50% 50%,#4a2f1e,#24140c 70%);cursor:grab;scrollbar-width:none}#mapa::-webkit-scrollbar{display:none}#mapa>div{margin:auto;position:relative;overflow:hidden}#chao{position:relative;transform-origin:0 0}
+#chao svg{position:absolute;inset:0}#chao path{stroke:#1a0e08;stroke-width:8;stroke-linecap:round}#chao .l1{stroke:#8a5a34}#chao .l2{stroke:var(--must)}
+.nd,.raiz{position:absolute;width:56px;height:56px;margin:-28px;border-radius:16px;display:grid;place-items:center;background:#3b271c;box-shadow:0 0 0 3px #1a0e08}.nd .px,.nd .ac{width:48px;height:48px}.nd .ac{zoom:.84}.nd .px{width:40px;height:40px}.raiz{background:#5a3a24;border-radius:50%;box-shadow:0 0 0 4px var(--must)}.raiz .px{width:42px}
+.nd em{position:absolute;right:-8px;bottom:-8px;min-width:24px;padding:0 5px;border-radius:99px;background:#1a0e08;color:var(--dim);font-style:normal;font-size:17px;line-height:22px;text-align:center}
+.nd.tr0 .px,.nd.tr0 .ac{filter:brightness(0) opacity(.45)}.nd.qs{background:#5a3f2c;box-shadow:0 0 0 3px #8a5a34}.nd.ok{background:#ddc7a0;box-shadow:0 0 0 4px var(--must)}.nd.ok em{background:var(--must);color:var(--dk)}.nd.fe{background:#7a9440;box-shadow:0 0 0 4px #c4ec8a}.nd.on{outline:4px solid #fff;outline-offset:4px}
+#asc footer{display:grid;gap:8px;padding:12px;background:#2a1a13;justify-items:stretch;width:100%;max-width:620px;margin:auto}#asc footer p{color:var(--dim)}#asc .fi h3{font-size:24px}#asc .b:disabled{opacity:.6}
 /* cartões de conquista */
 #avs{position:fixed;z-index:7;left:50%;bottom:18px;transform:translateX(-50%);width:min(370px,92vw);display:grid;gap:7px;pointer-events:none}@media(max-width:759px){#avs{bottom:calc(var(--nv) + 64px)}}
 .av{pointer-events:auto;display:grid;grid-template-columns:48px minmax(0,1fr) 26px;gap:10px;align-items:center;text-align:left;width:100%;padding:7px 12px 9px 10px;border-radius:18px;background:#24140d;color:var(--ink);box-shadow:0 0 0 3px #8a6a4c,0 5px 0 3px #0005;animation:avs .32s ease-out}.av.r1{box-shadow:0 0 0 3px #d3c8b6,0 5px 0 3px #0005}.av.r2{box-shadow:0 0 0 3px #d49447,0 5px 0 3px #0005}.av.r3{box-shadow:0 0 0 4px var(--must),0 5px 0 4px #0005}
@@ -210,7 +217,7 @@ dialog textarea{width:100%;height:110px;margin:10px 0 4px;padding:8px;font:16px/
 @keyframes avs{from{opacity:0;transform:translateY(24px)}70%{transform:translateY(-4px)}}
 </style>
 <section id="dec" role="alertdialog" aria-live="assertive"></section>
-<div id="fim"></div>
+<div id="fim"></div><section id="asc" aria-label="Seed Tree"></section>
 <dialog id="dlg"></dialog>
 
 <script>{
@@ -385,17 +392,76 @@ const nA=()=>Object.keys(S.a).length,tq=n=>[()=>S.clk>=n,`Tap the potato ${n.toL
 ['o0','Night Rooster','Earns for up to 12 hours while you\'re away.',2e6,3,'Crows at three. Everyone works out of spite.',sempre,['muda','relog'],{of:14400}]
 ].forEach(x=>UPS.push([x[0],x[1],x[2],+(x[3]*RIT[x[4]]).toPrecision(2),x[4],null,0,x[5],{c:x[6][0],t:x[6][1],k:x[7]},x[8]]));
 /* soma os efeitos das melhorias compradas; só recalcula quando a lista muda */
-let EFu=null,EFn=-1,EF={};const MULT=['cl','pr','rx','pg','hn'];
-const efs=()=>{const n=Object.keys(S.u).length;if(EFu===S.u&&EFn===n)return EF;EFu=S.u;EFn=n;EF={cl:1,pr:1,rx:1,pg:1,hn:1,cp:0,ct:0,cr:0,cx:0,qd:0,qe:0,qr:0,qp:0,rt:0,rf:0,ro:0,pt:0,ha:0,hb:0,fa:0,of:0};for(const x of UPS)if(S.u[x[0]]&&x[9])for(const k in x[9])EF[k]=MULT.includes(k)?EF[k]*x[9][k]:EF[k]+x[9][k];return EF};
+let EFu=null,EFn=-1,EF={},FEB=12,ORO=7;const MULT=['cl','pr','rx','pg','hn'];
+const efs=()=>{const n=Object.keys(S.u).length+Object.keys(S.tree).length*1e3;if(EFu===S.u&&EFn===n)return EF;EFu=S.u;EFn=n;EF={cl:1,pr:1,rx:1,pg:1,hn:1,cp:0,ct:0,fd:0,fc:0,fx:0,ox:0,cr:0,cx:0,qd:0,qe:0,qr:0,qp:0,rt:0,rf:0,ro:0,pt:0,ha:0,hb:0,fa:0,of:0};for(const x of UPS)if(S.u[x[0]]&&x[9])junta1(x[9]);for(const x of NOS)if(S.tree[x[0]]&&x[8])junta1(x[8]);FEB=12+EF.fx;ORO=7+EF.ox;return EF},junta1=e=>{for(const k in e)EF[k]=k[0]==='G'?(EF[k]||1)*e[k]:MULT.includes(k)?EF[k]*e[k]:EF[k]+e[k]};
 const LIG=GEN.map((_,i)=>PAR.flatMap(([a,b],n)=>a===i?[['s'+n,b]]:b===i?[['s'+n,a]]:[]));
 const parc=i=>{let v=1;for(const[k,j]of LIG[i])if(S.u[k])v*=1+S.g[j]*.01;return v};
 const FRIO=()=>180-efs().qr,QD=()=>8+efs().qd;
 const vis=x=>x[4]<=S.era&&(x[5]==null||S.g[x[5]]>=x[6])&&(!x[8]||x[8].c());
 /* ---------- ÁRVORE DE SEMENTES ---------- */
-const ARV=[['Roots',[['r1','Friendly Neighborhood','Every life starts with 10 hoes and 10 neighbors.',2],['r2','Inheritance','Every life starts with 5 thousand potatoes.',6],['r3','Muscle Memory','Start with Glove, Trained Finger and Food Stand.',12],['r4','Fertile Soil','Generators cost 10% less.',24]]],
-['Market',[['c1','Phantom Finger','The potato gets 2 taps per second on its own.',3],['c2','Sweet Talk','Rights and deals cost half.',8],['c3','Line Out the Door','Each tap is worth double.',16],['c4','Franchise','Production +25%.',34]]],
-['Luck',[['s1','Potato Eye','Rare potatoes come twice as often.',3],['s2','Long Fever','The golden potato lasts 60 s.',8],['s3','Polite Pests','Half the pests, triple the reward.',14],['s4','Stubborn Gold','30% chance of another rare one right after.',28]]],
-['Skin',[['p1','Thick Skin','Production +25%.',4],['p2','Productive Sleep','Earn 100% while away, for up to 24 hours.',9],['p3','Togetherness','Happiness 15 points higher.',18],['p4','Ancestral Potato','Production +50%.',42]]]];
+/* [id, nome, descrição, custo, ícone, coluna, linha, vem de (basta um), efeito]. Número no ícone é o de uma conquista */
+const NOS=[
+['r1','Friendly Neighborhood','Every life starts with 10 hoes and 10 neighbors.',2,25,0,-1,[]],
+['r2','Inheritance','Every life starts with 5 thousand potatoes.',6,12,0,-2,['r1']],
+['r3','Muscle Memory','Start with Glove, Trained Finger and Food Stand.',12,4,0,-3,['r2']],
+['r4','Fertile Soil','Generators cost 10% less.',24,50,0,-4,['r3']],
+['c1','Phantom Finger','The potato gets 2 taps per second on its own.',3,53,1,0,[]],
+['c2','Sweet Talk','Rights and deals cost half.',8,38,2,0,['c1']],
+['c3','Line Out the Door','Each tap is worth double.',16,28,3,0,['c2']],
+['c4','Franchise','Production +15%.',34,51,4,0,['c3']],
+['s1','Potato Eye','Rare potatoes come twice as often.',3,64,-1,0,[]],
+['s2','Long Fever','The golden potato lasts 60 s.',8,5,-2,0,['s1']],
+['s3','Polite Pests','Half the pests, triple the reward.',14,39,-3,0,['s2']],
+['s4','Stubborn Gold','30% chance of another rare one right after.',28,66,-4,0,['s3']],
+['p1','Thick Skin','Production +15%.',4,57,0,1,[]],
+['p2','Productive Sleep','Earn 100% while away, for up to 24 hours.',9,29,0,2,['p1']],
+['p3','Togetherness','Happiness 15 points higher.',18,'sind',0,3,['p2']],
+['p4','Ancestral Potato','Production +20%.',42,8,0,4,['p3']],
+['r5','Tractor in the Garage','Every life starts with 5 tractors.',5,35,-1,-2,['r1']],
+['r6','Inherited Factory','Every life starts with 5 chip factories.',16,45,-1,-3,['r5','r3']],
+['r7','Childhood Vault','Every life starts with 300 thousand potatoes.',15,17,1,-3,['r2']],
+['r8','Toolbox','Every life starts with the first upgrade of every generator.',26,11,-1,-4,['r6']],
+['r9','Stubborn Seed','Replanting gives 10% more seeds.',32,21,1,-4,['r4','r7']],
+['r10','Purple Soil','Generators cost another 5% less.',60,19,0,-5,['r4']],
+['r11','Root of the Root','Replanting gives another 15% more seeds.',110,48,0,-6,['r10']],
+['c5','Family Finger','Taps are worth double.',6,31,2,-1,['c1'],{cl:2}],
+['c6','Master\'s Touch','Each of your taps also yields 2% of production.',18,'dedo',3,-1,['c5','c3'],{ct:.02}],
+['c7','Grandma\'s Aim','Critical taps: 3% more chance.',22,27,4,-1,['c6'],{cr:.03}],
+['c8','Golden Hand','Critical taps are worth 10 times more than before.',40,'mou',5,-1,['c7'],{cx:10}],
+['c9','Grandma\'s Pan','The hot potato lasts 4 s longer.',6,33,2,1,['c1'],{qd:4}],
+['c10','Eternal Fire','The potato cools down 60 s sooner.',16,22,3,1,['c9'],{qr:60}],
+['c11','Double Boiler','Hot potato: production goes up another 50%.',28,1,4,1,['c10'],{qp:.5}],
+['c12','Twin Ghost Finger','The potato gets 2 more taps per second on its own.',55,'bio',5,0,['c4']],
+['c13','Finger of Fate','Each of your taps also yields 4% of production.',90,'dcos',6,0,['c12','c8'],{ct:.04}],
+['s5','High Fever','Tapping Fever lasts 3 s longer.',7,65,-2,-1,['s1'],{fd:3}],
+['s6','Tropical Fever','Tapping Fever shows up more often.',16,'mist',-3,-1,['s5'],{fc:.15}],
+['s7','Delirium','During Fever, every tap is worth 16 times more instead of 12.',34,'amido',-4,-1,['s6'],{fx:4}],
+['s8','Inherited Fame','Celebrity and undercover potatoes pay 50% more.',6,62,-2,1,['s1'],{rx:1.3}],
+['s9','Net Without Holes','Rare potatoes stay 5 s longer on screen.',12,14,-3,1,['s8'],{rt:5}],
+['s10','Pet Beetle','Chasing off pests pays double.',18,15,-4,1,['s9'],{pg:2}],
+['s11','Double Gold','20% chance that a golden potato gives both effects at once.',50,61,-5,0,['s4','s7']],
+['s12','Golden Rain','Golden potatoes now give x8 instead of x7.',95,26,-6,0,['s11'],{ox:1}],
+['p5','Hammock','Offline earnings last 24 more hours.',10,47,1,2,['p2']],
+['p6','Peel Therapy','Happiness 5 points higher.',6,7,-1,2,['p1'],{ha:5}],
+['p7','Polite Strike','Strikes only take away 25% of production.',15,3,-1,3,['p6','p3']],
+['p8','Fame Diary','Each achievement gives another 0.5% production.',24,46,1,3,['p5','p3'],{fa:.005}],
+['p9','Contagious Joy','Happy potatoes produce up to 10% more.',32,20,-1,4,['p7'],{hb:.1}],
+['p10','Lit-Up Museum','Each museum piece gives another 1% production.',26,37,1,4,['p8']],
+['p11','Titanium Peel','Production +10%.',80,56,0,5,['p4'],{pr:1.1}],
+['p12','Eternal Potato','Production +15%.',150,67,0,6,['p11'],{pr:1.15}],
+['f1','Ancestral Hoe','Hoes and neighbors yield 5 times more.',8,10,2,3,['p5'],{G0:5,G1:5}],
+['f2','Welded Engine','Tractors and factories yield 3 times more.',16,'g2',3,3,['f1'],{G2:3,G3:3}],
+['f3','Faith on the Clock','Workers and churches yield 50% more.',30,'op',4,3,['f2'],{G4:1.5,G5:1.5}],
+['f4','Banker\'s Degree','Banks and universities yield 30% more.',45,49,3,4,['f2'],{G10:1.3,G6:1.3}],
+['f5','Clone on a Rocket','Rockets and clones yield 30% more.',65,54,4,4,['f3','f4'],{G7:1.3,G11:1.3}],
+['f6','Time Fold','Planets and time machines yield 30% more.',90,'g12',5,4,['f5'],{G8:1.3,G12:1.3}],
+['f7','Bottomless Pocket','Black holes and universes yield 30% more.',120,'g13',5,3,['f6','f3'],{G9:1.3,G13:1.3}],
+['e1','Packed Suitcase','Expeditions return 30% sooner.',8,'mala',-2,3,['p6']],
+['e2','Regular Buyer','Selling finds pays double.',14,34,-3,3,['e1']],
+['e3','Travel Charm','If the museum is missing pieces, expeditions always bring a new one.',20,16,-3,4,['e2']],
+['e4','Tour Guide','Finds used on the farm last twice as long.',24,23,-4,3,['e2']],
+['e5','Paid Overtime','Finishing all 3 daily missions gives 2 more seeds.',40,18,-4,4,['e3','e4']]];
+const NO=Object.fromEntries(NOS.map(x=>[x[0],x])),aberto=x=>!x[7].length||x[7].some(k=>S.tree[k]);
 /* ---------- TIPOS DE BATATA E DESAFIOS ---------- */
 const TIPOS=[{n:'Classic',b:'Each tap is worth 25% more.',c:['#ffe3a1','#f3bd68','#d49447','#a9682e'],h:'#fff4cf'},
 {n:'Sweet',b:'Happiness 10 points higher.',c:['#e3b3ab','#c07f82','#965767','#6a394b'],h:'#ffffff'},
@@ -416,7 +482,7 @@ const NARR=[['It\'s just a potato. Potatoes are safe.','What a calm afternoon. E
 ['The president named me Official Narrator. I couldn\'t refuse.','Everything is fine. This sentence was approved by the government.','You still think you\'re in charge. How sweet.'],
 ['You can see Earth from up here. It\'s turning brown.','In space, no one can hear you peel.','They don\'t need the helmets. They\'re just being polite.'],
 ['I have a skin too. I found out this morning.','There is no narrator anymore. Only root.','Look at your hands. Look closely. Yes. Potato.']];
-ACH.push(['cem','A Hundred Handles','Own 100 hoes',()=>S.g[0]>=100],['tod','Full Set','Own at least one of each generator',()=>S.g.every(x=>x)],['ric','Starch Baron','Hold 1 billion potatoes',()=>S.b>=1e9],['vin','Big Spender','Own 20 upgrades in the same life',()=>Object.keys(S.u).length>=20],['cac','Rare Hunter','Catch 50 rare potatoes',()=>S.raras>=50],['exo','Gentle Exterminator','Chase off 25 pests',()=>S.prg>=25],['con','Advisor','Answer 10 decisions',()=>S.dc>=10],['sin','Tight-Fisted','Go through 3 strikes',()=>S.greves>=3],['mis','Full Day','Complete all 3 missions in a day',()=>S.md>0],['sem','Botanist','Buy 4 tree powers',()=>Object.keys(S.tree).length>=4],['flo','Tree in Bloom','Buy every power',()=>Object.keys(S.tree).length>=16],['vid','Fifth Generation','Replant 5 times',()=>S.res>=5],['fer','Hot Potato','Boil the potato 10 times',()=>S.qt>=10],['dsf','Just for the Challenge','Win a challenge',()=>Object.keys(S.dv).length>0],['col','Full Market','Unlock every potato type',()=>Object.keys(S.dv).length>=4]);
+ACH.push(['cem','A Hundred Handles','Own 100 hoes',()=>S.g[0]>=100],['tod','Full Set','Own at least one of each generator',()=>S.g.every(x=>x)],['ric','Starch Baron','Hold 1 billion potatoes',()=>S.b>=1e9],['vin','Big Spender','Own 20 upgrades in the same life',()=>Object.keys(S.u).length>=20],['cac','Rare Hunter','Catch 50 rare potatoes',()=>S.raras>=50],['exo','Gentle Exterminator','Chase off 25 pests',()=>S.prg>=25],['con','Advisor','Answer 10 decisions',()=>S.dc>=10],['sin','Tight-Fisted','Go through 3 strikes',()=>S.greves>=3],['mis','Full Day','Complete all 3 missions in a day',()=>S.md>0],['sem','Botanist','Buy 4 tree powers',()=>Object.keys(S.tree).length>=4],['flo','Tree in Bloom','Buy 16 tree powers',()=>Object.keys(S.tree).length>=16],['vid','Fifth Generation','Replant 5 times',()=>S.res>=5],['fer','Hot Potato','Boil the potato 10 times',()=>S.qt>=10],['dsf','Just for the Challenge','Win a challenge',()=>Object.keys(S.dv).length>0],['col','Full Market','Unlock every potato type',()=>Object.keys(S.dv).length>=4]);
 
 /* ---------- CONQUISTAS POR RARIDADE: 0 comum, 1 rara, 2 épica, 3 lendária ---------- */
 /* [id, nome, descrição, condição, raridade, progresso [tem, precisa], secreta] */
@@ -438,10 +504,10 @@ function listaConquistas(){const nn=Object.keys(S.a).length;return `<h2>Achievem
 
 const NOMES=['The Neighbor\'s Potato Patch','Thick Skin Farm','Happy Mash Acres','Tuber Hollow','Good Fry Ranch','Gluten-Free Ranch','Dubious Garden','Chickenless Coop'];
 /* ---------- ESTADO ---------- */
-const novo=()=>({v:1,mg:3,b:0,run:0,all:0,era:0,g:GEN.map(()=>0),u:{},d:0,hap:70,gre:0,greves:0,ig:0,clk:0,raras:0,chefs:0,prg:0,cp:0,up:0,dc:0,mr:0,md:0,res:0,sem:0,gas:0,tree:{},bf:[],mi:null,rv:{},tut:0,a:{},fim:0,qt:0,crt:0,c3:0,nt:0,sus:0,ex:null,mu:{},nd:0,ud:'',zt:0,zv:0,dt:0,cv:0,gv:0,uv:0,des:'',dv:{},tb:0,nome:pick(NOMES),tp:0,snd:1,mus:1,tq:1,t:0,last:Date.now()});
+const novo=()=>({v:1,mg:3,b:0,run:0,all:0,era:0,g:GEN.map(()=>0),u:{},d:0,hap:70,gre:0,greves:0,ig:0,clk:0,raras:0,chefs:0,prg:0,cp:0,up:0,dc:0,mr:0,md:0,res:0,sem:0,gas:0,tree:{},bf:[],mi:null,rv:{},tut:0,a:{},fim:0,qt:0,crt:0,c3:0,nt:0,sus:0,ex:null,mu:{},nd:0,ud:'',zt:0,zv:0,dt:0,cv:0,gv:0,uv:0,des:'',dv:{},tb:0,asc:0,nome:pick(NOMES),tp:0,snd:1,mus:1,tq:1,t:0,last:Date.now()});
 const FICA=['res','sem','gas','tree','all','ig','clk','raras','chefs','prg','cp','up','dc','mr','md','mi','rv','greves','a','fim','nome','snd','mus','tq','tut','tp','tb','qt','dv','crt','c3','nt','sus','ex','mu','nd','ud','zt','dt'];
 let S=novo(),aba='',fl='alb',lj=0,qtd=1,sel='',ouro=0,febre=0,praga=null,proxR=45,proxP=80,proxD=70,combo=0,quente=0,ultT=0,frio=0,ocioso=0,c3s=0,eraV=0;
-const tem=k=>S.tree[k]?1:0,bon=i=>S.tp===i&&S.tb<=0?1:0,desc=()=>(tem('r4')?.9:1)*(bon(3)?.9:1);
+const tem=k=>S.tree[k]?1:0,bon=i=>S.tp===i&&S.tb<=0?1:0,desc=()=>(tem('r4')?.9:1)*(tem('r10')?.95:1)*(bon(3)?.9:1);
 const cost=(i,n=1)=>GEN[i][2]*desc()*1.15**S.g[i]*(1.15**n-1)/.15;
 const maxN=i=>Math.max(0,Math.floor(Math.log(S.b*.15/(GEN[i][2]*desc()*1.15**S.g[i])+1)/Math.log(1.15)));
 const teto=i=>S.des==='mini'?Math.max(0,25-S.g[i]):1/0;
@@ -449,20 +515,21 @@ const qn=i=>Math.max(1,Math.min(teto(i),qtd||maxN(i)));
 const mil=n=>2**Math.floor(n/25);
 const u=k=>S.u[k]?1:0,gu=i=>2**(u('g'+i+'a')+u('g'+i+'b')+u('g'+i+'c')+u('g'+i+'e')+u('g'+i+'f')+u('g'+i+'g'))*(u('g'+i+'d')?1.5:1);
 /* saves antigos: a semente passou a valer mais cara. Quem já tem poder na árvore não perde nenhum */
-let pesou=0;const migra=s=>{if(!s.mg){s.sem=Math.round(s.sem*3.5);s.mg=1}if(s.mg<2){if(s.sem)pesou=1;s.gas=ARV.reduce((t,[,l])=>t+l.reduce((q,x)=>q+(s.tree[x[0]]?x[3]:0),0),0);if(s.sem)s.sem=Math.max(1,Math.round(s.sem/12));s.gas=Math.min(s.gas,s.sem);s.mg=2}if(s.mg<3){if(s.run>600||s.res)pesou=1;s.zt=s.dt=0;s.mg=3}};
+let pesou=0;const migra=s=>{if(!s.mg){s.sem=Math.round(s.sem*3.5);s.mg=1}if(s.mg<2){if(s.sem)pesou=1;s.gas=NOS.reduce((q,x)=>q+(s.tree[x[0]]?x[3]:0),0);if(s.sem)s.sem=Math.max(1,Math.round(s.sem/12));s.gas=Math.min(s.gas,s.sem);s.mg=2}if(s.mg<3){if(s.run>600||s.res)pesou=1;s.zt=s.dt=0;s.mg=3}};
 const recado=()=>{if(pesou)diz('Bigger universe','The game got much longer: everything costs more and the end is farther away. You keep your powers and achievements.');pesou=0};
-const semp=()=>(1+S.sem*.01)*(1+achB()+efs().fa*Object.keys(S.a).length)*(1+Object.keys(S.mu).length*.02);
+const bsem=n=>n<=50?n:50+(n-50)**0.65;
+const semp=()=>(1+bsem(S.sem)*.01)*(1+achB()+efs().fa*Object.keys(S.a).length)*(1+Object.keys(S.mu).length*(.02+.01*tem('p10')));
 const acordo=()=>tem('c2')?.5:1;
-const base=()=>efs().pr*(bon(2)?1.2:1)*(u('frit')?1.25:1)*(tem('c4')?1.25:1)*(u('primo')?1.1:1)*(u('adubo')?1.5:1)*(u('mist')?2:1)*(u('pure')?2:1)*(u('amido')?3:1)*(tem('p1')?1.25:1)*(tem('p4')?1.5:1)*semp();
+const base=()=>efs().pr*(bon(2)?1.2:1)*(u('frit')?1.25:1)*(tem('c4')?1.15:1)*(u('primo')?1.1:1)*(u('adubo')?1.5:1)*(u('mist')?2:1)*(u('pure')?2:1)*(u('amido')?3:1)*(tem('p1')?1.15:1)*(tem('p4')?1.2:1)*semp();
+const pg=()=>tem('p7')?25:50; /* quanto a greve tira, em % */
 const humor=()=>S.era<3?1:.7+S.hap/100*(.6+efs().hb);
-const cada=i=>GEN[i][3]*S.g[i]*mil(S.g[i])*gu(i)*parc(i)*base();
+const cada=i=>GEN[i][3]*S.g[i]*mil(S.g[i])*gu(i)*(efs()['G'+i]||1)*parc(i)*base();
 const ren=()=>GEN.reduce((s,g,i)=>s+cada(i),0); /* renda normal, sem efeitos passageiros */
-const pps=()=>ren()*humor()*(S.gre||S.des==='greve'?.5:1)*(quente>0?1.5+efs().qp:1)*(ouro>0?7:1)*(praga?.95:1)*S.bf.reduce((a,b)=>a*b.x,1);
-const FEB=12;
-const clique=fant=>S.des==='dedo'&&S.g.some(x=>x)?0:(bon(0)?1.25:1)*(febre>0&&!fant?FEB:quente>0?3:1)*(efs().cl*(tem('c3')?2:1)*(u('luva')?2:1)*(u('dedo')?3:1)*semp()*(ouro>0?7:1)+pps()*(.03*u('bio')+.05*u('dcos')+efs().cp+(fant?0:efs().ct)));
+const pps=()=>ren()*humor()*(S.des==='greve'?.5:S.gre?1-pg()/100:1)*(quente>0?1.5+efs().qp:1)*(ouro>0?ORO:1)*(praga?.95:1)*S.bf.reduce((a,b)=>a*b.x,1);
+const clique=fant=>S.des==='dedo'&&S.g.some(x=>x)?0:(bon(0)?1.25:1)*(febre>0&&!fant?FEB:quente>0?3:1)*(efs().cl*(tem('c3')?2:1)*(u('luva')?2:1)*(u('dedo')?3:1)*semp()*(ouro>0?ORO:1)+pps()*(.03*u('bio')+.05*u('dcos')+efs().cp+(fant?0:efs().ct)));
 const dirC=()=>DIR[S.d][2]*acordo();
 const alvo=()=>Math.max(0,Math.min(100,64-(S.era-2)*20+S.d*15+tem('p3')*15+bon(1)*10+efs().ha));
-const sementes=()=>S.run<1e10?0:Math.max(1,Math.floor(.35*(S.run/1e6)**.22));
+const sementes=()=>S.run<1e10?0:Math.max(1,Math.floor(.35*(S.run/1e6)**.22*(1+.1*tem('r9')+.15*tem('r11'))));
 const meta=i=>i>7?FIM:ERAS[i].at;
 const segs=(s,min=2e3)=>Math.max(min,ren()*s);
 const negCusto=()=>segs(45,5e3)*acordo();
@@ -471,8 +538,8 @@ const feliz=n=>{if(n<0)n*=efs().hn;S.hap=Math.max(0,Math.min(100,S.hap+n))};
 const efeito=(n,x,t)=>{S.bf=S.bf.filter(b=>b.n!==n);S.bf.push({n,x,t})};
 const fimGreve=()=>{S.gre=0;diz('Strike over','They came back. Frowning, but they came back.');toca('ok');fechaDec(1);build()};
 
-function step(dt){
-  S.t+=dt;S.tb=Math.max(0,S.tb-dt);const p=pps();add(p*dt);if(tem('c1'))add(clique(1)*2*dt);
+function step(dt){if(S.asc)return;
+  S.t+=dt;S.tb=Math.max(0,S.tb-dt);const p=pps();add(p*dt);if(tem('c1'))add(clique(1)*(2+2*tem('c12'))*dt);
   ouro=Math.max(0,ouro-dt);febre=Math.max(0,febre-dt);if(S.bf.length){for(const b of S.bf)b.t-=dt;S.bf=S.bf.filter(b=>b.t>0)}
   if(S.era>=3){
     S.hap+=(alvo()-S.hap)*Math.min(1,dt/60);
@@ -764,7 +831,7 @@ function loja(){
     const tudo=l.length>1?`<button class="b" id="tudo" data-k="Bu">Buy all you can afford</button>`:'',ups=`<div id="ups">${l.map(x=>`<button data-k="s${x[0]}" data-u="${x[0]}" class="${x===y?'on':''}" aria-label="${x[1]}">${UI[x[0]]}</button>`).join('')+k.map(x=>`<button data-k="s${x[0]}" class="lk ${x===y?'on':''}" aria-label="Locked upgrade">${MI24.cad}</button>`).join('')}</div>`,nu=`${Object.keys(S.u).length} of ${UPS.length} bought`;
     h+=pc?ups+inf+tudo:inf+tudo+ups+`<h2>${nu}</h2>`}
   if(pc||!mel||!lj){if(S.g[0]>=5||S.res)h+=`<div id="qt">${[1,10,0].map(n=>`<button class="b ${n===qtd?'on':''}" data-k="q${n}">${n?'x'+n:'Max'}</button>`).join('')}</div>`;
-    let x=0;ORD.forEach(i=>{const g=GEN[i],cedo=!S.rv.lav&&i;if(g[4]<=S.era&&!cedo)h+=`<button class="i" data-k="g${i}">${IC[i]}<span><h3>${g[0]}</h3><em><span class="p"></span><span class="tem">Own: ${S.g[i]}</span></em>${S.g[i]?'':`<q>${g[1]}</q>`}</span><b class="nq">${S.g[i]||''}</b></button>`;else if((pc||!cedo&&(S.g[1]||S.era))&&x++<2)h+=`<div class="i x1">${IC[i]}<span><h3>???</h3>${f(cost(i))} potatoes${g[4]>S.era?`, in Era ${g[4]+1}`:''}</span></div>`})}
+    let x=0;ORD.forEach(i=>{const g=GEN[i],cedo=!S.rv.lav&&i;if((g[4]<=S.era||S.g[i])&&!cedo)h+=`<button class="i" data-k="g${i}">${IC[i]}<span><h3>${g[0]}</h3><em><span class="p"></span><span class="tem">Own: ${S.g[i]}</span></em>${S.g[i]?'':`<q>${g[1]}</q>`}</span><b class="nq">${S.g[i]||''}</b></button>`;else if((pc||!cedo&&(S.g[1]||S.era))&&x++<2)h+=`<div class="i x1">${IC[i]}<span><h3>???</h3>${f(cost(i))} potatoes${g[4]>S.era?`, in Era ${g[4]+1}`:''}</span></div>`})}
   e.innerHTML=h;e.scrollTop=t;if($('ups'))$('ups').scrollTop=tu}
 function meio(){const e=$('mid'),t=e.scrollTop;cls(e,'h4',S.era>=3);let h=FX;
   if(S.era>=3)h+=`<div class="bx hu"><h2>Potato mood</h2><span class="g"><i id="hb"></i></span><p id="ht"></p>${S.gre?'<button class="b k" id="neg" data-k="neg"></button>':''}${S.d<6?card('d',DIR[S.d][0],DIR[S.d][1],f(dirC())+' potatoes'):'<p>All 6 rights granted.</p>'}<p>Rights won: ${S.d} of 6</p></div>`;
@@ -773,11 +840,11 @@ function vitrine(){if(!$('vit').style.backgroundImage){$('vit').style.background
   v.innerHTML=ORD.map(i=>[GEN[i],i]).map(([g,i])=>S.g[i]?`<div class="lt" data-l="${i}"><canvas></canvas><p><i>${g[0]}</i><b id="gi${i}"></b></p></div>`:'').join('')||'<p class="vz">Your field is empty. Whatever you buy in the Shop shows up here, working.</p>'}
 const livre=()=>S.sem-S.gas;
 function folha(){const e=$('fol'),t=e.scrollTop;let h=FX;
-  if(fl==='alb'){missoes();h+=`<button class="b y" id="bct" data-k="ocar">Make a card to share</button><h2>Today's missions</h2><p>Each one pays 3 minutes of production. All three give 3 Ancestral Seeds. They change at midnight.</p>`+S.mi.k.map(k=>{const m=MIS.find(x=>x[0]===k),v=Math.min(m[2],S[k]-S.mi.b[k]),d=S.mi.f[k];return `<div class="c ${d?'done':''}"><h3>${m[1]}</h3><span class="p">${d?'Done':f(v)+' of '+f(m[2])}</span><span class="g"><i style="width:${d?100:v/m[2]*100}%"></i></span></div>`}).join('');
+  if(fl==='alb'){missoes();h+=`<button class="b y" id="bct" data-k="ocar">Make a card to share</button><h2>Today's missions</h2><p>Each one pays 3 minutes of production. All three give ${3+2*tem('e5')} Ancestral Seeds. They change at midnight.</p>`+S.mi.k.map(k=>{const m=MIS.find(x=>x[0]===k),v=Math.min(m[2],S[k]-S.mi.b[k]),d=S.mi.f[k];return `<div class="c ${d?'done':''}"><h3>${m[1]}</h3><span class="p">${d?'Done':f(v)+' of '+f(m[2])}</span><span class="g"><i style="width:${d?100:v/m[2]*100}%"></i></span></div>`}).join('');
     h+=`<h2>Stats</h2><dl><dt>Total harvested</dt><dd id="e0"></dd><dt>Taps</dt><dd id="e1"></dd><dt>Rare potatoes</dt><dd>${S.raras}</dd><dt>Replants</dt><dd>${S.res}</dd><dt>Achievements</dt><dd>${Object.keys(S.a).length} of ${ACH.length}</dd></dl>`;
     h+=listaConquistas()}
-  if(fl==='sem'){const n=sementes();h+=`<h2>Ancestral Seeds: ${livre()}</h2><p>You've earned ${S.sem} so far, and each one gives +1% production forever, even after you spend it. The further a life goes, the more seeds it gives.</p><button class="b y" data-k="rep" ${n?'':'disabled'}>${n?`Replant and earn ${n} seed${n>1?'s':''}`:'Harvest 10 billion in this life to replant'}</button><p>${S.des?'Challenge in progress: '+DES.find(d=>d[0]===S.des)[1]+'.':'When you replant, you can pick a challenge and earn a new potato type.'} Won: ${Object.keys(S.dv).length} of ${DES.length}.</p>${S.des?'<button class="b" data-k="odes">Give up the challenge</button>':''}`;
-    for(const[t,l]of ARV)h+=`<div class="arv"><h3>${t}</h3>${l.map((x,i)=>{const f1=S.tree[x[0]],ab=!i||S.tree[l[i-1][0]];return `<button class="no ${f1?'fe':ab&&livre()>=x[3]?'ok':ab?'':'tr0'}" data-k="t${x[0]}"><b>${x[1]}</b><p>${x[2]}</p><b>${f1?'Yours forever':ab?x[3]+' seeds':'Buy the previous one'}</b></button>`}).join('')}</div>`}
+  if(fl==='sem'){const n=sementes();h+=`<h2>Ancestral Seeds: ${livre()}</h2><p>You've earned ${S.sem} so far. They give +${Math.round(bsem(S.sem))}% production forever, even after you spend them. The further a life goes, the more seeds it gives.</p><button class="b y" data-k="rep" ${n?'':'disabled'}>${n?`Replant and earn ${n} seed${n>1?'s':''}`:'Harvest 10 billion in this life to replant'}</button><p>${S.des?'Challenge in progress: '+DES.find(d=>d[0]===S.des)[1]+'.':'When you replant, you can pick a challenge and earn a new potato type.'} Won: ${Object.keys(S.dv).length} of ${DES.length}.</p>${S.des?'<button class="b" data-k="odes">Give up the challenge</button>':''}`;
+    h+=`<button class="b" data-k="oarv">See the tree: ${Object.keys(S.tree).length} of ${NOS.length} powers</button>`}
   if(fl==='opc')h+=`<h2>Potato type</h2><p>${S.tb>0?`The ${TIPOS[S.tp].n.toLowerCase()} potato bonus starts in ${Math.ceil(S.tb/60)} min.`:'Only the potato in use gives its bonus, starting 3 minutes after you switch.'}</p><div class="tps">${TIPOS.map((z,i)=>{const o=temTipo(i),d=DES.find(d=>d[3]===i);return `<button class="op ${S.tp===i?'on':''}" data-k="p${i}" ${o?'':'disabled'} aria-pressed="${S.tp===i}">${tipoImg(i,!o)}<span>${o?z.n:'???'}<small>${o?z.b:'Win the '+d[1]+' challenge.'}</small></span></button>`}).join('')}</div><h2>Options</h2><button class="b ${S.snd?'y':''}" data-k="osnd">Music: ${S.snd?'on':'off'}</button>${naTela||!naWeb?'':'<button class="b y" data-k="oins">Install on this device</button>'}<a class="b" id="idi" data-i="pt" href="../" lang="pt-BR">Jogar em português</a><button class="b" data-k="onom">Rename the farm</button><button class="b" data-k="osav">Save now</button><div class="row"><button class="b" data-k="ocop">Copy backup code</button><button class="b" data-k="ores">Restore from a code</button></div><button class="b k" data-k="ozer">Delete saved game</button><p>The game saves by itself every 5 seconds, in this browser. The backup code protects your progress if you clear your data or switch devices.</p><p>Music: Apple Cider by Zane Little Music.</p>`;
   e.innerHTML=h;e.scrollTop=t}
 function build(){revela();loja();meio();vitrine();if(aba==='fol')folha();draw()}
@@ -786,24 +853,24 @@ function draw(){
   const p=pps(),e=S.era;set('nome',S.nome);set('pps',f(p));
   const a=meta(e),z=meta(e+1),q=Math.max(0,Math.min(100,(S.run-a)/(z-a)*100));
   const en=`Era ${e+1}<i>: ${ERAS[e].n}</i>`;if($('en').innerHTML!==en)$('en').innerHTML=en;set('et',cel()?Math.floor(q)+'%':S.fim&&e===7?'You are the potato':`${Math.floor(q)}% to ${e<7?'Era '+(e+2):'the end'}`);$('eb').style.width=q+'%';
-  const bh=(S.des?`<span>${DES.find(d=>d[0]===S.des)[1]}: reach Era 6</span>`:'')+(quente>0?`<span class="good">Boiling: ${Math.ceil(quente)}s</span>`:'')+(febre>0?`<span class="good">Tapping Fever x${FEB}: ${Math.ceil(febre)}s</span>`:'')+(ouro>0?`<span class="good">Production x7: ${Math.ceil(ouro)}s</span>`:'')+(S.gre?'<span class="bad">Strike: -50%</span>':'')+(praga?`<span class="bad">${praga.t}${praga.n>1?' '+praga.n+' left.':''} 0:${String(Math.ceil(praga.s)).padStart(2,'0')}</span>`:'')+S.bf.map(b=>`<span class="${b.x>1?'good':'bad'}">${b.n} ${b.x>1?'+':''}${Math.round((b.x-1)*100)}%: ${b.t>99?tempo(b.t):Math.ceil(b.t)+'s'}</span>`).join('');if($('buf').innerHTML!==bh)$('buf').innerHTML=bh;
+  const bh=(S.des?`<span>${DES.find(d=>d[0]===S.des)[1]}: reach Era 6</span>`:'')+(quente>0?`<span class="good">Boiling: ${Math.ceil(quente)}s</span>`:'')+(febre>0?`<span class="good">Tapping Fever x${FEB}: ${Math.ceil(febre)}s</span>`:'')+(ouro>0?`<span class="good">Production x${ORO}: ${Math.ceil(ouro)}s</span>`:'')+(S.gre?`<span class="bad">Strike: -${pg()}%</span>`:'')+(praga?`<span class="bad">${praga.t}${praga.n>1?' '+praga.n+' left.':''} 0:${String(Math.ceil(praga.s)).padStart(2,'0')}</span>`:'')+S.bf.map(b=>`<span class="${b.x>1?'good':'bad'}">${b.n} ${b.x>1?'+':''}${Math.round((b.x-1)*100)}%: ${b.t>99?tempo(b.t):Math.ceil(b.t)+'s'}</span>`).join('');if($('buf').innerHTML!==bh)$('buf').innerHTML=bh;
   const pode=UPS.some(x=>!S.u[x[0]]&&vis(x)&&S.b>=x[3]);cls($('l1'),'dot',pode&&!lj);cls($('tudo'),'off',!pode);cls(document.querySelector('#nav [data-t=loja]'),'dot',aba!=='loja'&&(pode||GEN.some((g,i)=>g[4]<=e&&!S.g[i]&&S.b>=cost(i))));
   cls(document.querySelector('#nav [data-t=mid]'),'dot',aba!=='mid'&&e>=3&&(S.gre||S.ex?.v||S.d<6&&S.b>=dirC()));
-  const sd=ARV.some(([,l])=>l.some((x,i)=>!S.tree[x[0]]&&(!i||S.tree[l[i-1][0]])&&livre()>=x[3]));document.querySelectorAll('[data-t=sem]').forEach(b=>cls(b,'dot',sd));
+  const sd=sementes()>=Math.max(1,S.sem*.5);document.querySelectorAll('[data-t=sem]').forEach(b=>cls(b,'dot',sd));
   GEN.forEach((g,i)=>{const b=document.querySelector(`#loja [data-k="g${i}"]`);if(!b)return;const n=qn(i),c=cost(i,n);cls(b,'off',S.b<c||teto(i)<1);const o=b.querySelector('.p'),t=teto(i)<1?'Challenge limit':'Cost: '+f(c)+(n>1?` (x${n})`:'');if(o.textContent!==t)o.textContent=t});
   {document.querySelectorAll('#ups [data-u]').forEach(b=>cls(b,'off',S.b<UPS.find(x=>x[0]===b.dataset.u)[3]));const y=UPS.find(x=>x[0]===sel);const bt=document.querySelector('#inf .b');if(y&&bt){const q=S.b<y[3],r=ritmo(),t=q&&r>0?f(y[3])+' potatoes, in '+tempo((y[3]-S.b)/r):'Buy for '+f(y[3])+' potatoes';cls(bt,'off',q);if(bt.textContent!==t)bt.textContent=t}}
   GEN.forEach((g,i)=>set('gi'+i,f(cada(i))+'/s, doubles at '+(Math.floor(S.g[i]/25)+1)*25));
   set('e0',F(S.all));set('e1',F(S.clk));
   if(e>=3&&$('hb')){$('hb').style.width=S.hap+'%';$('hb').style.background=S.hap<35?'var(--ket)':'var(--must)';const t=alvo();set('ht',`${Math.round(S.hap)}%, heading to ${Math.round(t)}%. `+(t<25?'Below 25% they go on strike.':'Happy potatoes produce more.'));if($('neg')){set('neg','Give in for '+f(negCusto())+' potatoes');$('neg').disabled=S.b<negCusto()}if(S.d<6)cls(document.querySelector('#mid [data-k=d]'),'off',S.b<dirC())}
   mostraMeta();set('nmi',e>4||S.ex?'Crew':'Mood');
-  if(S.ex&&$('exb')){const x=EXP[S.ex.d],k=1-falta()/x[3];$('exb').style.width=k*100+'%';set('ext','Back in '+tempo(falta())+'.');set('exd',DIARIO[Math.max(0,Math.min(5,Math.floor(k*6)))])}
+  if(S.ex&&$('exb')){const x=EXP[S.ex.d],k=Math.max(0,1-falta()/dur(x));$('exb').style.width=k*100+'%';set('ext','Back in '+tempo(falta())+'.');set('exd',DIARIO[Math.max(0,Math.min(5,Math.floor(k*6)))])}
   tutor()}
 
 /* ---------- AÇÕES ---------- */
 function act(k){
   const o=k[0],r=k.slice(1),i=+k[1];let ok=1,sm='ok';
   if(k==='x'){abre('');return}
-  if(k==='rep'){telaReplantar();return}if(k==='onom'){telaNome();return}if(k==='ocar'){telaCartao();return}if(k==='ocop'){telaCopiar();return}if(k==='ores'){telaRestaurar();return}if(k==='odes'){S.des='';diz('Challenge canceled','The rule is gone. The potatoes pretended not to notice.');build();save();return}if(k==='ozer'){telaApagar();return}
+  if(k==='rep'){telaReplantar();return}if(k==='oarv'){noSel='';longe=0;arvore(1);return}if(k==='ozoo'){longe=!longe;arvore(1);return}if(k==='ofch'){$('asc').className='';return}if(k==='onas'){if(NOS.some(x=>!S.tree[x[0]]&&aberto(x)&&livre()>=x[3]))janela('<h2>Be born now?</h2><p>You still have seeds for more powers. If you leave now, they are kept until your next replant.</p>',[['Choose more',null],['Be born now',nasce,'y']]);else nasce();return}if(o==='n'&&NO[r]){noSel=r;arvore();toca('ok');return}if(k==='onom'){telaNome();return}if(k==='ocar'){telaCartao();return}if(k==='ocop'){telaCopiar();return}if(k==='ores'){telaRestaurar();return}if(k==='odes'){S.des='';diz('Challenge canceled','The rule is gone. The potatoes pretended not to notice.');build();save();return}if(k==='ozer'){telaApagar();return}
   if(k==='erec'){abreMala();return}if(k==='oins'){instala();return}
   if(k==='osav'){vai('sav');return}if(k==='osnd'){S.snd=S.snd?0:1;icoSom();folha();save();return}
   if(k==='neg'){const c=negCusto();if(S.b<c)ok=0;else{S.b-=c;feliz(45);if(S.gre&&S.hap>=40)fimGreve()}}
@@ -813,13 +880,31 @@ function act(k){
   else if(o==='g'){const i=+r,n=qn(i),c=cost(i,n);if(S.b<c||teto(i)<1)ok=0;else{const m=mil(S.g[i]);if(cont[i]<0)cont[i]=Math.min(20,S.g[i]);S.b-=c;S.g[i]+=n;S.cp+=n;sm='compra';if(mil(S.g[i])>m){diz(GEN[i][0]+' doubled',`You own ${S.g[i]}. Each unit is worth double.`);sm='ach'}}}
   else if(o==='B'){let c=0;for(const x of UPS.filter(x=>!S.u[x[0]]&&vis(x)).sort((a,b)=>a[3]-b[3])){if(S.b<x[3])break;S.b-=x[3];S.u[x[0]]=1;S.up++;S.uv++;c++}if(c){sm='melhora';diz('Shopping done',c>1?c+' upgrades in one go.':'One new upgrade.')}else ok=0}
   else if(o==='u'){const x=UPS.find(x=>x[0]===r);if(!x||S.u[r]||!vis(x)||S.b<x[3])ok=0;else{S.b-=x[3];S.u[r]=1;S.up++;S.uv++;sm='melhora';diz(x[1],x[7]||x[2])}}
-  else if(o==='t'){for(const[,l]of ARV)l.forEach((x,j)=>{if(x[0]!==r)return;if(S.tree[r]||j&&!S.tree[l[j-1][0]]||livre()<x[3])ok=0;else{S.gas+=x[3];S.tree[r]=1;sm='era';diz(x[1],'The roots remember. Now you do too.')}})}
+  else if(o==='t'){const x=NO[r];if(!S.asc||!x||S.tree[r]||!aberto(x)||livre()<x[3])ok=0;else{S.gas+=x[3];S.tree[r]=1;sm='era'}if(ok){toca(sm);arvore();save()}return}
   toca(ok?sm:'nao');if(!ok)return;build();save();
   if(o==='g'||o==='u')document.querySelector(o==='g'?`#loja [data-k="${k}"]`:'#inf')?.classList.add('pop');
   if(o==='g'){const l=document.querySelector(`.lt[data-l="${r}"]`),n=$('vit');if(l&&(l.offsetTop<n.scrollTop||l.offsetTop+100>n.scrollTop+n.clientHeight))n.scrollTo({top:l.offsetTop,behavior:calm?'auto':'smooth'})}}
 function limpa(){susto=perto=chega=0;combo=quente=frio=0;chamaG=0;cont.fill(-1);nasc.forEach(a=>a.length=0);mostra=-1;ouro=febre=0;praga=null;$('evs').innerHTML=$('voo').innerHTML='';proxR=45;proxP=80;proxD=70;fechaDec(1);$('vit').dataset.k=''}
-function comeca(){if(tem('r1')){S.g[0]=S.g[1]=10}if(tem('r2'))S.b=5e3;if(tem('r3'))S.u={luva:1,dedo:1,primo:1}}
-function replantar(ds=''){const n=sementes();if(!n)return;const o=S;S=novo();for(const k of FICA)S[k]=o[k];S.sem+=n;S.res++;S.des=ds;limpa();comeca();cena();fl='sem';folha();abre('fol');build();toca('era');diz('Replanted',LEMB[(S.res-1)%LEMB.length]);if(ds){const d=DES.find(d=>d[0]===ds);diz(d[1],d[2]+' Reach Era 6 to win.')}save()}
+function comeca(){if(tem('r1')){S.g[0]=S.g[1]=10}if(tem('r5'))S.g[2]=5;if(tem('r6'))S.g[3]=5;S.b=tem('r7')*3e5+tem('r2')*5e3;if(tem('r3'))S.u={luva:1,dedo:1,primo:1};if(tem('r8'))GEN.forEach((g,i)=>S.u['g'+i+'a']=1)}
+function replantar(ds=''){const n=sementes();if(!n)return;const o=S;S=novo();for(const k of FICA)S[k]=o[k];S.sem+=n;S.res++;S.des=ds;S.asc=1;limpa();cena();abre('');build();toca('era');save();arvore()}
+/* a vida nova só começa quando a pessoa sai da tela da árvore */
+function nasce(){if(!S.asc)return;S.asc=0;comeca();lt=Date.now();$('asc').className='';cena();build();toca('era');diz('Replanted',LEMB[(S.res-1)%LEMB.length]);if(S.des){const d=DES.find(d=>d[0]===S.des);diz(d[1],d[2]+' Reach Era 6 to win.')}save()}
+
+/* ---------- TELA DA ÁRVORE ---------- */
+let noSel='',longe=0;const icoNo=i=>typeof i==='number'?icoA(ACH[i]):img(ARTE[i]);
+function arvore(foco){const e=$('asc'),m0=$('mapa'),sx=m0?.scrollLeft,sy=m0?.scrollTop,U=78,B=52,C=6,L=(C*2+1)*U,z=longe?Math.min(1,Math.min(innerWidth-8,900)/L,(innerHeight-250)/L):1,px=v=>(v+C)*U+U/2,lv=livre();
+  const est=x=>S.tree[x[0]]?'fe':aberto(x)?lv>=x[3]?'ok':'qs':'tr0';
+  const fio=NOS.flatMap(x=>(x[7].length?x[7]:['']).map(k=>{const p=NO[k]||[,,,,,0,0],a=!k||S.tree[k],b=S.tree[x[0]];return `<path class="${a&&b?'l2':a?'l1':''}" d="M${px(p[5])} ${px(p[6])}L${px(x[5])} ${px(x[6])}"/>`})).sort((a,b)=>a.length-b.length).join('');
+  const x=NO[noSel],s1=x&&est(x);
+  e.className='on';e.innerHTML=`<header><h2>Seed Tree</h2><b>Free seeds: ${lv}</b><button class="b" data-k="ozoo">${longe?'Zoom in':'See it all'}</button></header>
+  <div id="mapa"><div style="width:${L*z}px;height:${L*z}px"><div id="chao" style="width:${L}px;height:${L}px;transform:scale(${z})"><svg width="${L}" height="${L}">${fio}</svg><i class="raiz" style="left:${px(0)}px;top:${px(0)}px">${MI24.muda}</i>${NOS.map(n=>`<button class="nd ${est(n)} ${n[0]===noSel?'on':''}" data-k="n${n[0]}" style="left:${px(n[5])}px;top:${px(n[6])}px" aria-label="${n[1]}">${icoNo(n[4])}${S.tree[n[0]]?'':`<em>${n[3]}</em>`}</button>`).join('')}</div></div></div>
+  <footer>${x?`<div class="fi"><h3>${x[1]}</h3><p>${x[2]}</p></div>${s1==='fe'?'<p class="ce">Yours forever.</p>':s1==='tr0'?`<p class="ce">Get this first: ${x[7].map(k=>NO[k][1]).join(' or ')}.</p>`:S.asc?`<button class="b y" data-k="t${x[0]}" ${s1==='ok'?'':'disabled'}>${s1==='ok'?`Get it for ${x[3]} seeds`:`Costs ${x[3]} seeds`}</button>`:`<p class="ce">Costs ${x[3]} seeds. You choose powers when you replant.</p>`}`:`<p class="ce">${S.asc?'Choose your powers for the next life. They are yours forever. Leftover seeds are kept.':'Look around and plan ahead. You choose powers when you replant.'}</p>`}
+  <button class="b ${S.asc&&s1!=='ok'?'y':''}" data-k="${S.asc?'onas':'ofch'}">${S.asc?'Be born again':'Back to the farm'}</button></footer>`;
+  const m=$('mapa');if(m0&&!foco){m.scrollLeft=sx;m.scrollTop=sy}else{m.scrollLeft=(L*z-m.clientWidth)/2;m.scrollTop=(L*z-m.clientHeight)/2}}
+{/* no computador, dá para arrastar o mapa com o mouse */let a=null,mexeu=0;const e=$('asc');
+e.addEventListener('pointerdown',v=>{const m=v.target.closest('#mapa');mexeu=0;a=m&&v.pointerType==='mouse'?[m,v.clientX,v.clientY,m.scrollLeft,m.scrollTop]:null});
+addEventListener('pointermove',v=>{if(!a)return;const x=v.clientX-a[1],y=v.clientY-a[2];if(Math.abs(x)+Math.abs(y)>5)mexeu=1;a[0].scrollLeft=a[3]-x;a[0].scrollTop=a[4]-y});addEventListener('pointerup',()=>a=null);
+e.onclick=v=>{const b=v.target.closest('[data-k]');if(b&&!mexeu)act(b.dataset.k)}}
 
 /* ---------- JANELAS ---------- */
 let acoes=[];function janela(h,bt){acoes=bt.map(b=>b[1]);const d=$('dlg');d.innerHTML=h+`<div class="row">${bt.map((b,i)=>`<button class="b ${b[2]||''}" data-e="${i}">${b[0]}</button>`).join('')}</div>`;if(!d.open)d.showModal()}
@@ -837,15 +922,16 @@ const DIARIO=['Everyone\'s aboard. One forgot her coat.','"Are we there yet?", a
 const RELIQ=EXP.flatMap(e=>e[7]),nMu=()=>Object.keys(S.mu).length;
 const tempo=s=>{const m=Math.ceil(s/60);return m<2?'1 min':m<60?m+' min':m<2880?Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':''):Math.floor(m/1440)+' days'};
 const falta=()=>Math.max(0,(S.ex.f-Date.now())/1000);
-function parte(i){const e=EXP[i];if(S.ex||!e||e[4]>S.era)return 0;const novas=[0,1,2].filter(j=>!S.mu[e[7][j][0]]);S.ex={d:i,i:novas.length&&R()<.8?pick(novas):R()*3|0,f:Date.now()+e[3]*1000,v:0};diz('Safe travels',DIARIO[0]);return 1}
+const dur=e=>e[3]*(tem('e1')?.7:1);
+function parte(i){const e=EXP[i];if(S.ex||!e||e[4]>S.era)return 0;const novas=[0,1,2].filter(j=>!S.mu[e[7][j][0]]);S.ex={d:i,i:novas.length&&(tem('e3')||R()<.8)?pick(novas):R()*3|0,f:Date.now()+dur(e)*1000,v:0};diz('Safe travels',DIARIO[0]);return 1}
 function volta(){if(S.ex&&!S.ex.v&&!falta()){S.ex.v=1;diz('They\'re back','The expedition returned and brought something. Check Crew.');toca('era');build();save()}}
 function boxExp(){if(S.era<5&&!S.ex)return'';let h='<div class="bx" id="exp"><div class="ma">'+img(ARTE.mala)+'<h2>Expeditions</h2></div>';
   if(S.ex){const e=EXP[S.ex.d];h+=S.ex.v||!falta()?`<p>Back from: ${e[1]}. Something is moving in the suitcase.</p><button class="b y" data-k="erec">Open the suitcase</button>`:`<p><b>${e[1]}</b></p><span class="g"><i id="exb"></i></span><p id="ext"></p><p id="exd"></p>`}
-  else h+=`<p>Send a crew and come back later. Time passes even with the game closed.</p>`+EXP.map((e,i)=>e[4]<=S.era?card('e'+i,e[1],e[2],tempo(e[3])):e[4]===S.era+1?`<div class="c off"><h3>???</h3><span class="p">Era ${e[4]+1}</span></div>`:'').join('');
-  return h+`<h2>Museum: ${nMu()} of ${RELIQ.length}</h2><p>Each piece gives +2% production forever.</p><div id="mus">${RELIQ.map(r=>`<span class="${S.mu[r[0]]?'':'sb'}" ${S.mu[r[0]]?`title="${r[1]}"`:''}>${RI[r[0]]}</span>`).join('')}</div></div>`}
-function abreMala(){if(!S.ex||falta())return;const x=S.ex,e=EXP[x.d],r=e[7][x.i],g=segs(e[3]*e[5]),tem1=S.mu[r[0]];
-  janela(`${RI[r[0]]}<h2>${r[1]}</h2><p class="ce">${r[2]}</p><div id="dsl">${[['v','Sell it','Earns '+f(g)+' potatoes now.'],['d','Put it to work',`Double production for ${tempo(e[6])}, while the game is open.`],tem1?null:['g','Send it to the museum','+2% production forever.']].filter(Boolean).map(o=>`<button class="op" data-m="${o[0]}"><span>${o[1]}<small>${o[2]}</small></span></button>`).join('')}</div>${tem1?'<p class="ce">The museum already has one. They hate each other.</p>':''}`,[['Decide later',null]]);
-  acoes.mala=o=>{if(S.ex!==x)return;S.ex=null;if(o==='v'){add(g);diz('Sold','It earned '+f(g)+' potatoes. The buyer asked no questions.')}else if(o==='d'){efeito('Discovery',2,e[6]);diz('In the field',r[1]+' now works for you.')}else{S.mu[r[0]]=1;diz('New museum piece',r[1]+'. Please don\'t touch. It doesn\'t like it either.')}toca('ach');build();save()}}
+  else h+=`<p>Send a crew and come back later. Time passes even with the game closed.</p>`+EXP.map((e,i)=>e[4]<=S.era?card('e'+i,e[1],e[2],tempo(dur(e))):e[4]===S.era+1?`<div class="c off"><h3>???</h3><span class="p">Era ${e[4]+1}</span></div>`:'').join('');
+  return h+`<h2>Museum: ${nMu()} of ${RELIQ.length}</h2><p>Each piece gives +${2+tem('p10')}% production forever.</p><div id="mus">${RELIQ.map(r=>`<span class="${S.mu[r[0]]?'':'sb'}" ${S.mu[r[0]]?`title="${r[1]}"`:''}>${RI[r[0]]}</span>`).join('')}</div></div>`}
+function abreMala(){if(!S.ex||falta())return;const x=S.ex,e=EXP[x.d],r=e[7][x.i],g=segs(e[3]*e[5]*(1+tem('e2'))),tem1=S.mu[r[0]];
+  janela(`${RI[r[0]]}<h2>${r[1]}</h2><p class="ce">${r[2]}</p><div id="dsl">${[['v','Sell it','Earns '+f(g)+' potatoes now.'],['d','Put it to work',`Double production for ${tempo(e[6]*(1+tem('e4')))}, while the game is open.`],tem1?null:['g','Send it to the museum',`+${2+tem('p10')}% production forever.`]].filter(Boolean).map(o=>`<button class="op" data-m="${o[0]}"><span>${o[1]}<small>${o[2]}</small></span></button>`).join('')}</div>${tem1?'<p class="ce">The museum already has one. They hate each other.</p>':''}`,[['Decide later',null]]);
+  acoes.mala=o=>{if(S.ex!==x)return;S.ex=null;if(o==='v'){add(g);diz('Sold','It earned '+f(g)+' potatoes. The buyer asked no questions.')}else if(o==='d'){efeito('Discovery',2,e[6]*(1+tem('e4')));diz('In the field',r[1]+' now works for you.')}else{S.mu[r[0]]=1;diz('New museum piece',r[1]+'. Please don\'t touch. It doesn\'t like it either.')}toca('ach');build();save()}}
 $('dlg').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b&&acoes.mala){const a=acoes.mala;$('dlg').close();a(b.dataset.m)}});
 /* peças do museu, em 24 por 24 */
 const R24={m0:A=>{A.p([[6,7],[18,7],[22,20],[19,23],[5,23],[2,20]],CR[1]);A.p([[6,7],[10,7],[7,23],[5,23],[2,20]],CR[0]);A.r(6,5,12,3,VM[1]);A.e(12,16,4,4,AM[1])},
@@ -865,7 +951,7 @@ const RI={};for(const k in R24)RI[k]=img(px(24,24,R24[k]));
 function aviso(a){const q=$('avs'),b=document.createElement('button');b.className='av r'+a[4];b.innerHTML=icoA(a)+`<span><small>${RAR1[a[4]]?'New '+RAR1[a[4]]+' achievement':'New achievement'}</small><b>${esc(a[1])}</b><small>${esc(a[2])}</small></span><i>×</i>`;q.append(b);while(q.children.length>(cel()?2:4))q.firstChild.remove();
   const sai=()=>{b.classList.add('some');setTimeout(()=>b.remove(),260)};b.onclick=sai;setTimeout(sai,(a[4]>1?9000:cel()?4000:6500))}
 /* ---------- PRÓXIMA META: o que comprar e em quanto tempo ---------- */
-const ritmo=()=>ren()*humor()*(S.gre||S.des==='greve'?.5:1);
+const ritmo=()=>ren()*humor()*(S.des==='greve'?.5:S.gre?1-pg()/100:1);
 function proxima(){const l=UPS.filter(x=>!S.u[x[0]]&&vis(x)).map(x=>[x[3],x[1],'u',x[0]]);GEN.forEach((g,i)=>{if(g[4]<=S.era&&!S.g[i])l.push([cost(i),g[0],'g',i])});if(S.era>=3&&S.d<6)l.push([dirC(),DIR[S.d][0],'d']);
   const ja=l.filter(x=>x[0]<=S.b).sort((a,b)=>b[0]-a[0])[0];return ja||l.sort((a,b)=>a[0]-b[0])[0]||null}
 let metaT=-1e9,metaX=null;
@@ -929,14 +1015,14 @@ function final(){save();toca('era');abre('');const o=$('fim');o.innerHTML='<canv
 /* ---------- DESAFIOS ---------- */
 let escolha='';
 function telaReplantar(){const n=sementes();if(!n)return;escolha='';
-  janela(`<h2>Replant</h2><p>You lose ${F(S.b)} potatoes, your generators, upgrades and rights.</p><p class="ga">You gain ${n} ${n>1?'Ancestral Seeds':'Ancestral Seed'} (+${n}% production forever).</p><h3>What will the next life be like?</h3><div id="dsl">${[['','Normal life','No rules at all.'],...DES].map(d=>`<button class="op ${d[0]?'':'on'}" data-d="${d[0]}">${d[0]?tipoImg(d[3],!S.dv[d[0]]):MI24.muda}<span>${d[1]}<small>${d[2]}${d[0]?S.dv[d[0]]?' Already won.':' Reward: '+TIPOS[d[3]].n.toLowerCase()+' potato.':''}</small></span></button>`).join('')}</div><p>To win a challenge, reach Era 6.</p>`,[['Not yet',null],['Replant',()=>replantar(escolha),'y']])}
+  janela(`<h2>Replant</h2><p>You lose ${F(S.b)} potatoes, your generators, upgrades and rights.</p><p class="ga">You gain ${n} ${n>1?'Ancestral Seeds':'Ancestral Seed'} (+${Math.max(1,Math.round(bsem(S.sem+n)-bsem(S.sem)))}% production forever).</p><h3>What will the next life be like?</h3><div id="dsl">${[['','Normal life','No rules at all.'],...DES].map(d=>`<button class="op ${d[0]?'':'on'}" data-d="${d[0]}">${d[0]?tipoImg(d[3],!S.dv[d[0]]):MI24.muda}<span>${d[1]}<small>${d[2]}${d[0]?S.dv[d[0]]?' Already won.':' Reward: '+TIPOS[d[3]].n.toLowerCase()+' potato.':''}</small></span></button>`).join('')}</div><p>To win a challenge, reach Era 6.</p>`,[['Not yet',null],['Replant',()=>replantar(escolha),'y']])}
 $('dlg').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){escolha=b.dataset.d;document.querySelectorAll('#dsl .op').forEach(o=>cls(o,'on',o===b));toca('ok')}});
 function vence(){S.dt=S.dt?Math.min(S.dt,S.t):S.t;const d=DES.find(d=>d[0]===S.des),novo1=!S.dv[d[0]];S.des='';S.dv[d[0]]=1;if(!started)return;toca('era');manchete('Impossible: farm wins the "'+d[1]+'" challenge. Potatoes demand a rematch.');
   if(novo1)setTimeout(()=>{if(!$('dlg').open&&!$('fim').className)janela(`${tipoImg(d[3])}<h2>Challenge won</h2><p>"${d[1]}" is behind you and the rule is gone. You unlocked the ${TIPOS[d[3]].n.toLowerCase()} potato: ${TIPOS[d[3]].b.toLowerCase()}</p>`,[['Later',null],['Use it now',()=>act('p'+d[3]),'y']])},3600);else diz('Challenge won',d[1]+'. Again. Show-off.')}
 const tipoImg=(i,som)=>img(grande(0,2,0,i)).replace('class="px"',`class="px ${som?'sb':''}"`);
 /* ---------- VOLTA AO JOGO ---------- */
 const ABS=[['The potato rolled two feet. Nobody saw it. Everybody\'s talking.','A worm asked for directions and left.'],['The tractor tried to escape. It lacked fuel and courage.','The neighbors held a meeting about you. There was cake.'],['The factory ran by itself and asked us not to tell.','Someone left the chimney on. It was the chimney.'],['The potatoes switched places. You\'ll never know which ones.','Laughter was heard in the soil. It was muffled.'],['They founded another union, to keep an eye on the first.','There was a wedding at the Church of the Holy Spud. The bride was you, in a photo.'],['The president spoke for nine hours. The audience sprouted.','Your advisor position was abolished and recreated three times.'],['Mars called collect.','A potato rocket came back with one extra on board.'],['The universe browned a little on the left side.','You were gone for minutes. For them, it was eras.']];
-function ausente(s){if(s<30)return;const n=ren()*humor()*Math.min(s,tem('p2')?86400:28800+efs().of)*(tem('p2')?1:.5);if(n<1)return;add(n);S.t+=s;
+function ausente(s){if(s<30||S.asc)return;const n=ren()*humor()*Math.min(s,(tem('p2')?86400:28800+efs().of)+86400*tem('p5'))*(tem('p2')?1:.5);if(n<1)return;add(n);S.t+=s;
   if(s<300||$('dlg').open||$('fim').className){diz('While you weren\'t looking','The potatoes made '+f(n)+' on their own.');return}
   const m=Math.floor(s/60),h=Math.floor(m/60);janela(`${batata(S.era)}<h2>While you were away</h2><p class="ce">${h>47?Math.floor(h/24)+' days':h?h+' h '+m%60+' min':m+' min'} went by and the potatoes made</p><p class="gr">+${F(n)}</p><p class="ce">Breaking news: ${pick(ABS[S.era])}</p>`,[['Harvest','','y']])}
 /* ---------- BACKUP ---------- */
@@ -945,7 +1031,7 @@ function telaCopiar(){const c=codigo();janela('<h2>Backup code</h2><p>Keep this 
 /* confere campo por campo: código torto não entra no jogo */
 function limpo(o){if(!o||typeof o!=='object'||o.v!==1||!Array.isArray(o.g)||o.g.length<10||o.g.length>GEN.length)return null;const n=novo(),N=v=>typeof v==='number'&&isFinite(v)&&v>=0;if(!o.g.every(N))return null;
   for(const k in n){if(!(k in o))continue;const a=n[k],b=o[k];if(typeof a==='number'){if(!N(b))return null;n[k]=b}else if(k==='g')n.g=n.g.map((_,i)=>Math.floor(b[i]||0));else if(k==='ex'){if(b&&N(b.f)&&EXP[b.d]&&[0,1,2].includes(b.i))n.ex={d:b.d,i:b.i,f:Math.min(b.f,Date.now()+EXP[b.d][3]*1000),v:0}}else if(k==='ud')n.ud=String(b).slice(0,10);else if(k==='nome')n.nome=String(b).slice(0,24)||n.nome;else if(k==='des')n.des=DES.some(d=>d[0]===b)?b:'';
-    else if(['u','tree','a','rv','dv','mu'].includes(k)&&b&&typeof b==='object'){const V=k==='u'?UPS.map(x=>x[0]):k==='tree'?ARV.flatMap(x=>x[1].map(y=>y[0])):k==='a'?ACH.map(x=>x[0]):k==='dv'?DES.map(x=>x[0]):k==='mu'?RELIQ.map(x=>x[0]):APARECE.map(x=>x[0]);n[k]={};for(const q of V)if(b[q])n[k][q]=1}}
+    else if(['u','tree','a','rv','dv','mu'].includes(k)&&b&&typeof b==='object'){const V=k==='u'?UPS.map(x=>x[0]):k==='tree'?NOS.map(x=>x[0]):k==='a'?ACH.map(x=>x[0]):k==='dv'?DES.map(x=>x[0]):k==='mu'?RELIQ.map(x=>x[0]):APARECE.map(x=>x[0]);n[k]={};for(const q of V)if(b[q])n[k][q]=1}}
   n.era=Math.min(7,Math.floor(n.era));n.d=Math.min(6,Math.floor(n.d));n.hap=Math.min(100,n.hap);if(!temTipo(n.tp,n))n.tp=0;n.last=Date.now();n.mg=N(o.mg)?o.mg:0;migra(n);return n}
 function telaRestaurar(){janela('<h2>Restore game</h2><p>Paste your backup code. The current game on this device will be replaced.</p><textarea id="cb1" aria-label="Backup code" placeholder="BATATA1..."></textarea><p id="cb2"></p>',[['Cancel',null],['Restore',()=>{let n=null;try{const t=$('cb1').value.replace(/\s/g,'');if(t.startsWith('BATATA1.'))n=limpo(JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.slice(8)),c=>c.charCodeAt(0)))))}catch{}if(!n){set('cb2','That code doesn\'t work. Check that you copied all of it, starting at BATATA1.');toca('nao');return false}S=n;limpa();cena();abre('');build();icoSom();save();diz('Game restored','The potatoes had a safe trip.');recado();toca('era')},'y']])}
 
@@ -973,20 +1059,22 @@ function decide(d){D=d;d.s=d.s||70;d.ab=Date.now();$('dec').innerHTML=`<header>$
 function fechaDec(g){if(D&&(!g||D.g||g===1)){D=null;cls($('dec'),'on',0)}}
 $('dec').onclick=e=>{const b=e.target.closest('[data-o]');if(!b||!D||Date.now()-D.ab<450)return;responde(+b.dataset.o)};
 function responde(i){const d=D,o=d.o[i],c=o[1]?o[4]:0;if(S.b<c){toca('nao');return}S.b-=c;if(!d.g)S.dc++;D=null;cls($('dec'),'on',0);o[2]();if(o[3]){manchete(o[3]);diz('Breaking news',o[3])}toca('ok');if(S.gre&&S.hap>=40)fimGreve();build();save()}
-function greve(){fechaDec();decide({g:1,s:1e9,i:MI24.sind,t:'General potato strike',x:pick(GRE),e:'Production: -50% until settled',o:[['Give in',45,()=>feliz(45),'Deal reached. Potatoes return, mash under review.'],['Ignore',0,()=>{S.ig++;feliz(-3);proxD=100},'Owner ignores strike. Picket signs get bigger.']]});diz('Strike','I warned you. Not in those words, but I did.')}
+function greve(){fechaDec();decide({g:1,s:1e9,i:MI24.sind,t:'General potato strike',x:pick(GRE),e:`Production: -${pg()}% until settled`,o:[['Give in',45,()=>feliz(45),'Deal reached. Potatoes return, mash under review.'],['Ignore',0,()=>{S.ig++;feliz(-3);proxD=100},'Owner ignores strike. Picket signs get bigger.']]});diz('Strike','I warned you. Not in those words, but I did.')}
 function novaDecisao(){if(S.gre){greve();return}const p=S.era>=5&&R()<.55,x=pick(p?PRE:SIN);decide({i:p?MI24.pres:MI24.sind,t:p?'President Potato':'Potato Union',x:x[0],o:x[1].map(a=>[...a])})}
 function decRelogio(d){if(!D)return;D.s-=d;document.querySelectorAll('#dec [data-o]').forEach((b,i)=>{const o=D.o[i];b.disabled=!!(o[1]&&S.b<o[4])});if(D.s<0)responde(D.o.length-1)}
 
 /* ---------- MISSÕES ---------- */
 const hoje=()=>{const d=new Date;return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
 function missoes(){const h=hoje();if(S.mi?.d===h)return;let s=[...h].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7);const p=MIS.filter(m=>m[3]<=Math.max(S.era,S.res?3:0)),k=[];while(k.length<3){s=Math.abs(s*1103515245+12345|0);k.push(p.splice(s%p.length,1)[0][0])}S.mi={d:h,k,b:Object.fromEntries(k.map(x=>[x,S[x]])),f:{}}}
-function vemissoes(){missoes();if(S.ud!==hoje()){S.ud=hoje();S.nd++}for(const k of S.mi.k){const m=MIS.find(x=>x[0]===k);if(!S.mi.f[k]&&S[k]-S.mi.b[k]>=m[2]){S.mi.f[k]=1;const n=Math.max(200,ren()*180);add(n);diz('Mission done',m[1]+'. Reward: '+f(n)+' potatoes.');toca('ach');if(S.mi.k.every(x=>S.mi.f[x])){S.md++;S.sem+=3;diz('Full day','You earned 3 Ancestral Seeds.')}if(aba==='fol')folha()}}}
+function vemissoes(){missoes();if(S.ud!==hoje()){S.ud=hoje();S.nd++}for(const k of S.mi.k){const m=MIS.find(x=>x[0]===k);if(!S.mi.f[k]&&S[k]-S.mi.b[k]>=m[2]){S.mi.f[k]=1;const n=Math.max(200,ren()*180);add(n);diz('Mission done',m[1]+'. Reward: '+f(n)+' potatoes.');toca('ach');if(S.mi.k.every(x=>S.mi.f[x])){S.md++;S.sem+=3+2*tem('e5');diz('Full day',`You earned ${3+2*tem('e5')} Ancestral Seeds.`)}if(aba==='fol')folha()}}}
 
 /* ---------- RARAS E PRAGAS ---------- */
 function rara(){const k=pick(['our','our','cel','doce']),nm={our:'Golden potato',cel:'Celebrity potato',doce:'Undercover sweet potato'}[k],id=S.res,b=document.createElement('button');b.className='tr';b.style.top=22+R()*34+'%';b.setAttribute('aria-label',nm);b.innerHTML=EV[k];$('voo').append(b);toca('rara');
   if(calm)b.style.left='40%';const t=setTimeout(()=>b.remove(),(10+efs().rt)*1000);b.style.setProperty('--tr',10+efs().rt+'s');
   b.onpointerdown=b.onclick=()=>{if(!b.isConnected)return;b.remove();clearTimeout(t);if(id!==S.res)return;S.raras++;toca('ach');const p=Math.max(pps(),1);
-    if(k==='our'&&S.des!=='dedo'&&R()<.35){febre=10+efs().ro*.2;diz('Tapping Fever',`Every tap is worth ${FEB} times more for ${Math.round(febre)} seconds!`)}else if(k==='our'){ouro=(tem('s2')?60:30)+efs().ro;diz('Golden potato',`Production x7 for ${ouro} seconds!`)}
+    if(k==='our'){const nf=S.des==='dedo',dois=!nf&&tem('s11')&&R()<.2,fb=!nf&&(dois||R()<.35+efs().fc);
+      if(fb)febre=10+efs().ro*.2+efs().fd;if(!fb||dois)ouro=(tem('s2')?60:30)+efs().ro;
+      if(dois)diz('Double Gold','Tapping Fever and bigger production at the same time. Run!');else if(fb)diz('Tapping Fever',`Every tap is worth ${FEB} times more for ${Math.round(febre)} seconds!`);else diz('Golden potato',`Production x${ORO} for ${ouro} seconds!`)}
     if(k==='cel'){const m=Math.max(50,p*60)*efs().rx;add(m);diz('Celebrity potato','She did a sponsored post for you. It earned '+f(m)+' potatoes.')}
     if(k==='doce'){const n=Math.max(80,p*75)*efs().rx;add(n);diz('Undercover agent exposed','She confessed and handed over '+f(n)+' potatoes.')}
     falou=0;if(tem('s4')&&R()<.3)setTimeout(rara,1500)}}
@@ -1029,7 +1117,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&aba)abre('')});
 let started=0,lt=0,ls=0;
 function save(){S.last=Date.now();try{localStorage.setItem('batata-clicker',JSON.stringify(S))}catch{}}
 function calor(d){if(quente>0)quente=Math.max(0,quente-d);else if(frio>0){frio=Math.max(0,frio-d);if(!frio)diz('Cooled down','You can boil the potato again.')}else if(performance.now()-ultT>900)combo=Math.max(0,combo-d*.1)}
-function loop(){const n=Date.now(),d=(n-lt)/1000;lt=n;if(d>30){ausente(d);step(.1)}else step(Math.min(d,30));
+function loop(){const n=Date.now(),d=(n-lt)/1000;lt=n;if(S.asc)return;if(d>30){ausente(d);step(.1)}else step(Math.min(d,30));
   calor(d);if(!document.hidden&&d<5)ocioso+=d;if(d<5)sustos(d);
   if(!document.hidden&&d<5){const livreJ=!D&&!praga&&!$('dlg').open&&!emCena&&!$('fim').className;proxR-=d;if(!S.gre)proxP-=d;if(S.era>=3&&!D)proxD-=d;
     if(chamaG&&livreJ){chamaG=0;if(S.gre)greve()}else if(livreJ){
@@ -1042,10 +1130,10 @@ function start(){
   let o=null;try{o=JSON.parse(localStorage.getItem('batata-clicker'))}catch{}
   if(o?.v===1){S=Object.assign(novo(),{mg:0},o);while(S.g.length<GEN.length)S.g.push(0);if(S.m)S.b+=S.m;delete S.m;delete S.rs;for(const k of['dem','fm','pure','vd','auto'])delete S[k];if(S.era<3)delete S.rv.mid;if(S.mi?.k.includes('vd'))S.mi=null;migra(S);if(!temTipo(S.tp))S.tp=0;if(o.uv==null){S.uv=S.gv=1;S.cv=1e6}/* vida começada antes destas conquistas não conta para as de vida limpa */if(S.all>2000){S.tut=9;S.rv={loja:1,lav:1,mel:1,...S.rv}}}
   if(!S.mus)S.snd=0;menu();cena();build();started=1;recado();missoes();if(o?.v)ausente((Date.now()-S.last)/1000);
-  lt=Date.now();roda();setInterval(loop,100);
+  lt=Date.now();roda();setInterval(loop,100);if(S.asc)arvore(1);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)save()})}
 /* para testar no console: batata.S.b=1e9, batata.passa(60), batata.rara(), batata.novaPraga(), batata.novaDecisao(), batata.greve() */
-window.batata={parte,abreMala,volta,EXP,proxima,tempo,cartao,quadroCena,escreve,final,cenaEra,ausente,codigo,limpo,TIPOS,DES,quente:()=>quente,efs,UI,ACH,get frio(){return frio},set frio(v){frio=v},get S(){return S},passa:s=>{for(let i=0;i<s;i++)step(1);draw()},act,vai,cost,pps,clique,alvo,sementes,vis,gu,ERAS,GEN,UPS,DIR,ARV,rara,novaPraga,novaDecisao,greve,responde,cena,build,palco,lavoura,get D(){return D}};
+window.batata={parte,abreMala,volta,EXP,proxima,tempo,cartao,quadroCena,escreve,final,cenaEra,ausente,codigo,limpo,TIPOS,DES,quente:()=>quente,efs,UI,ACH,get frio(){return frio},set frio(v){frio=v},get S(){return S},passa:s=>{for(let i=0;i<s;i++)step(1);draw()},act,vai,cost,pps,clique,alvo,sementes,vis,gu,ERAS,GEN,UPS,DIR,NOS,rara,novaPraga,novaDecisao,greve,responde,cena,build,palco,lavoura,get D(){return D}};
 start();
 }</script>
 </body></html>

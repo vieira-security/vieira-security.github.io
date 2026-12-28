@@ -129,7 +129,6 @@ dl{display:grid;grid-template-columns:auto auto;gap:5px 10px;margin:0}dt{color:v
 #inf{background:#fff3dc;padding:11px 13px;display:grid;gap:6px}#inf q{color:#7a5634;quotes:'"' '"';font-size:19px}#inf .b.off{background:#d8c4a0;color:#8a2413}
 #fol{position:fixed;z-index:8;left:50%;top:50%;transform:translate(-50%,-50%);width:min(620px,94vw);max-height:86%;background:#2e1910;padding:14px;display:none;gap:9px;align-content:start;box-shadow:0 0 0 4px var(--must),0 0 0 100vmax #000a}
 #fol.on{display:grid}#fol .x,#loja .x{display:block}#loja .x{display:none;color:#fff}#fol>h2{color:var(--must);padding-right:44px}#fol>p{color:var(--dim)}
-.arv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.arv h3{color:var(--must);grid-column:1/-1;margin-top:6px}
 .no{padding:9px 10px;text-align:left;background:#472a1b;display:grid;gap:3px;align-content:start;min-height:92px}.no p{font-size:18px;color:var(--dim)}.no b{color:var(--must)}
 .no.ok{background:#7a4a24;box-shadow:inset 0 0 0 3px var(--must)}.no.fe{background:#3a4a20}.no.fe b{color:#c4ec8a}.no.tr0{opacity:.62}
 #nar{grid-area:r;background:#1b0e09;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:11px;padding:0 12px 0 8px;overflow:hidden}
@@ -205,6 +204,14 @@ dialog textarea{width:100%;height:110px;margin:10px 0 4px;padding:8px;font:16px/
 #loja .i{grid-template-columns:52px minmax(0,1fr) auto}#loja .i .tem{display:none}.i .nq{font-size:42px;line-height:1;opacity:.5;padding-right:4px}.i h3{font-size:24px;line-height:1.05}
 #ups{max-height:145px;overflow-y:auto;transition:max-height .2s;padding:4px 8px 8px}#ups:hover{max-height:290px}#ups button{height:60px}#inf{min-height:0;margin-bottom:4px;grid-template-columns:minmax(0,1fr)}#loja .sub{padding:8px 14px 2px;font-size:21px;color:var(--dim)}}
 @media(max-width:759px){.i .nq{display:none}}@media(min-width:760px) and (max-width:1350px){#en i{display:none}}@media(min-width:760px) and (max-width:1150px){#et{display:none}#mn button{width:40px}#bar{gap:8px;padding-left:12px}.i h3{font-size:21px}.i .nq{font-size:32px}}@media(min-width:760px){#loja>h2:first-of-type{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:4px}#loja>h2 small{font-size:18px;color:var(--dim)}#tudo{min-height:38px;margin-bottom:4px}#inf{padding:9px 12px}}
+#asc{display:none;position:fixed;inset:0;z-index:12;background:#1c100a;grid-template-rows:auto minmax(0,1fr) auto;color:var(--ink)}#asc.on{display:grid}
+#asc header{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:10px 12px;background:#2a1a13}#asc header h2{flex:1 1 auto}#asc header b{color:var(--must);font-size:22px}#asc header .b{padding:4px 14px;min-height:40px}
+#mapa{display:grid;overflow:auto;overscroll-behavior:contain;background:radial-gradient(circle at 50% 50%,#4a2f1e,#24140c 70%);cursor:grab;scrollbar-width:none}#mapa::-webkit-scrollbar{display:none}#mapa>div{margin:auto;position:relative;overflow:hidden}#chao{position:relative;transform-origin:0 0}
+#chao svg{position:absolute;inset:0}#chao path{stroke:#1a0e08;stroke-width:8;stroke-linecap:round}#chao .l1{stroke:#8a5a34}#chao .l2{stroke:var(--must)}
+.nd,.raiz{position:absolute;width:56px;height:56px;margin:-28px;border-radius:16px;display:grid;place-items:center;background:#3b271c;box-shadow:0 0 0 3px #1a0e08}.nd .px,.nd .ac{width:48px;height:48px}.nd .ac{zoom:.84}.nd .px{width:40px;height:40px}.raiz{background:#5a3a24;border-radius:50%;box-shadow:0 0 0 4px var(--must)}.raiz .px{width:42px}
+.nd em{position:absolute;right:-8px;bottom:-8px;min-width:24px;padding:0 5px;border-radius:99px;background:#1a0e08;color:var(--dim);font-style:normal;font-size:17px;line-height:22px;text-align:center}
+.nd.tr0 .px,.nd.tr0 .ac{filter:brightness(0) opacity(.45)}.nd.qs{background:#5a3f2c;box-shadow:0 0 0 3px #8a5a34}.nd.ok{background:#ddc7a0;box-shadow:0 0 0 4px var(--must)}.nd.ok em{background:var(--must);color:var(--dk)}.nd.fe{background:#7a9440;box-shadow:0 0 0 4px #c4ec8a}.nd.on{outline:4px solid #fff;outline-offset:4px}
+#asc footer{display:grid;gap:8px;padding:12px;background:#2a1a13;justify-items:stretch;width:100%;max-width:620px;margin:auto}#asc footer p{color:var(--dim)}#asc .fi h3{font-size:24px}#asc .b:disabled{opacity:.6}
 /* cartões de conquista */
 #avs{position:fixed;z-index:7;left:50%;bottom:18px;transform:translateX(-50%);width:min(370px,92vw);display:grid;gap:7px;pointer-events:none}@media(max-width:759px){#avs{bottom:calc(var(--nv) + 64px)}}
 .av{pointer-events:auto;display:grid;grid-template-columns:48px minmax(0,1fr) 26px;gap:10px;align-items:center;text-align:left;width:100%;padding:7px 12px 9px 10px;border-radius:18px;background:#24140d;color:var(--ink);box-shadow:0 0 0 3px #8a6a4c,0 5px 0 3px #0005;animation:avs .32s ease-out}.av.r1{box-shadow:0 0 0 3px #d3c8b6,0 5px 0 3px #0005}.av.r2{box-shadow:0 0 0 3px #d49447,0 5px 0 3px #0005}.av.r3{box-shadow:0 0 0 4px var(--must),0 5px 0 4px #0005}
@@ -212,7 +219,7 @@ dialog textarea{width:100%;height:110px;margin:10px 0 4px;padding:8px;font:16px/
 @keyframes avs{from{opacity:0;transform:translateY(24px)}70%{transform:translateY(-4px)}}
 </style>
 <section id="dec" role="alertdialog" aria-live="assertive"></section>
-<div id="fim"></div>
+<div id="fim"></div><section id="asc" aria-label="Árvore das Sementes"></section>
 <dialog id="dlg"></dialog>
 
 <script>{
@@ -387,17 +394,76 @@ const nA=()=>Object.keys(S.a).length,tq=n=>[()=>S.clk>=n,`Dê ${n.toLocaleString
 ['o0','Galo noturno','Fora do jogo rende por até 12 horas.',2e6,3,'Canta às três. Todos trabalham de raiva.',sempre,['muda','relog'],{of:14400}]
 ].forEach(x=>UPS.push([x[0],x[1],x[2],+(x[3]*RIT[x[4]]).toPrecision(2),x[4],null,0,x[5],{c:x[6][0],t:x[6][1],k:x[7]},x[8]]));
 /* soma os efeitos das melhorias compradas; só recalcula quando a lista muda */
-let EFu=null,EFn=-1,EF={};const MULT=['cl','pr','rx','pg','hn'];
-const efs=()=>{const n=Object.keys(S.u).length;if(EFu===S.u&&EFn===n)return EF;EFu=S.u;EFn=n;EF={cl:1,pr:1,rx:1,pg:1,hn:1,cp:0,ct:0,cr:0,cx:0,qd:0,qe:0,qr:0,qp:0,rt:0,rf:0,ro:0,pt:0,ha:0,hb:0,fa:0,of:0};for(const x of UPS)if(S.u[x[0]]&&x[9])for(const k in x[9])EF[k]=MULT.includes(k)?EF[k]*x[9][k]:EF[k]+x[9][k];return EF};
+let EFu=null,EFn=-1,EF={},FEB=12,ORO=7;const MULT=['cl','pr','rx','pg','hn'];
+const efs=()=>{const n=Object.keys(S.u).length+Object.keys(S.tree).length*1e3;if(EFu===S.u&&EFn===n)return EF;EFu=S.u;EFn=n;EF={cl:1,pr:1,rx:1,pg:1,hn:1,cp:0,ct:0,fd:0,fc:0,fx:0,ox:0,cr:0,cx:0,qd:0,qe:0,qr:0,qp:0,rt:0,rf:0,ro:0,pt:0,ha:0,hb:0,fa:0,of:0};for(const x of UPS)if(S.u[x[0]]&&x[9])junta1(x[9]);for(const x of NOS)if(S.tree[x[0]]&&x[8])junta1(x[8]);FEB=12+EF.fx;ORO=7+EF.ox;return EF},junta1=e=>{for(const k in e)EF[k]=k[0]==='G'?(EF[k]||1)*e[k]:MULT.includes(k)?EF[k]*e[k]:EF[k]+e[k]};
 const LIG=GEN.map((_,i)=>PAR.flatMap(([a,b],n)=>a===i?[['s'+n,b]]:b===i?[['s'+n,a]]:[]));
 const parc=i=>{let v=1;for(const[k,j]of LIG[i])if(S.u[k])v*=1+S.g[j]*.01;return v};
 const FRIO=()=>180-efs().qr,QD=()=>8+efs().qd;
 const vis=x=>x[4]<=S.era&&(x[5]==null||S.g[x[5]]>=x[6])&&(!x[8]||x[8].c());
 /* ---------- ÁRVORE DE SEMENTES ---------- */
-const ARV=[['Raízes',[['r1','Vizinhança amiga','Toda vida começa com 10 enxadas e 10 vizinhos.',2],['r2','Herança','Toda vida começa com 5 mil batatas.',6],['r3','Memória do dedo','Começa com Luva, Dedo treinado e Barraquinha.',12],['r4','Terra fértil','Geradores custam 10% menos.',24]]],
-['Feira',[['c1','Dedo fantasma','A batata recebe 2 toques por segundo sozinha.',3],['c2','Boa lábia','Direitos e acordos custam metade.',8],['c3','Fila na porta','Cada toque rende o dobro.',16],['c4','Franquia','Produção +25%.',34]]],
-['Sorte',[['s1','Olho de batata','Batatas raras vêm duas vezes mais.',3],['s2','Febre longa','A batata dourada dura 60 s.',8],['s3','Praga educada','Metade das pragas, triplo do prêmio.',14],['s4','Dourada teimosa','30% de chance de vir outra rara em seguida.',28]]],
-['Casca',[['p1','Casca dura','Produção +25%.',4],['p2','Sono produtivo','Fora do jogo rende 100%, por até 24 horas.',9],['p3','União','A felicidade fica 15 pontos mais alta.',18],['p4','Batata ancestral','Produção +50%.',42]]]];
+/* [id, nome, descrição, custo, ícone, coluna, linha, vem de (basta um), efeito]. Número no ícone é o de uma conquista */
+const NOS=[
+['r1','Vizinhança amiga','Toda vida começa com 10 enxadas e 10 vizinhos.',2,25,0,-1,[]],
+['r2','Herança','Toda vida começa com 5 mil batatas.',6,12,0,-2,['r1']],
+['r3','Memória do dedo','Começa com Luva, Dedo treinado e Barraquinha.',12,4,0,-3,['r2']],
+['r4','Terra fértil','Geradores custam 10% menos.',24,50,0,-4,['r3']],
+['c1','Dedo fantasma','A batata recebe 2 toques por segundo sozinha.',3,53,1,0,[]],
+['c2','Boa lábia','Direitos e acordos custam metade.',8,38,2,0,['c1']],
+['c3','Fila na porta','Cada toque rende o dobro.',16,28,3,0,['c2']],
+['c4','Franquia','Produção +15%.',34,51,4,0,['c3']],
+['s1','Olho de batata','Batatas raras vêm duas vezes mais.',3,64,-1,0,[]],
+['s2','Febre longa','A batata dourada dura 60 s.',8,5,-2,0,['s1']],
+['s3','Praga educada','Metade das pragas, triplo do prêmio.',14,39,-3,0,['s2']],
+['s4','Dourada teimosa','30% de chance de vir outra rara em seguida.',28,66,-4,0,['s3']],
+['p1','Casca dura','Produção +15%.',4,57,0,1,[]],
+['p2','Sono produtivo','Fora do jogo rende 100%, por até 24 horas.',9,29,0,2,['p1']],
+['p3','União','A felicidade fica 15 pontos mais alta.',18,'sind',0,3,['p2']],
+['p4','Batata ancestral','Produção +20%.',42,8,0,4,['p3']],
+['r5','Trator na garagem','Toda vida começa com 5 tratores.',5,35,-1,-2,['r1']],
+['r6','Fábrica de herança','Toda vida começa com 5 fábricas de chips.',16,45,-1,-3,['r5','r3']],
+['r7','Cofre de infância','Toda vida começa com 300 mil batatas.',15,17,1,-3,['r2']],
+['r8','Caixa de ferramentas','Toda vida começa com a primeira melhoria de cada gerador.',26,11,-1,-4,['r6']],
+['r9','Semente teimosa','Replantar rende 10% mais sementes.',32,21,1,-4,['r4','r7']],
+['r10','Terra roxa','Geradores custam mais 5% menos.',60,19,0,-5,['r4']],
+['r11','Raiz da raiz','Replantar rende mais 15% de sementes.',110,48,0,-6,['r10']],
+['c5','Dedo de família','Toque rende o dobro.',6,31,2,-1,['c1'],{cl:2}],
+['c6','Toque de mestre','Cada toque seu rende também 2% da produção.',18,'dedo',3,-1,['c5','c3'],{ct:.02}],
+['c7','Mira de avó','Toque crítico: mais 3% de chance.',22,27,4,-1,['c6'],{cr:.03}],
+['c8','Mão de ouro','Toque crítico vale 10 vezes mais que antes.',40,'mou',5,-1,['c7'],{cx:10}],
+['c9','Panela de avó','Batata quente dura 4 s a mais.',6,33,2,1,['c1'],{qd:4}],
+['c10','Fogo eterno','A batata esfria 60 s mais cedo.',16,22,3,1,['c9'],{qr:60}],
+['c11','Banho-maria','Batata quente: produção 50% maior ainda.',28,1,4,1,['c10'],{qp:.5}],
+['c12','Dedo fantasma gêmeo','A batata recebe mais 2 toques por segundo sozinha.',55,'bio',5,0,['c4']],
+['c13','Dedo do destino','Cada toque seu rende também 4% da produção.',90,'dcos',6,0,['c12','c8'],{ct:.04}],
+['s5','Febre alta','A Febre do toque dura 3 s a mais.',7,65,-2,-1,['s1'],{fd:3}],
+['s6','Febre tropical','A Febre do toque aparece mais vezes.',16,'mist',-3,-1,['s5'],{fc:.15}],
+['s7','Delírio','Na Febre, cada toque vale 16 vezes mais, e não 12.',34,'amido',-4,-1,['s6'],{fx:4}],
+['s8','Fama herdada','Batata famosa e infiltrada rendem 30% a mais.',6,62,-2,1,['s1'],{rx:1.3}],
+['s9','Rede sem furo','Batatas raras ficam 5 s a mais na tela.',12,14,-3,1,['s8'],{rt:5}],
+['s10','Besouro de estimação','Espantar pragas paga o dobro.',18,15,-4,1,['s9'],{pg:2}],
+['s11','Dourada dupla','20% de chance de a batata dourada dar os dois efeitos juntos.',50,61,-5,0,['s4','s7']],
+['s12','Chuva de ouro','A batata dourada passa a render x8 em vez de x7.',95,26,-6,0,['s11'],{ox:1}],
+['p5','Rede de dormir','Fora do jogo rende por mais 24 horas.',10,47,1,2,['p2']],
+['p6','Terapia de casca','Felicidade 5 pontos mais alta.',6,7,-1,2,['p1'],{ha:5}],
+['p7','Greve educada','Greve tira só 25% da produção.',15,3,-1,3,['p6','p3']],
+['p8','Diário da fama','Cada conquista rende mais 0,5% de produção.',24,46,1,3,['p5','p3'],{fa:.005}],
+['p9','Alegria contagiante','Batata feliz produz até 10% a mais.',32,20,-1,4,['p7'],{hb:.1}],
+['p10','Museu iluminado','Cada peça do museu rende mais 1% de produção.',26,37,1,4,['p8']],
+['p11','Casca de titânio','Produção +10%.',80,56,0,5,['p4'],{pr:1.1}],
+['p12','Batata eterna','Produção +15%.',150,67,0,6,['p11'],{pr:1.15}],
+['f1','Enxada ancestral','Enxadas e vizinhos rendem 5 vezes mais.',8,10,2,3,['p5'],{G0:5,G1:5}],
+['f2','Motor fundido','Tratores e fábricas rendem 3 vezes mais.',16,'g2',3,3,['f1'],{G2:3,G3:3}],
+['f3','Fé no turno','Operárias e igrejas rendem 50% a mais.',30,'op',4,3,['f2'],{G4:1.5,G5:1.5}],
+['f4','Diploma de banqueiro','Bancos e universidades rendem 30% a mais.',45,49,3,4,['f2'],{G10:1.3,G6:1.3}],
+['f5','Clone no foguete','Foguetes e clones rendem 30% a mais.',65,54,4,4,['f3','f4'],{G7:1.3,G11:1.3}],
+['f6','Dobra do tempo','Planetas e máquinas do tempo rendem 30% a mais.',90,'g12',5,4,['f5'],{G8:1.3,G12:1.3}],
+['f7','Bolso sem fundo','Buracos negros e universos rendem 30% a mais.',120,'g13',5,3,['f6','f3'],{G9:1.3,G13:1.3}],
+['e1','Mala pronta','Expedições voltam 30% mais cedo.',8,'mala',-2,3,['p6']],
+['e2','Comprador fixo','Vender achados rende o dobro.',14,34,-3,3,['e1']],
+['e3','Amuleto de viagem','Se faltar peça no museu, a expedição sempre traz uma nova.',20,16,-3,4,['e2']],
+['e4','Guia turístico','Achado usado na lavoura dura o dobro.',24,23,-4,3,['e2']],
+['e5','Hora extra paga','Fechar as 3 missões do dia dá mais 2 sementes.',40,18,-4,4,['e3','e4']]];
+const NO=Object.fromEntries(NOS.map(x=>[x[0],x])),aberto=x=>!x[7].length||x[7].some(k=>S.tree[k]);
 /* ---------- TIPOS DE BATATA E DESAFIOS ---------- */
 const TIPOS=[{n:'Inglesa',b:'Cada toque rende 25% a mais.',c:['#ffe3a1','#f3bd68','#d49447','#a9682e'],h:'#fff4cf'},
 {n:'Doce',b:'Felicidade 10 pontos mais alta.',c:['#e3b3ab','#c07f82','#965767','#6a394b'],h:'#ffffff'},
@@ -418,7 +484,7 @@ const NARR=[['É só uma batata. Batatas são seguras.','Que tarde calma. Aprove
 ['O presidente me nomeou Narrador Oficial. Não pude recusar.','Tudo vai bem. Esta frase foi aprovada pelo governo.','Você ainda acha que está no comando. Que bonito.'],
 ['Daqui de cima dá para ver a Terra. Ela está ficando marrom.','No espaço ninguém ouve você descascar.','Elas não usam capacete por necessidade. É por educação.'],
 ['Eu também tenho casca. Descobri hoje cedo.','Não há mais narrador. Só raiz.','Olhe para suas mãos. Olhe bem. Isso. Batata.']];
-ACH.push(['cem','Cem cabos','Tenha 100 enxadas',()=>S.g[0]>=100],['tod','Coleção completa','Tenha ao menos um de cada gerador',()=>S.g.every(x=>x)],['ric','Barão do amido','Junte 1 bilhão de batatas',()=>S.b>=1e9],['vin','Consumista','Tenha 20 melhorias na mesma vida',()=>Object.keys(S.u).length>=20],['cac','Caçador de raras','Pegue 50 batatas raras',()=>S.raras>=50],['exo','Exterminador gentil','Espante 25 pragas',()=>S.prg>=25],['con','Conselheiro','Responda 10 decisões',()=>S.dc>=10],['sin','Mão fechada','Passe por 3 greves',()=>S.greves>=3],['mis','Dia cheio','Complete as 3 missões de um dia',()=>S.md>0],['sem','Botânico','Compre 4 poderes na árvore',()=>Object.keys(S.tree).length>=4],['flo','Árvore em flor','Compre todos os poderes',()=>Object.keys(S.tree).length>=16],['vid','Quinta geração','Replante 5 vezes',()=>S.res>=5],['fer','Batata quente','Ferva a batata 10 vezes',()=>S.qt>=10],['dsf','Só pelo desafio','Vença um desafio',()=>Object.keys(S.dv).length>0],['col','Feira completa','Libere todos os tipos de batata',()=>Object.keys(S.dv).length>=4]);
+ACH.push(['cem','Cem cabos','Tenha 100 enxadas',()=>S.g[0]>=100],['tod','Coleção completa','Tenha ao menos um de cada gerador',()=>S.g.every(x=>x)],['ric','Barão do amido','Junte 1 bilhão de batatas',()=>S.b>=1e9],['vin','Consumista','Tenha 20 melhorias na mesma vida',()=>Object.keys(S.u).length>=20],['cac','Caçador de raras','Pegue 50 batatas raras',()=>S.raras>=50],['exo','Exterminador gentil','Espante 25 pragas',()=>S.prg>=25],['con','Conselheiro','Responda 10 decisões',()=>S.dc>=10],['sin','Mão fechada','Passe por 3 greves',()=>S.greves>=3],['mis','Dia cheio','Complete as 3 missões de um dia',()=>S.md>0],['sem','Botânico','Compre 4 poderes na árvore',()=>Object.keys(S.tree).length>=4],['flo','Árvore em flor','Compre 16 poderes na árvore',()=>Object.keys(S.tree).length>=16],['vid','Quinta geração','Replante 5 vezes',()=>S.res>=5],['fer','Batata quente','Ferva a batata 10 vezes',()=>S.qt>=10],['dsf','Só pelo desafio','Vença um desafio',()=>Object.keys(S.dv).length>0],['col','Feira completa','Libere todos os tipos de batata',()=>Object.keys(S.dv).length>=4]);
 
 /* ---------- CONQUISTAS POR RARIDADE: 0 comum, 1 rara, 2 épica, 3 lendária ---------- */
 /* [id, nome, descrição, condição, raridade, progresso [tem, precisa], secreta] */
@@ -440,10 +506,10 @@ function listaConquistas(){const nn=Object.keys(S.a).length;return `<h2>Conquist
 
 const NOMES=['Batatal do Vizinho','Sítio Casca Grossa','Fazenda Purê da Alegria','Roça do Tubérculo','Chácara Boa Fritura','Rancho Sem Glúten','Horta Duvidosa','Granja sem Galinha'];
 /* ---------- ESTADO ---------- */
-const novo=()=>({v:1,mg:3,b:0,run:0,all:0,era:0,g:GEN.map(()=>0),u:{},d:0,hap:70,gre:0,greves:0,ig:0,clk:0,raras:0,chefs:0,prg:0,cp:0,up:0,dc:0,mr:0,md:0,res:0,sem:0,gas:0,tree:{},bf:[],mi:null,rv:{},tut:0,a:{},fim:0,qt:0,crt:0,c3:0,nt:0,sus:0,ex:null,mu:{},nd:0,ud:'',zt:0,zv:0,dt:0,cv:0,gv:0,uv:0,des:'',dv:{},tb:0,nome:pick(NOMES),tp:0,snd:1,mus:1,tq:1,t:0,last:Date.now()});
+const novo=()=>({v:1,mg:3,b:0,run:0,all:0,era:0,g:GEN.map(()=>0),u:{},d:0,hap:70,gre:0,greves:0,ig:0,clk:0,raras:0,chefs:0,prg:0,cp:0,up:0,dc:0,mr:0,md:0,res:0,sem:0,gas:0,tree:{},bf:[],mi:null,rv:{},tut:0,a:{},fim:0,qt:0,crt:0,c3:0,nt:0,sus:0,ex:null,mu:{},nd:0,ud:'',zt:0,zv:0,dt:0,cv:0,gv:0,uv:0,des:'',dv:{},tb:0,asc:0,nome:pick(NOMES),tp:0,snd:1,mus:1,tq:1,t:0,last:Date.now()});
 const FICA=['res','sem','gas','tree','all','ig','clk','raras','chefs','prg','cp','up','dc','mr','md','mi','rv','greves','a','fim','nome','snd','mus','tq','tut','tp','tb','qt','dv','crt','c3','nt','sus','ex','mu','nd','ud','zt','dt'];
 let S=novo(),aba='',fl='alb',lj=0,qtd=1,sel='',ouro=0,febre=0,praga=null,proxR=45,proxP=80,proxD=70,combo=0,quente=0,ultT=0,frio=0,ocioso=0,c3s=0,eraV=0;
-const tem=k=>S.tree[k]?1:0,bon=i=>S.tp===i&&S.tb<=0?1:0,desc=()=>(tem('r4')?.9:1)*(bon(3)?.9:1);
+const tem=k=>S.tree[k]?1:0,bon=i=>S.tp===i&&S.tb<=0?1:0,desc=()=>(tem('r4')?.9:1)*(tem('r10')?.95:1)*(bon(3)?.9:1);
 const cost=(i,n=1)=>GEN[i][2]*desc()*1.15**S.g[i]*(1.15**n-1)/.15;
 const maxN=i=>Math.max(0,Math.floor(Math.log(S.b*.15/(GEN[i][2]*desc()*1.15**S.g[i])+1)/Math.log(1.15)));
 const teto=i=>S.des==='mini'?Math.max(0,25-S.g[i]):1/0;
@@ -451,20 +517,21 @@ const qn=i=>Math.max(1,Math.min(teto(i),qtd||maxN(i)));
 const mil=n=>2**Math.floor(n/25);
 const u=k=>S.u[k]?1:0,gu=i=>2**(u('g'+i+'a')+u('g'+i+'b')+u('g'+i+'c')+u('g'+i+'e')+u('g'+i+'f')+u('g'+i+'g'))*(u('g'+i+'d')?1.5:1);
 /* saves antigos: a semente passou a valer mais cara. Quem já tem poder na árvore não perde nenhum */
-let pesou=0;const migra=s=>{if(!s.mg){s.sem=Math.round(s.sem*3.5);s.mg=1}if(s.mg<2){if(s.sem)pesou=1;s.gas=ARV.reduce((t,[,l])=>t+l.reduce((q,x)=>q+(s.tree[x[0]]?x[3]:0),0),0);if(s.sem)s.sem=Math.max(1,Math.round(s.sem/12));s.gas=Math.min(s.gas,s.sem);s.mg=2}if(s.mg<3){if(s.run>600||s.res)pesou=1;s.zt=s.dt=0;s.mg=3}};
+let pesou=0;const migra=s=>{if(!s.mg){s.sem=Math.round(s.sem*3.5);s.mg=1}if(s.mg<2){if(s.sem)pesou=1;s.gas=NOS.reduce((q,x)=>q+(s.tree[x[0]]?x[3]:0),0);if(s.sem)s.sem=Math.max(1,Math.round(s.sem/12));s.gas=Math.min(s.gas,s.sem);s.mg=2}if(s.mg<3){if(s.run>600||s.res)pesou=1;s.zt=s.dt=0;s.mg=3}};
 const recado=()=>{if(pesou)diz('Universo maior','O jogo ficou bem mais longo: tudo custa mais e o fim está mais distante. Seus poderes e conquistas continuam.');pesou=0};
-const semp=()=>(1+S.sem*.01)*(1+achB()+efs().fa*Object.keys(S.a).length)*(1+Object.keys(S.mu).length*.02);
+const bsem=n=>n<=50?n:50+(n-50)**0.65;
+const semp=()=>(1+bsem(S.sem)*.01)*(1+achB()+efs().fa*Object.keys(S.a).length)*(1+Object.keys(S.mu).length*(.02+.01*tem('p10')));
 const acordo=()=>tem('c2')?.5:1;
-const base=()=>efs().pr*(bon(2)?1.2:1)*(u('frit')?1.25:1)*(tem('c4')?1.25:1)*(u('primo')?1.1:1)*(u('adubo')?1.5:1)*(u('mist')?2:1)*(u('pure')?2:1)*(u('amido')?3:1)*(tem('p1')?1.25:1)*(tem('p4')?1.5:1)*semp();
+const base=()=>efs().pr*(bon(2)?1.2:1)*(u('frit')?1.25:1)*(tem('c4')?1.15:1)*(u('primo')?1.1:1)*(u('adubo')?1.5:1)*(u('mist')?2:1)*(u('pure')?2:1)*(u('amido')?3:1)*(tem('p1')?1.15:1)*(tem('p4')?1.2:1)*semp();
+const pg=()=>tem('p7')?25:50; /* quanto a greve tira, em % */
 const humor=()=>S.era<3?1:.7+S.hap/100*(.6+efs().hb);
-const cada=i=>GEN[i][3]*S.g[i]*mil(S.g[i])*gu(i)*parc(i)*base();
+const cada=i=>GEN[i][3]*S.g[i]*mil(S.g[i])*gu(i)*(efs()['G'+i]||1)*parc(i)*base();
 const ren=()=>GEN.reduce((s,g,i)=>s+cada(i),0); /* renda normal, sem efeitos passageiros */
-const pps=()=>ren()*humor()*(S.gre||S.des==='greve'?.5:1)*(quente>0?1.5+efs().qp:1)*(ouro>0?7:1)*(praga?.95:1)*S.bf.reduce((a,b)=>a*b.x,1);
-const FEB=12;
-const clique=fant=>S.des==='dedo'&&S.g.some(x=>x)?0:(bon(0)?1.25:1)*(febre>0&&!fant?FEB:quente>0?3:1)*(efs().cl*(tem('c3')?2:1)*(u('luva')?2:1)*(u('dedo')?3:1)*semp()*(ouro>0?7:1)+pps()*(.03*u('bio')+.05*u('dcos')+efs().cp+(fant?0:efs().ct)));
+const pps=()=>ren()*humor()*(S.des==='greve'?.5:S.gre?1-pg()/100:1)*(quente>0?1.5+efs().qp:1)*(ouro>0?ORO:1)*(praga?.95:1)*S.bf.reduce((a,b)=>a*b.x,1);
+const clique=fant=>S.des==='dedo'&&S.g.some(x=>x)?0:(bon(0)?1.25:1)*(febre>0&&!fant?FEB:quente>0?3:1)*(efs().cl*(tem('c3')?2:1)*(u('luva')?2:1)*(u('dedo')?3:1)*semp()*(ouro>0?ORO:1)+pps()*(.03*u('bio')+.05*u('dcos')+efs().cp+(fant?0:efs().ct)));
 const dirC=()=>DIR[S.d][2]*acordo();
 const alvo=()=>Math.max(0,Math.min(100,64-(S.era-2)*20+S.d*15+tem('p3')*15+bon(1)*10+efs().ha));
-const sementes=()=>S.run<1e10?0:Math.max(1,Math.floor(.35*(S.run/1e6)**.22));
+const sementes=()=>S.run<1e10?0:Math.max(1,Math.floor(.35*(S.run/1e6)**.22*(1+.1*tem('r9')+.15*tem('r11'))));
 const meta=i=>i>7?FIM:ERAS[i].at;
 const segs=(s,min=2e3)=>Math.max(min,ren()*s);
 const negCusto=()=>segs(45,5e3)*acordo();
@@ -473,8 +540,8 @@ const feliz=n=>{if(n<0)n*=efs().hn;S.hap=Math.max(0,Math.min(100,S.hap+n))};
 const efeito=(n,x,t)=>{S.bf=S.bf.filter(b=>b.n!==n);S.bf.push({n,x,t})};
 const fimGreve=()=>{S.gre=0;diz('Fim da greve','Elas voltaram. Com cara feia, mas voltaram.');toca('ok');fechaDec(1);build()};
 
-function step(dt){
-  S.t+=dt;S.tb=Math.max(0,S.tb-dt);const p=pps();add(p*dt);if(tem('c1'))add(clique(1)*2*dt);
+function step(dt){if(S.asc)return;
+  S.t+=dt;S.tb=Math.max(0,S.tb-dt);const p=pps();add(p*dt);if(tem('c1'))add(clique(1)*(2+2*tem('c12'))*dt);
   ouro=Math.max(0,ouro-dt);febre=Math.max(0,febre-dt);if(S.bf.length){for(const b of S.bf)b.t-=dt;S.bf=S.bf.filter(b=>b.t>0)}
   if(S.era>=3){
     S.hap+=(alvo()-S.hap)*Math.min(1,dt/60);
@@ -766,7 +833,7 @@ function loja(){
     const tudo=l.length>1?`<button class="b" id="tudo" data-k="Bu">Comprar tudo que dá</button>`:'',ups=`<div id="ups">${l.map(x=>`<button data-k="s${x[0]}" data-u="${x[0]}" class="${x===y?'on':''}" aria-label="${x[1]}">${UI[x[0]]}</button>`).join('')+k.map(x=>`<button data-k="s${x[0]}" class="lk ${x===y?'on':''}" aria-label="Melhoria bloqueada">${MI24.cad}</button>`).join('')}</div>`,nu=`${Object.keys(S.u).length} de ${UPS.length} compradas`;
     h+=pc?ups+inf+tudo:inf+tudo+ups+`<h2>${nu}</h2>`}
   if(pc||!mel||!lj){if(S.g[0]>=5||S.res)h+=`<div id="qt">${[1,10,0].map(n=>`<button class="b ${n===qtd?'on':''}" data-k="q${n}">${n?'x'+n:'Máx.'}</button>`).join('')}</div>`;
-    let x=0;ORD.forEach(i=>{const g=GEN[i],cedo=!S.rv.lav&&i;if(g[4]<=S.era&&!cedo)h+=`<button class="i" data-k="g${i}">${IC[i]}<span><h3>${g[0]}</h3><em><span class="p"></span><span class="tem">Tem: ${S.g[i]}</span></em>${S.g[i]?'':`<q>${g[1]}</q>`}</span><b class="nq">${S.g[i]||''}</b></button>`;else if((pc||!cedo&&(S.g[1]||S.era))&&x++<2)h+=`<div class="i x1">${IC[i]}<span><h3>???</h3>${f(cost(i))} batatas${g[4]>S.era?`, na Era ${g[4]+1}`:''}</span></div>`})}
+    let x=0;ORD.forEach(i=>{const g=GEN[i],cedo=!S.rv.lav&&i;if((g[4]<=S.era||S.g[i])&&!cedo)h+=`<button class="i" data-k="g${i}">${IC[i]}<span><h3>${g[0]}</h3><em><span class="p"></span><span class="tem">Tem: ${S.g[i]}</span></em>${S.g[i]?'':`<q>${g[1]}</q>`}</span><b class="nq">${S.g[i]||''}</b></button>`;else if((pc||!cedo&&(S.g[1]||S.era))&&x++<2)h+=`<div class="i x1">${IC[i]}<span><h3>???</h3>${f(cost(i))} batatas${g[4]>S.era?`, na Era ${g[4]+1}`:''}</span></div>`})}
   e.innerHTML=h;e.scrollTop=t;if($('ups'))$('ups').scrollTop=tu}
 function meio(){const e=$('mid'),t=e.scrollTop;cls(e,'h4',S.era>=3);let h=FX;
   if(S.era>=3)h+=`<div class="bx hu"><h2>Humor das batatas</h2><span class="g"><i id="hb"></i></span><p id="ht"></p>${S.gre?'<button class="b k" id="neg" data-k="neg"></button>':''}${S.d<6?card('d',DIR[S.d][0],DIR[S.d][1],f(dirC())+' batatas'):'<p>Todos os 6 direitos garantidos.</p>'}<p>Direitos conquistados: ${S.d} de 6</p></div>`;
@@ -775,11 +842,11 @@ function vitrine(){if(!$('vit').style.backgroundImage){$('vit').style.background
   v.innerHTML=ORD.map(i=>[GEN[i],i]).map(([g,i])=>S.g[i]?`<div class="lt" data-l="${i}"><canvas></canvas><p><i>${g[0]}</i><b id="gi${i}"></b></p></div>`:'').join('')||'<p class="vz">Sua lavoura está vazia. O que você comprar na Loja aparece aqui, trabalhando.</p>'}
 const livre=()=>S.sem-S.gas;
 function folha(){const e=$('fol'),t=e.scrollTop;let h=FX;
-  if(fl==='alb'){missoes();h+=`<button class="b y" id="bct" data-k="ocar">Criar cartão para postar</button><h2>Missões de hoje</h2><p>Cada uma paga 3 minutos de produção. As três juntas dão 3 Sementes Ancestrais. Mudam à meia-noite.</p>`+S.mi.k.map(k=>{const m=MIS.find(x=>x[0]===k),v=Math.min(m[2],S[k]-S.mi.b[k]),d=S.mi.f[k];return `<div class="c ${d?'done':''}"><h3>${m[1]}</h3><span class="p">${d?'Feita':f(v)+' de '+f(m[2])}</span><span class="g"><i style="width:${d?100:v/m[2]*100}%"></i></span></div>`}).join('');
+  if(fl==='alb'){missoes();h+=`<button class="b y" id="bct" data-k="ocar">Criar cartão para postar</button><h2>Missões de hoje</h2><p>Cada uma paga 3 minutos de produção. As três juntas dão ${3+2*tem('e5')} Sementes Ancestrais. Mudam à meia-noite.</p>`+S.mi.k.map(k=>{const m=MIS.find(x=>x[0]===k),v=Math.min(m[2],S[k]-S.mi.b[k]),d=S.mi.f[k];return `<div class="c ${d?'done':''}"><h3>${m[1]}</h3><span class="p">${d?'Feita':f(v)+' de '+f(m[2])}</span><span class="g"><i style="width:${d?100:v/m[2]*100}%"></i></span></div>`}).join('');
     h+=`<h2>Estatísticas</h2><dl><dt>Total colhido</dt><dd id="e0"></dd><dt>Toques</dt><dd id="e1"></dd><dt>Batatas raras</dt><dd>${S.raras}</dd><dt>Replantios</dt><dd>${S.res}</dd><dt>Conquistas</dt><dd>${Object.keys(S.a).length} de ${ACH.length}</dd></dl>`;
     h+=listaConquistas()}
-  if(fl==='sem'){const n=sementes();h+=`<h2>Sementes Ancestrais: ${livre()}</h2><p>Você já ganhou ${S.sem} e cada uma dá +1% de produção para sempre, mesmo depois de gasta. Quanto mais longe a vida for, mais sementes ela dá.</p><button class="b y" data-k="rep" ${n?'':'disabled'}>${n?`Replantar e ganhar ${n} semente${n>1?'s':''}`:'Colha 10 bilhões nesta vida para replantar'}</button><p>${S.des?'Desafio em andamento: '+DES.find(d=>d[0]===S.des)[1]+'.':'Ao replantar, você pode escolher um desafio e ganhar um tipo novo de batata.'} Vencidos: ${Object.keys(S.dv).length} de ${DES.length}.</p>${S.des?'<button class="b" data-k="odes">Desistir do desafio</button>':''}`;
-    for(const[t,l]of ARV)h+=`<div class="arv"><h3>${t}</h3>${l.map((x,i)=>{const f1=S.tree[x[0]],ab=!i||S.tree[l[i-1][0]];return `<button class="no ${f1?'fe':ab&&livre()>=x[3]?'ok':ab?'':'tr0'}" data-k="t${x[0]}"><b>${x[1]}</b><p>${x[2]}</p><b>${f1?'Seu para sempre':ab?x[3]+' sementes':'Compre o anterior'}</b></button>`}).join('')}</div>`}
+  if(fl==='sem'){const n=sementes();h+=`<h2>Sementes Ancestrais: ${livre()}</h2><p>Você já ganhou ${S.sem}. Elas dão +${Math.round(bsem(S.sem))}% de produção para sempre, mesmo depois de gastas. Quanto mais longe a vida for, mais sementes ela dá.</p><button class="b y" data-k="rep" ${n?'':'disabled'}>${n?`Replantar e ganhar ${n} semente${n>1?'s':''}`:'Colha 10 bilhões nesta vida para replantar'}</button><p>${S.des?'Desafio em andamento: '+DES.find(d=>d[0]===S.des)[1]+'.':'Ao replantar, você pode escolher um desafio e ganhar um tipo novo de batata.'} Vencidos: ${Object.keys(S.dv).length} de ${DES.length}.</p>${S.des?'<button class="b" data-k="odes">Desistir do desafio</button>':''}`;
+    h+=`<button class="b" data-k="oarv">Ver a árvore: ${Object.keys(S.tree).length} de ${NOS.length} poderes</button>`}
   if(fl==='opc')h+=`<h2>Tipo de batata</h2><p>${S.tb>0?`O bônus da batata ${TIPOS[S.tp].n.toLowerCase()} começa em ${Math.ceil(S.tb/60)} min.`:'O bônus vale só para a batata em uso e começa 3 minutos depois da troca.'}</p><div class="tps">${TIPOS.map((z,i)=>{const o=temTipo(i),d=DES.find(d=>d[3]===i);return `<button class="op ${S.tp===i?'on':''}" data-k="p${i}" ${o?'':'disabled'} aria-pressed="${S.tp===i}">${tipoImg(i,!o)}<span>${o?z.n:'???'}<small>${o?z.b:'Vença o desafio '+d[1]+'.'}</small></span></button>`}).join('')}</div><h2>Opções</h2><button class="b ${S.snd?'y':''}" data-k="osnd">Música: ${S.snd?'ligada':'desligada'}</button>${naTela||!naWeb?'':'<button class="b y" data-k="oins">Instalar no aparelho</button>'}<a class="b" id="idi" data-i="en" href="en/" lang="en">Play in English</a><button class="b" data-k="onom">Trocar o nome da fazenda</button><button class="b" data-k="osav">Salvar agora</button><div class="row"><button class="b" data-k="ocop">Copiar código de backup</button><button class="b" data-k="ores">Restaurar de um código</button></div><button class="b k" data-k="ozer">Apagar o jogo salvo</button><p>O jogo salva sozinho a cada 5 segundos, neste navegador. O código de backup protege seu progresso se você limpar os dados ou trocar de aparelho.</p><p>Música: Apple Cider, de Zane Little Music.</p>`;
   e.innerHTML=h;e.scrollTop=t}
 function build(){revela();loja();meio();vitrine();if(aba==='fol')folha();draw()}
@@ -788,24 +855,24 @@ function draw(){
   const p=pps(),e=S.era;set('nome',S.nome);set('pps',f(p));
   const a=meta(e),z=meta(e+1),q=Math.max(0,Math.min(100,(S.run-a)/(z-a)*100));
   const en=`Era ${e+1}<i>: ${ERAS[e].n}</i>`;if($('en').innerHTML!==en)$('en').innerHTML=en;set('et',cel()?Math.floor(q)+'%':S.fim&&e===7?'Você é a batata':`${Math.floor(q)}% até ${e<7?'a Era '+(e+2):'o fim'}`);$('eb').style.width=q+'%';
-  const bh=(S.des?`<span>${DES.find(d=>d[0]===S.des)[1]}: chegue à Era 6</span>`:'')+(quente>0?`<span class="good">Fervendo: ${Math.ceil(quente)}s</span>`:'')+(febre>0?`<span class="good">Febre do toque x${FEB}: ${Math.ceil(febre)}s</span>`:'')+(ouro>0?`<span class="good">Produção x7: ${Math.ceil(ouro)}s</span>`:'')+(S.gre?'<span class="bad">Greve: -50%</span>':'')+(praga?`<span class="bad">${praga.t}${praga.n>1?' Restam '+praga.n+'.':''} 0:${String(Math.ceil(praga.s)).padStart(2,'0')}</span>`:'')+S.bf.map(b=>`<span class="${b.x>1?'good':'bad'}">${b.n} ${b.x>1?'+':''}${Math.round((b.x-1)*100)}%: ${b.t>99?tempo(b.t):Math.ceil(b.t)+'s'}</span>`).join('');if($('buf').innerHTML!==bh)$('buf').innerHTML=bh;
+  const bh=(S.des?`<span>${DES.find(d=>d[0]===S.des)[1]}: chegue à Era 6</span>`:'')+(quente>0?`<span class="good">Fervendo: ${Math.ceil(quente)}s</span>`:'')+(febre>0?`<span class="good">Febre do toque x${FEB}: ${Math.ceil(febre)}s</span>`:'')+(ouro>0?`<span class="good">Produção x${ORO}: ${Math.ceil(ouro)}s</span>`:'')+(S.gre?`<span class="bad">Greve: -${pg()}%</span>`:'')+(praga?`<span class="bad">${praga.t}${praga.n>1?' Restam '+praga.n+'.':''} 0:${String(Math.ceil(praga.s)).padStart(2,'0')}</span>`:'')+S.bf.map(b=>`<span class="${b.x>1?'good':'bad'}">${b.n} ${b.x>1?'+':''}${Math.round((b.x-1)*100)}%: ${b.t>99?tempo(b.t):Math.ceil(b.t)+'s'}</span>`).join('');if($('buf').innerHTML!==bh)$('buf').innerHTML=bh;
   const pode=UPS.some(x=>!S.u[x[0]]&&vis(x)&&S.b>=x[3]);cls($('l1'),'dot',pode&&!lj);cls($('tudo'),'off',!pode);cls(document.querySelector('#nav [data-t=loja]'),'dot',aba!=='loja'&&(pode||GEN.some((g,i)=>g[4]<=e&&!S.g[i]&&S.b>=cost(i))));
   cls(document.querySelector('#nav [data-t=mid]'),'dot',aba!=='mid'&&e>=3&&(S.gre||S.ex?.v||S.d<6&&S.b>=dirC()));
-  const sd=ARV.some(([,l])=>l.some((x,i)=>!S.tree[x[0]]&&(!i||S.tree[l[i-1][0]])&&livre()>=x[3]));document.querySelectorAll('[data-t=sem]').forEach(b=>cls(b,'dot',sd));
+  const sd=sementes()>=Math.max(1,S.sem*.5);document.querySelectorAll('[data-t=sem]').forEach(b=>cls(b,'dot',sd));
   GEN.forEach((g,i)=>{const b=document.querySelector(`#loja [data-k="g${i}"]`);if(!b)return;const n=qn(i),c=cost(i,n);cls(b,'off',S.b<c||teto(i)<1);const o=b.querySelector('.p'),t=teto(i)<1?'Limite do desafio':'Custo: '+f(c)+(n>1?` (x${n})`:'');if(o.textContent!==t)o.textContent=t});
   {document.querySelectorAll('#ups [data-u]').forEach(b=>cls(b,'off',S.b<UPS.find(x=>x[0]===b.dataset.u)[3]));const y=UPS.find(x=>x[0]===sel);const bt=document.querySelector('#inf .b');if(y&&bt){const q=S.b<y[3],r=ritmo(),t=q&&r>0?f(y[3])+' batatas, em '+tempo((y[3]-S.b)/r):'Comprar por '+f(y[3])+' batatas';cls(bt,'off',q);if(bt.textContent!==t)bt.textContent=t}}
   GEN.forEach((g,i)=>set('gi'+i,f(cada(i))+'/s, dobra com '+(Math.floor(S.g[i]/25)+1)*25));
   set('e0',F(S.all));set('e1',F(S.clk));
   if(e>=3&&$('hb')){$('hb').style.width=S.hap+'%';$('hb').style.background=S.hap<35?'var(--ket)':'var(--must)';const t=alvo();set('ht',`${Math.round(S.hap)}%, indo para ${Math.round(t)}%. `+(t<25?'Abaixo de 25% elas entram em greve.':'Batata feliz produz mais.'));if($('neg')){set('neg','Ceder por '+f(negCusto())+' batatas');$('neg').disabled=S.b<negCusto()}if(S.d<6)cls(document.querySelector('#mid [data-k=d]'),'off',S.b<dirC())}
   mostraMeta();set('nmi',e>4||S.ex?'Equipe':'Humor');
-  if(S.ex&&$('exb')){const x=EXP[S.ex.d],k=1-falta()/x[3];$('exb').style.width=k*100+'%';set('ext','Voltam em '+tempo(falta())+'.');set('exd',DIARIO[Math.max(0,Math.min(5,Math.floor(k*6)))])}
+  if(S.ex&&$('exb')){const x=EXP[S.ex.d],k=Math.max(0,1-falta()/dur(x));$('exb').style.width=k*100+'%';set('ext','Voltam em '+tempo(falta())+'.');set('exd',DIARIO[Math.max(0,Math.min(5,Math.floor(k*6)))])}
   tutor()}
 
 /* ---------- AÇÕES ---------- */
 function act(k){
   const o=k[0],r=k.slice(1),i=+k[1];let ok=1,sm='ok';
   if(k==='x'){abre('');return}
-  if(k==='rep'){telaReplantar();return}if(k==='onom'){telaNome();return}if(k==='ocar'){telaCartao();return}if(k==='ocop'){telaCopiar();return}if(k==='ores'){telaRestaurar();return}if(k==='odes'){S.des='';diz('Desafio cancelado','A regra acabou. As batatas fingiram que não viram.');build();save();return}if(k==='ozer'){telaApagar();return}
+  if(k==='rep'){telaReplantar();return}if(k==='oarv'){noSel='';longe=0;arvore(1);return}if(k==='ozoo'){longe=!longe;arvore(1);return}if(k==='ofch'){$('asc').className='';return}if(k==='onas'){if(NOS.some(x=>!S.tree[x[0]]&&aberto(x)&&livre()>=x[3]))janela('<h2>Nascer já?</h2><p>Você ainda tem sementes para pegar mais poderes. Se sair agora, elas ficam guardadas até o próximo replantio.</p>',[['Escolher mais',null],['Nascer agora',nasce,'y']]);else nasce();return}if(o==='n'&&NO[r]){noSel=r;arvore();toca('ok');return}if(k==='onom'){telaNome();return}if(k==='ocar'){telaCartao();return}if(k==='ocop'){telaCopiar();return}if(k==='ores'){telaRestaurar();return}if(k==='odes'){S.des='';diz('Desafio cancelado','A regra acabou. As batatas fingiram que não viram.');build();save();return}if(k==='ozer'){telaApagar();return}
   if(k==='erec'){abreMala();return}if(k==='oins'){instala();return}
   if(k==='osav'){vai('sav');return}if(k==='osnd'){S.snd=S.snd?0:1;icoSom();folha();save();return}
   if(k==='neg'){const c=negCusto();if(S.b<c)ok=0;else{S.b-=c;feliz(45);if(S.gre&&S.hap>=40)fimGreve()}}
@@ -815,13 +882,31 @@ function act(k){
   else if(o==='g'){const i=+r,n=qn(i),c=cost(i,n);if(S.b<c||teto(i)<1)ok=0;else{const m=mil(S.g[i]);if(cont[i]<0)cont[i]=Math.min(20,S.g[i]);S.b-=c;S.g[i]+=n;S.cp+=n;sm='compra';if(mil(S.g[i])>m){diz(GEN[i][0]+' em dobro',`Você tem ${S.g[i]}. Cada unidade rende o dobro.`);sm='ach'}}}
   else if(o==='B'){let c=0;for(const x of UPS.filter(x=>!S.u[x[0]]&&vis(x)).sort((a,b)=>a[3]-b[3])){if(S.b<x[3])break;S.b-=x[3];S.u[x[0]]=1;S.up++;S.uv++;c++}if(c){sm='melhora';diz('Compras feitas',c>1?c+' melhorias de uma vez.':'Uma melhoria nova.')}else ok=0}
   else if(o==='u'){const x=UPS.find(x=>x[0]===r);if(!x||S.u[r]||!vis(x)||S.b<x[3])ok=0;else{S.b-=x[3];S.u[r]=1;S.up++;S.uv++;sm='melhora';diz(x[1],x[7]||x[2])}}
-  else if(o==='t'){for(const[,l]of ARV)l.forEach((x,j)=>{if(x[0]!==r)return;if(S.tree[r]||j&&!S.tree[l[j-1][0]]||livre()<x[3])ok=0;else{S.gas+=x[3];S.tree[r]=1;sm='era';diz(x[1],'As raízes lembram. Agora você também.')}})}
+  else if(o==='t'){const x=NO[r];if(!S.asc||!x||S.tree[r]||!aberto(x)||livre()<x[3])ok=0;else{S.gas+=x[3];S.tree[r]=1;sm='era'}if(ok){toca(sm);arvore();save()}return}
   toca(ok?sm:'nao');if(!ok)return;build();save();
   if(o==='g'||o==='u')document.querySelector(o==='g'?`#loja [data-k="${k}"]`:'#inf')?.classList.add('pop');
   if(o==='g'){const l=document.querySelector(`.lt[data-l="${r}"]`),n=$('vit');if(l&&(l.offsetTop<n.scrollTop||l.offsetTop+100>n.scrollTop+n.clientHeight))n.scrollTo({top:l.offsetTop,behavior:calm?'auto':'smooth'})}}
 function limpa(){susto=perto=chega=0;combo=quente=frio=0;chamaG=0;cont.fill(-1);nasc.forEach(a=>a.length=0);mostra=-1;ouro=febre=0;praga=null;$('evs').innerHTML=$('voo').innerHTML='';proxR=45;proxP=80;proxD=70;fechaDec(1);$('vit').dataset.k=''}
-function comeca(){if(tem('r1')){S.g[0]=S.g[1]=10}if(tem('r2'))S.b=5e3;if(tem('r3'))S.u={luva:1,dedo:1,primo:1}}
-function replantar(ds=''){const n=sementes();if(!n)return;const o=S;S=novo();for(const k of FICA)S[k]=o[k];S.sem+=n;S.res++;S.des=ds;limpa();comeca();cena();fl='sem';folha();abre('fol');build();toca('era');diz('Replantado',LEMB[(S.res-1)%LEMB.length]);if(ds){const d=DES.find(d=>d[0]===ds);diz(d[1],d[2]+' Chegue à Era 6 para vencer.')}save()}
+function comeca(){if(tem('r1')){S.g[0]=S.g[1]=10}if(tem('r5'))S.g[2]=5;if(tem('r6'))S.g[3]=5;S.b=tem('r7')*3e5+tem('r2')*5e3;if(tem('r3'))S.u={luva:1,dedo:1,primo:1};if(tem('r8'))GEN.forEach((g,i)=>S.u['g'+i+'a']=1)}
+function replantar(ds=''){const n=sementes();if(!n)return;const o=S;S=novo();for(const k of FICA)S[k]=o[k];S.sem+=n;S.res++;S.des=ds;S.asc=1;limpa();cena();abre('');build();toca('era');save();arvore()}
+/* a vida nova só começa quando a pessoa sai da tela da árvore */
+function nasce(){if(!S.asc)return;S.asc=0;comeca();lt=Date.now();$('asc').className='';cena();build();toca('era');diz('Replantado',LEMB[(S.res-1)%LEMB.length]);if(S.des){const d=DES.find(d=>d[0]===S.des);diz(d[1],d[2]+' Chegue à Era 6 para vencer.')}save()}
+
+/* ---------- TELA DA ÁRVORE ---------- */
+let noSel='',longe=0;const icoNo=i=>typeof i==='number'?icoA(ACH[i]):img(ARTE[i]);
+function arvore(foco){const e=$('asc'),m0=$('mapa'),sx=m0?.scrollLeft,sy=m0?.scrollTop,U=78,B=52,C=6,L=(C*2+1)*U,z=longe?Math.min(1,Math.min(innerWidth-8,900)/L,(innerHeight-250)/L):1,px=v=>(v+C)*U+U/2,lv=livre();
+  const est=x=>S.tree[x[0]]?'fe':aberto(x)?lv>=x[3]?'ok':'qs':'tr0';
+  const fio=NOS.flatMap(x=>(x[7].length?x[7]:['']).map(k=>{const p=NO[k]||[,,,,,0,0],a=!k||S.tree[k],b=S.tree[x[0]];return `<path class="${a&&b?'l2':a?'l1':''}" d="M${px(p[5])} ${px(p[6])}L${px(x[5])} ${px(x[6])}"/>`})).sort((a,b)=>a.length-b.length).join('');
+  const x=NO[noSel],s1=x&&est(x);
+  e.className='on';e.innerHTML=`<header><h2>Árvore das Sementes</h2><b>Sementes livres: ${lv}</b><button class="b" data-k="ozoo">${longe?'Ver de perto':'Ver tudo'}</button></header>
+  <div id="mapa"><div style="width:${L*z}px;height:${L*z}px"><div id="chao" style="width:${L}px;height:${L}px;transform:scale(${z})"><svg width="${L}" height="${L}">${fio}</svg><i class="raiz" style="left:${px(0)}px;top:${px(0)}px">${MI24.muda}</i>${NOS.map(n=>`<button class="nd ${est(n)} ${n[0]===noSel?'on':''}" data-k="n${n[0]}" style="left:${px(n[5])}px;top:${px(n[6])}px" aria-label="${n[1]}">${icoNo(n[4])}${S.tree[n[0]]?'':`<em>${n[3]}</em>`}</button>`).join('')}</div></div></div>
+  <footer>${x?`<div class="fi"><h3>${x[1]}</h3><p>${x[2]}</p></div>${s1==='fe'?'<p class="ce">Seu para sempre.</p>':s1==='tr0'?`<p class="ce">Pegue antes: ${x[7].map(k=>NO[k][1]).join(' ou ')}.</p>`:S.asc?`<button class="b y" data-k="t${x[0]}" ${s1==='ok'?'':'disabled'}>${s1==='ok'?`Pegar por ${x[3]} sementes`:`Custa ${x[3]} sementes`}</button>`:`<p class="ce">Custa ${x[3]} sementes. Os poderes são escolhidos quando você replanta.</p>`}`:`<p class="ce">${S.asc?'Escolha seus poderes para a próxima vida. Eles ficam para sempre. O que sobrar de semente fica guardado.':'Olhe à vontade e planeje. Os poderes são escolhidos quando você replanta.'}</p>`}
+  <button class="b ${S.asc&&s1!=='ok'?'y':''}" data-k="${S.asc?'onas':'ofch'}">${S.asc?'Nascer de novo':'Voltar para a fazenda'}</button></footer>`;
+  const m=$('mapa');if(m0&&!foco){m.scrollLeft=sx;m.scrollTop=sy}else{m.scrollLeft=(L*z-m.clientWidth)/2;m.scrollTop=(L*z-m.clientHeight)/2}}
+{/* no computador, dá para arrastar o mapa com o mouse */let a=null,mexeu=0;const e=$('asc');
+e.addEventListener('pointerdown',v=>{const m=v.target.closest('#mapa');mexeu=0;a=m&&v.pointerType==='mouse'?[m,v.clientX,v.clientY,m.scrollLeft,m.scrollTop]:null});
+addEventListener('pointermove',v=>{if(!a)return;const x=v.clientX-a[1],y=v.clientY-a[2];if(Math.abs(x)+Math.abs(y)>5)mexeu=1;a[0].scrollLeft=a[3]-x;a[0].scrollTop=a[4]-y});addEventListener('pointerup',()=>a=null);
+e.onclick=v=>{const b=v.target.closest('[data-k]');if(b&&!mexeu)act(b.dataset.k)}}
 
 /* ---------- JANELAS ---------- */
 let acoes=[];function janela(h,bt){acoes=bt.map(b=>b[1]);const d=$('dlg');d.innerHTML=h+`<div class="row">${bt.map((b,i)=>`<button class="b ${b[2]||''}" data-e="${i}">${b[0]}</button>`).join('')}</div>`;if(!d.open)d.showModal()}
@@ -839,15 +924,16 @@ const DIARIO=['Todas a bordo. Uma esqueceu o casaco.','"Já chegamos?", pergunto
 const RELIQ=EXP.flatMap(e=>e[7]),nMu=()=>Object.keys(S.mu).length;
 const tempo=s=>{const m=Math.ceil(s/60);return m<2?'1 min':m<60?m+' min':m<2880?Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':''):Math.floor(m/1440)+' dias'};
 const falta=()=>Math.max(0,(S.ex.f-Date.now())/1000);
-function parte(i){const e=EXP[i];if(S.ex||!e||e[4]>S.era)return 0;const novas=[0,1,2].filter(j=>!S.mu[e[7][j][0]]);S.ex={d:i,i:novas.length&&R()<.8?pick(novas):R()*3|0,f:Date.now()+e[3]*1000,v:0};diz('Boa viagem',DIARIO[0]);return 1}
+const dur=e=>e[3]*(tem('e1')?.7:1);
+function parte(i){const e=EXP[i];if(S.ex||!e||e[4]>S.era)return 0;const novas=[0,1,2].filter(j=>!S.mu[e[7][j][0]]);S.ex={d:i,i:novas.length&&(tem('e3')||R()<.8)?pick(novas):R()*3|0,f:Date.now()+dur(e)*1000,v:0};diz('Boa viagem',DIARIO[0]);return 1}
 function volta(){if(S.ex&&!S.ex.v&&!falta()){S.ex.v=1;diz('Elas voltaram','A expedição chegou e trouxe alguma coisa. Veja em Equipe.');toca('era');build();save()}}
 function boxExp(){if(S.era<5&&!S.ex)return'';let h='<div class="bx" id="exp"><div class="ma">'+img(ARTE.mala)+'<h2>Expedições</h2></div>';
   if(S.ex){const e=EXP[S.ex.d];h+=S.ex.v||!falta()?`<p>A turma voltou: ${e[1]}. Tem alguma coisa se mexendo na mala.</p><button class="b y" data-k="erec">Abrir a mala</button>`:`<p><b>${e[1]}</b></p><span class="g"><i id="exb"></i></span><p id="ext"></p><p id="exd"></p>`}
-  else h+=`<p>Mande uma turma e volte depois. O tempo passa mesmo com o jogo fechado.</p>`+EXP.map((e,i)=>e[4]<=S.era?card('e'+i,e[1],e[2],tempo(e[3])):e[4]===S.era+1?`<div class="c off"><h3>???</h3><span class="p">Era ${e[4]+1}</span></div>`:'').join('');
-  return h+`<h2>Museu: ${nMu()} de ${RELIQ.length}</h2><p>Cada peça rende +2% de produção para sempre.</p><div id="mus">${RELIQ.map(r=>`<span class="${S.mu[r[0]]?'':'sb'}" ${S.mu[r[0]]?`title="${r[1]}"`:''}>${RI[r[0]]}</span>`).join('')}</div></div>`}
-function abreMala(){if(!S.ex||falta())return;const x=S.ex,e=EXP[x.d],r=e[7][x.i],g=segs(e[3]*e[5]),tem1=S.mu[r[0]];
-  janela(`${RI[r[0]]}<h2>${r[1]}</h2><p class="ce">${r[2]}</p><div id="dsl">${[['v','Vender','Rende '+f(g)+' batatas agora.'],['d','Usar na lavoura',`Produção em dobro por ${tempo(e[6])}, com o jogo aberto.`],tem1?null:['g','Guardar no museu','+2% de produção para sempre.']].filter(Boolean).map(o=>`<button class="op" data-m="${o[0]}"><span>${o[1]}<small>${o[2]}</small></span></button>`).join('')}</div>${tem1?'<p class="ce">O museu já tem uma igual. As duas se odeiam.</p>':''}`,[['Decidir depois',null]]);
-  acoes.mala=o=>{if(S.ex!==x)return;S.ex=null;if(o==='v'){add(g);diz('Vendido','Rendeu '+f(g)+' batatas. O comprador não fez perguntas.')}else if(o==='d'){efeito('Achado',2,e[6]);diz('Na lavoura',r[1]+' agora trabalha para você.')}else{S.mu[r[0]]=1;diz('Peça nova no museu',r[1]+'. Favor não tocar. Ela também não gosta.')}toca('ach');build();save()}}
+  else h+=`<p>Mande uma turma e volte depois. O tempo passa mesmo com o jogo fechado.</p>`+EXP.map((e,i)=>e[4]<=S.era?card('e'+i,e[1],e[2],tempo(dur(e))):e[4]===S.era+1?`<div class="c off"><h3>???</h3><span class="p">Era ${e[4]+1}</span></div>`:'').join('');
+  return h+`<h2>Museu: ${nMu()} de ${RELIQ.length}</h2><p>Cada peça rende +${2+tem('p10')}% de produção para sempre.</p><div id="mus">${RELIQ.map(r=>`<span class="${S.mu[r[0]]?'':'sb'}" ${S.mu[r[0]]?`title="${r[1]}"`:''}>${RI[r[0]]}</span>`).join('')}</div></div>`}
+function abreMala(){if(!S.ex||falta())return;const x=S.ex,e=EXP[x.d],r=e[7][x.i],g=segs(e[3]*e[5]*(1+tem('e2'))),tem1=S.mu[r[0]];
+  janela(`${RI[r[0]]}<h2>${r[1]}</h2><p class="ce">${r[2]}</p><div id="dsl">${[['v','Vender','Rende '+f(g)+' batatas agora.'],['d','Usar na lavoura',`Produção em dobro por ${tempo(e[6]*(1+tem('e4')))}, com o jogo aberto.`],tem1?null:['g','Guardar no museu',`+${2+tem('p10')}% de produção para sempre.`]].filter(Boolean).map(o=>`<button class="op" data-m="${o[0]}"><span>${o[1]}<small>${o[2]}</small></span></button>`).join('')}</div>${tem1?'<p class="ce">O museu já tem uma igual. As duas se odeiam.</p>':''}`,[['Decidir depois',null]]);
+  acoes.mala=o=>{if(S.ex!==x)return;S.ex=null;if(o==='v'){add(g);diz('Vendido','Rendeu '+f(g)+' batatas. O comprador não fez perguntas.')}else if(o==='d'){efeito('Achado',2,e[6]*(1+tem('e4')));diz('Na lavoura',r[1]+' agora trabalha para você.')}else{S.mu[r[0]]=1;diz('Peça nova no museu',r[1]+'. Favor não tocar. Ela também não gosta.')}toca('ach');build();save()}}
 $('dlg').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b&&acoes.mala){const a=acoes.mala;$('dlg').close();a(b.dataset.m)}});
 /* peças do museu, em 24 por 24 */
 const R24={m0:A=>{A.p([[6,7],[18,7],[22,20],[19,23],[5,23],[2,20]],CR[1]);A.p([[6,7],[10,7],[7,23],[5,23],[2,20]],CR[0]);A.r(6,5,12,3,VM[1]);A.e(12,16,4,4,AM[1])},
@@ -867,7 +953,7 @@ const RI={};for(const k in R24)RI[k]=img(px(24,24,R24[k]));
 function aviso(a){const q=$('avs'),b=document.createElement('button');b.className='av r'+a[4];b.innerHTML=icoA(a)+`<span><small>${RAR1[a[4]]?'Conquista '+RAR1[a[4]]:'Conquista nova'}</small><b>${esc(a[1])}</b><small>${esc(a[2])}</small></span><i>×</i>`;q.append(b);while(q.children.length>(cel()?2:4))q.firstChild.remove();
   const sai=()=>{b.classList.add('some');setTimeout(()=>b.remove(),260)};b.onclick=sai;setTimeout(sai,(a[4]>1?9000:cel()?4000:6500))}
 /* ---------- PRÓXIMA META: o que comprar e em quanto tempo ---------- */
-const ritmo=()=>ren()*humor()*(S.gre||S.des==='greve'?.5:1);
+const ritmo=()=>ren()*humor()*(S.des==='greve'?.5:S.gre?1-pg()/100:1);
 function proxima(){const l=UPS.filter(x=>!S.u[x[0]]&&vis(x)).map(x=>[x[3],x[1],'u',x[0]]);GEN.forEach((g,i)=>{if(g[4]<=S.era&&!S.g[i])l.push([cost(i),g[0],'g',i])});if(S.era>=3&&S.d<6)l.push([dirC(),DIR[S.d][0],'d']);
   const ja=l.filter(x=>x[0]<=S.b).sort((a,b)=>b[0]-a[0])[0];return ja||l.sort((a,b)=>a[0]-b[0])[0]||null}
 let metaT=-1e9,metaX=null;
@@ -931,14 +1017,14 @@ function final(){save();toca('era');abre('');const o=$('fim');o.innerHTML='<canv
 /* ---------- DESAFIOS ---------- */
 let escolha='';
 function telaReplantar(){const n=sementes();if(!n)return;escolha='';
-  janela(`<h2>Replantar</h2><p>Você perde ${F(S.b)} batatas, os geradores, as melhorias e os direitos.</p><p class="ga">Você ganha ${n} ${n>1?'Sementes Ancestrais':'Semente Ancestral'} (+${n}% de produção para sempre).</p><h3>Como vai ser a próxima vida?</h3><div id="dsl">${[['','Vida normal','Sem regra nenhuma.'],...DES].map(d=>`<button class="op ${d[0]?'':'on'}" data-d="${d[0]}">${d[0]?tipoImg(d[3],!S.dv[d[0]]):MI24.muda}<span>${d[1]}<small>${d[2]}${d[0]?S.dv[d[0]]?' Já vencido.':' Prêmio: batata '+TIPOS[d[3]].n.toLowerCase()+'.':''}</small></span></button>`).join('')}</div><p>Para vencer um desafio, chegue à Era 6.</p>`,[['Ainda não',null],['Replantar',()=>replantar(escolha),'y']])}
+  janela(`<h2>Replantar</h2><p>Você perde ${F(S.b)} batatas, os geradores, as melhorias e os direitos.</p><p class="ga">Você ganha ${n} ${n>1?'Sementes Ancestrais':'Semente Ancestral'} (+${Math.max(1,Math.round(bsem(S.sem+n)-bsem(S.sem)))}% de produção para sempre).</p><h3>Como vai ser a próxima vida?</h3><div id="dsl">${[['','Vida normal','Sem regra nenhuma.'],...DES].map(d=>`<button class="op ${d[0]?'':'on'}" data-d="${d[0]}">${d[0]?tipoImg(d[3],!S.dv[d[0]]):MI24.muda}<span>${d[1]}<small>${d[2]}${d[0]?S.dv[d[0]]?' Já vencido.':' Prêmio: batata '+TIPOS[d[3]].n.toLowerCase()+'.':''}</small></span></button>`).join('')}</div><p>Para vencer um desafio, chegue à Era 6.</p>`,[['Ainda não',null],['Replantar',()=>replantar(escolha),'y']])}
 $('dlg').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){escolha=b.dataset.d;document.querySelectorAll('#dsl .op').forEach(o=>cls(o,'on',o===b));toca('ok')}});
 function vence(){S.dt=S.dt?Math.min(S.dt,S.t):S.t;const d=DES.find(d=>d[0]===S.des),novo1=!S.dv[d[0]];S.des='';S.dv[d[0]]=1;if(!started)return;toca('era');manchete('Impossível: fazenda vence o desafio "'+d[1]+'". Batatas pedem revanche.');
   if(novo1)setTimeout(()=>{if(!$('dlg').open&&!$('fim').className)janela(`${tipoImg(d[3])}<h2>Desafio vencido</h2><p>"${d[1]}" ficou para trás e a regra acabou. Você liberou a batata ${TIPOS[d[3]].n.toLowerCase()}: ${TIPOS[d[3]].b.toLowerCase()}</p>`,[['Depois',null],['Usar agora',()=>act('p'+d[3]),'y']])},3600);else diz('Desafio vencido',d[1]+'. De novo. Exibido.')}
 const tipoImg=(i,som)=>img(grande(0,2,0,i)).replace('class="px"',`class="px ${som?'sb':''}"`);
 /* ---------- VOLTA AO JOGO ---------- */
 const ABS=[['A batata rolou meio metro. Ninguém viu. Todos comentam.','Uma minhoca pediu informação e foi embora.'],['O trator tentou fugir. Faltou diesel e coragem.','Os vizinhos fizeram uma reunião sobre você. Teve bolo.'],['A fábrica trabalhou sozinha e pediu para não contar.','Alguém deixou a chaminé ligada. Era a chaminé.'],['As batatas trocaram de lugar. Você não vai descobrir quais.','Ouviram risadas na terra. Eram abafadas.'],['Fundaram outro sindicato, para fiscalizar o primeiro.','Teve casamento na Igreja da Santa Batata. A noiva era você, em foto.'],['O presidente discursou por nove horas. A plateia brotou.','Seu cargo de conselheiro foi extinto e recriado três vezes.'],['Marte ligou a cobrar.','Um foguete-batata voltou com um a mais dentro.'],['O universo assou um pouco do lado esquerdo.','Você ficou fora alguns minutos. Para elas, foram eras.']];
-function ausente(s){if(s<30)return;const n=ren()*humor()*Math.min(s,tem('p2')?86400:28800+efs().of)*(tem('p2')?1:.5);if(n<1)return;add(n);S.t+=s;
+function ausente(s){if(s<30||S.asc)return;const n=ren()*humor()*Math.min(s,(tem('p2')?86400:28800+efs().of)+86400*tem('p5'))*(tem('p2')?1:.5);if(n<1)return;add(n);S.t+=s;
   if(s<300||$('dlg').open||$('fim').className){diz('Enquanto você não olhava','As batatas renderam '+f(n)+' sozinhas.');return}
   const m=Math.floor(s/60),h=Math.floor(m/60);janela(`${batata(S.era)}<h2>Enquanto você estava fora</h2><p class="ce">${h>47?Math.floor(h/24)+' dias':h?h+' h '+m%60+' min':m+' min'} se passaram e as batatas renderam</p><p class="gr">+${F(n)}</p><p class="ce">Plantão: ${pick(ABS[S.era])}</p>`,[['Colher','','y']])}
 /* ---------- BACKUP ---------- */
@@ -947,7 +1033,7 @@ function telaCopiar(){const c=codigo();janela('<h2>Código de backup</h2><p>Guar
 /* confere campo por campo: código torto não entra no jogo */
 function limpo(o){if(!o||typeof o!=='object'||o.v!==1||!Array.isArray(o.g)||o.g.length<10||o.g.length>GEN.length)return null;const n=novo(),N=v=>typeof v==='number'&&isFinite(v)&&v>=0;if(!o.g.every(N))return null;
   for(const k in n){if(!(k in o))continue;const a=n[k],b=o[k];if(typeof a==='number'){if(!N(b))return null;n[k]=b}else if(k==='g')n.g=n.g.map((_,i)=>Math.floor(b[i]||0));else if(k==='ex'){if(b&&N(b.f)&&EXP[b.d]&&[0,1,2].includes(b.i))n.ex={d:b.d,i:b.i,f:Math.min(b.f,Date.now()+EXP[b.d][3]*1000),v:0}}else if(k==='ud')n.ud=String(b).slice(0,10);else if(k==='nome')n.nome=String(b).slice(0,24)||n.nome;else if(k==='des')n.des=DES.some(d=>d[0]===b)?b:'';
-    else if(['u','tree','a','rv','dv','mu'].includes(k)&&b&&typeof b==='object'){const V=k==='u'?UPS.map(x=>x[0]):k==='tree'?ARV.flatMap(x=>x[1].map(y=>y[0])):k==='a'?ACH.map(x=>x[0]):k==='dv'?DES.map(x=>x[0]):k==='mu'?RELIQ.map(x=>x[0]):APARECE.map(x=>x[0]);n[k]={};for(const q of V)if(b[q])n[k][q]=1}}
+    else if(['u','tree','a','rv','dv','mu'].includes(k)&&b&&typeof b==='object'){const V=k==='u'?UPS.map(x=>x[0]):k==='tree'?NOS.map(x=>x[0]):k==='a'?ACH.map(x=>x[0]):k==='dv'?DES.map(x=>x[0]):k==='mu'?RELIQ.map(x=>x[0]):APARECE.map(x=>x[0]);n[k]={};for(const q of V)if(b[q])n[k][q]=1}}
   n.era=Math.min(7,Math.floor(n.era));n.d=Math.min(6,Math.floor(n.d));n.hap=Math.min(100,n.hap);if(!temTipo(n.tp,n))n.tp=0;n.last=Date.now();n.mg=N(o.mg)?o.mg:0;migra(n);return n}
 function telaRestaurar(){janela('<h2>Restaurar jogo</h2><p>Cole o código de backup. O jogo atual deste aparelho será substituído.</p><textarea id="cb1" aria-label="Código de backup" placeholder="BATATA1..."></textarea><p id="cb2"></p>',[['Cancelar',null],['Restaurar',()=>{let n=null;try{const t=$('cb1').value.replace(/\s/g,'');if(t.startsWith('BATATA1.'))n=limpo(JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.slice(8)),c=>c.charCodeAt(0)))))}catch{}if(!n){set('cb2','Esse código não funciona. Veja se copiou inteiro, desde BATATA1.');toca('nao');return false}S=n;limpa();cena();abre('');build();icoSom();save();diz('Jogo restaurado','As batatas chegaram bem da viagem.');recado();toca('era')},'y']])}
 
@@ -975,20 +1061,22 @@ function decide(d){D=d;d.s=d.s||70;d.ab=Date.now();$('dec').innerHTML=`<header>$
 function fechaDec(g){if(D&&(!g||D.g||g===1)){D=null;cls($('dec'),'on',0)}}
 $('dec').onclick=e=>{const b=e.target.closest('[data-o]');if(!b||!D||Date.now()-D.ab<450)return;responde(+b.dataset.o)};
 function responde(i){const d=D,o=d.o[i],c=o[1]?o[4]:0;if(S.b<c){toca('nao');return}S.b-=c;if(!d.g)S.dc++;D=null;cls($('dec'),'on',0);o[2]();if(o[3]){manchete(o[3]);diz('Plantão',o[3])}toca('ok');if(S.gre&&S.hap>=40)fimGreve();build();save()}
-function greve(){fechaDec();decide({g:1,s:1e9,i:MI24.sind,t:'Greve geral das batatas',x:pick(GRE),e:'Produção: -50% até resolver',o:[['Ceder',45,()=>feliz(45),'Acordo fechado. Batatas voltam, purê sob análise.'],['Ignorar',0,()=>{S.ig++;feliz(-3);proxD=100},'Dono ignora greve. Plaquinhas aumentam de tamanho.']]});diz('Greve','Eu avisei. Não com essas palavras, mas avisei.')}
+function greve(){fechaDec();decide({g:1,s:1e9,i:MI24.sind,t:'Greve geral das batatas',x:pick(GRE),e:`Produção: -${pg()}% até resolver`,o:[['Ceder',45,()=>feliz(45),'Acordo fechado. Batatas voltam, purê sob análise.'],['Ignorar',0,()=>{S.ig++;feliz(-3);proxD=100},'Dono ignora greve. Plaquinhas aumentam de tamanho.']]});diz('Greve','Eu avisei. Não com essas palavras, mas avisei.')}
 function novaDecisao(){if(S.gre){greve();return}const p=S.era>=5&&R()<.55,x=pick(p?PRE:SIN);decide({i:p?MI24.pres:MI24.sind,t:p?'Presidente Batata':'Sindicato das Batatas',x:x[0],o:x[1].map(a=>[...a])})}
 function decRelogio(d){if(!D)return;D.s-=d;document.querySelectorAll('#dec [data-o]').forEach((b,i)=>{const o=D.o[i];b.disabled=!!(o[1]&&S.b<o[4])});if(D.s<0)responde(D.o.length-1)}
 
 /* ---------- MISSÕES ---------- */
 const hoje=()=>{const d=new Date;return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
 function missoes(){const h=hoje();if(S.mi?.d===h)return;let s=[...h].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7);const p=MIS.filter(m=>m[3]<=Math.max(S.era,S.res?3:0)),k=[];while(k.length<3){s=Math.abs(s*1103515245+12345|0);k.push(p.splice(s%p.length,1)[0][0])}S.mi={d:h,k,b:Object.fromEntries(k.map(x=>[x,S[x]])),f:{}}}
-function vemissoes(){missoes();if(S.ud!==hoje()){S.ud=hoje();S.nd++}for(const k of S.mi.k){const m=MIS.find(x=>x[0]===k);if(!S.mi.f[k]&&S[k]-S.mi.b[k]>=m[2]){S.mi.f[k]=1;const n=Math.max(200,ren()*180);add(n);diz('Missão feita',m[1]+'. Prêmio: '+f(n)+' batatas.');toca('ach');if(S.mi.k.every(x=>S.mi.f[x])){S.md++;S.sem+=3;diz('Dia completo','Você ganhou 3 Sementes Ancestrais.')}if(aba==='fol')folha()}}}
+function vemissoes(){missoes();if(S.ud!==hoje()){S.ud=hoje();S.nd++}for(const k of S.mi.k){const m=MIS.find(x=>x[0]===k);if(!S.mi.f[k]&&S[k]-S.mi.b[k]>=m[2]){S.mi.f[k]=1;const n=Math.max(200,ren()*180);add(n);diz('Missão feita',m[1]+'. Prêmio: '+f(n)+' batatas.');toca('ach');if(S.mi.k.every(x=>S.mi.f[x])){S.md++;S.sem+=3+2*tem('e5');diz('Dia completo',`Você ganhou ${3+2*tem('e5')} Sementes Ancestrais.`)}if(aba==='fol')folha()}}}
 
 /* ---------- RARAS E PRAGAS ---------- */
 function rara(){const k=pick(['our','our','cel','doce']),nm={our:'Batata dourada',cel:'Batata famosa',doce:'Batata-doce infiltrada'}[k],id=S.res,b=document.createElement('button');b.className='tr';b.style.top=22+R()*34+'%';b.setAttribute('aria-label',nm);b.innerHTML=EV[k];$('voo').append(b);toca('rara');
   if(calm)b.style.left='40%';const t=setTimeout(()=>b.remove(),(10+efs().rt)*1000);b.style.setProperty('--tr',10+efs().rt+'s');
   b.onpointerdown=b.onclick=()=>{if(!b.isConnected)return;b.remove();clearTimeout(t);if(id!==S.res)return;S.raras++;toca('ach');const p=Math.max(pps(),1);
-    if(k==='our'&&S.des!=='dedo'&&R()<.35){febre=10+efs().ro*.2;diz('Febre do toque',`Cada toque vale ${FEB} vezes mais por ${Math.round(febre)} segundos!`)}else if(k==='our'){ouro=(tem('s2')?60:30)+efs().ro;diz('Batata dourada',`Produção x7 por ${ouro} segundos!`)}
+    if(k==='our'){const nf=S.des==='dedo',dois=!nf&&tem('s11')&&R()<.2,fb=!nf&&(dois||R()<.35+efs().fc);
+      if(fb)febre=10+efs().ro*.2+efs().fd;if(!fb||dois)ouro=(tem('s2')?60:30)+efs().ro;
+      if(dois)diz('Dourada dupla','Febre do toque e produção maior ao mesmo tempo. Corra!');else if(fb)diz('Febre do toque',`Cada toque vale ${FEB} vezes mais por ${Math.round(febre)} segundos!`);else diz('Batata dourada',`Produção x${ORO} por ${ouro} segundos!`)}
     if(k==='cel'){const m=Math.max(50,p*60)*efs().rx;add(m);diz('Batata famosa','Ela fez um publi seu. Rendeu '+f(m)+' batatas.')}
     if(k==='doce'){const n=Math.max(80,p*75)*efs().rx;add(n);diz('Infiltrada descoberta','Ela confessou e entregou '+f(n)+' batatas.')}
     falou=0;if(tem('s4')&&R()<.3)setTimeout(rara,1500)}}
@@ -1031,7 +1119,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&aba)abre('')});
 let started=0,lt=0,ls=0;
 function save(){S.last=Date.now();try{localStorage.setItem('batata-clicker',JSON.stringify(S))}catch{}}
 function calor(d){if(quente>0)quente=Math.max(0,quente-d);else if(frio>0){frio=Math.max(0,frio-d);if(!frio)diz('Esfriou','Dá para ferver a batata de novo.')}else if(performance.now()-ultT>900)combo=Math.max(0,combo-d*.1)}
-function loop(){const n=Date.now(),d=(n-lt)/1000;lt=n;if(d>30){ausente(d);step(.1)}else step(Math.min(d,30));
+function loop(){const n=Date.now(),d=(n-lt)/1000;lt=n;if(S.asc)return;if(d>30){ausente(d);step(.1)}else step(Math.min(d,30));
   calor(d);if(!document.hidden&&d<5)ocioso+=d;if(d<5)sustos(d);
   if(!document.hidden&&d<5){const livreJ=!D&&!praga&&!$('dlg').open&&!emCena&&!$('fim').className;proxR-=d;if(!S.gre)proxP-=d;if(S.era>=3&&!D)proxD-=d;
     if(chamaG&&livreJ){chamaG=0;if(S.gre)greve()}else if(livreJ){
@@ -1044,10 +1132,10 @@ function start(){
   let o=null;try{o=JSON.parse(localStorage.getItem('batata-clicker'))}catch{}
   if(o?.v===1){S=Object.assign(novo(),{mg:0},o);while(S.g.length<GEN.length)S.g.push(0);if(S.m)S.b+=S.m;delete S.m;delete S.rs;for(const k of['dem','fm','pure','vd','auto'])delete S[k];if(S.era<3)delete S.rv.mid;if(S.mi?.k.includes('vd'))S.mi=null;migra(S);if(!temTipo(S.tp))S.tp=0;if(o.uv==null){S.uv=S.gv=1;S.cv=1e6}/* vida começada antes destas conquistas não conta para as de vida limpa */if(S.all>2000){S.tut=9;S.rv={loja:1,lav:1,mel:1,...S.rv}}}
   if(!S.mus)S.snd=0;menu();cena();build();started=1;recado();missoes();if(o?.v)ausente((Date.now()-S.last)/1000);
-  lt=Date.now();roda();setInterval(loop,100);
+  lt=Date.now();roda();setInterval(loop,100);if(S.asc)arvore(1);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)save()})}
 /* para testar no console: batata.S.b=1e9, batata.passa(60), batata.rara(), batata.novaPraga(), batata.novaDecisao(), batata.greve() */
-window.batata={parte,abreMala,volta,EXP,proxima,tempo,cartao,quadroCena,escreve,final,cenaEra,ausente,codigo,limpo,TIPOS,DES,quente:()=>quente,efs,UI,ACH,get frio(){return frio},set frio(v){frio=v},get S(){return S},passa:s=>{for(let i=0;i<s;i++)step(1);draw()},act,vai,cost,pps,clique,alvo,sementes,vis,gu,ERAS,GEN,UPS,DIR,ARV,rara,novaPraga,novaDecisao,greve,responde,cena,build,palco,lavoura,get D(){return D}};
+window.batata={parte,abreMala,volta,EXP,proxima,tempo,cartao,quadroCena,escreve,final,cenaEra,ausente,codigo,limpo,TIPOS,DES,quente:()=>quente,efs,UI,ACH,get frio(){return frio},set frio(v){frio=v},get S(){return S},passa:s=>{for(let i=0;i<s;i++)step(1);draw()},act,vai,cost,pps,clique,alvo,sementes,vis,gu,ERAS,GEN,UPS,DIR,NOS,rara,novaPraga,novaDecisao,greve,responde,cena,build,palco,lavoura,get D(){return D}};
 start();
 }</script>
 </body></html>
