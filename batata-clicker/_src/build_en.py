@@ -20,7 +20,7 @@ for pt,en in T['falas'].items():
 # 4. arquivos ficam uma pasta acima
 U='https://vieira-security.github.io/batata-clicker/'
 for a,b in [('<link rel="canonical" href="'+U+'">','<link rel="canonical" href="'+U+'en/">'),('<meta property="og:url" content="'+U+'">','<meta property="og:url" content="'+U+'en/">'),(U+'previa.png',U+'en/preview.png'),
-  ('href="icone.png"','href="../icone.png"'),('href="icone-192.png"','href="../icone-192.png"'),('href="fonte.woff2"','href="../fonte.woff2"'),('url(fonte.woff2)','url(../fonte.woff2)')]:
+  ('href="favicon','href="../favicon'),('href="icone-192.png"','href="../icone-192.png"'),('href="fonte.woff2"','href="../fonte.woff2"'),('url(fonte.woff2)','url(../fonte.woff2)')]:
     assert a in s,a;s=s.replace(a,b)
 # 5. sobrou português fora dos comentários?
 prontos='\n'.join([*T['trechos'].values(),*T['falas'].values()])
