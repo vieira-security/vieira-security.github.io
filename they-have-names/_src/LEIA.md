@@ -15,3 +15,7 @@ O volume é a constante `VOL`, no `index.html`.
 ## Efeitos
 
 O jogo não tem efeitos sonoros, só a música. A função toca(), vazia, marca onde eles entrariam.
+
+## Conquistas
+
+`conquistas-1.png` tem os 68 ícones, 10 por linha, 48x48 cada, na mesma ordem da lista `ACH`. Trocou o arquivo? Mude o número no nome.
